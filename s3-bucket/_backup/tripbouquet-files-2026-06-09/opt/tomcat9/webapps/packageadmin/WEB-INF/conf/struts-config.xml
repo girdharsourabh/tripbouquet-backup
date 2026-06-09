@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<struts-config>
+	<global-forwards>
+		<forward name="gohome" path="/WEB-INF/home.jsp" />
+		<forward name="error" path="/WEB-INF/error.jsp" />
+		<forward name="errorPartner" path="/WEB-INF/error.jsp" />
+		<forward name="login" path="/WEB-INF/jsp/TplAdminLogin.jsp" />
+	</global-forwards>
+
+
+	
+
+	<action-mappings>
+	
+		<action path="/logout" type="com.dev.admin.actions.UserLogoutAction">
+			<forward name="login" path="/WEB-INF/jsp/TplAdminLogin.jsp" />
+		</action>
+		
+		<action path="/UserLoginAction" type="com.dev.admin.actions.UserLoginAction">
+			<forward name="successUser"	path="/categoryadmin.do" />
+			<forward name="successAdminUser" path="/AdminCategory.do"/>
+			<forward name="login" path="/WEB-INF/jsp/TplAdminLogin.jsp" />
+		</action>
+		<action path="/login"
+			type="com.dev.admin.actions.LogInAction">
+			<forward name="successAdmin" path="/WEB-INF/jsp/TplAdminLogin.jsp" />
+			<forward name="noAccess" path="/WEB-INF/jsp/TplAdminNoAccess.jsp" />
+			<forward name="loginError" path="/WEB-INF/error.jsp" />
+		</action>
+			<!-- Package Management -->	 
+	
+		<action path="/getServerData"
+			type="com.dev.admin.actions.GetServerData">
+			<forward name="loginError" path="/WEB-INF/error.jsp" />
+		</action>
+	
+		<action path="/AdminCategory"
+	        type="com.dev.packages.CategoryAdminDisplayAction">
+				<forward name="success" path="/WEB-INF/entry_module/entry_holiday_category.jsp" />
+	    </action>
+		
+		<action path="/categoryadmin"
+	        type="com.dev.packages.CategoryDisplayAction">
+				<forward name="success" path="/WEB-INF/entry_module/entry_holiday_category.jsp" />
+	    </action>
+	    
+	    <action path="/Approve-Package"
+	        type="com.dev.packages.ApprovePackageAction">
+				<forward name="success" path="/AdminCategory.do" />
+	    </action>
+		
+		<action path="/packageadmin" 
+			type="com.dev.packages.PackageEntryAction">
+			<forward name="success" path="/WEB-INF/entry_module/entry_holiday_package.jsp"/>
+			<forward name="successAdminUser" path="/AdminCategory.do" />
+		</action>
+		
+			<action path="/category"
+	        type="com.dev.packages.PackageEntryAction">
+				<forward name="success" path="/categoryadmin.do" />
+				<forward name="successAdminUser" path="/AdminCategory.do" />
+	    </action>
+
+		
+		<action path="/requestdisplay"
+	        type="com.dev.packages.PackageDisplayAction">
+			<forward name="success" path="/WEB-INF/entry_module/requestdisplay.jsp"/>
+	     </action> 
+	     
+	     <action path="/packagedisplay"
+	        type="com.dev.packages.PackageImageUpload">
+			<forward name="success" path="/requestdisplay.do"/>
+	     </action> 
+	  
+	  <action path="/Categoryhome"
+	        type="com.dev.packages.PackageUpdateAction">
+			<forward name="success" path="/categoryadmin.do"/>
+			<forward name="successAdminUser" path="/AdminCategory.do" />
+	     </action> 
+	     
+	     <action path="/DealCopy"
+	        type="com.dev.packages.DealCopyAction">
+				<forward name="success" path="/categoryadmin.do"/>
+				<forward name="successAdminUser" path="/AdminCategory.do" />
+				<forward name="error" path="/DealCopy.jsp"/>
+	    </action>
+	    
+	    <action path="/PackageDetails" type="com.dev.packages.PackageDetailsPageAction">
+           <forward name="gotoPackageDetailsPage" path="/WEB-INF/entry_module/PackageDetailsPage.jsp" />
+  	 	</action>
+  	 	
+	   <!-- Package Management  -->
+		
+	</action-mappings>
+
+	<message-resources
+		parameter="com.dev.conf.AdminResources" null="true">
+	</message-resources>
+
+	<!--PLUG-IN -->
+	<plug-in
+		className="com.dev.baseactions.AdminPlugIn">
+	</plug-in>
+	<!--PLUG-IN - COMPLETE-->
+</struts-config>

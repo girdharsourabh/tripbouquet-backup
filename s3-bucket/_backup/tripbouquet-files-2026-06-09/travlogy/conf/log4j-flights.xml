@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration PUBLIC
+  "-//APACHE//DTD LOG4J 1.2//EN" "http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/xml/doc-files/log4j.dtd">
+
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
+
+<appender name="webconnect" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/webconnect_arzoos_ajax.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+<appender name="webconnectPrice" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/webconnect_price_ajax.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+
+<appender name="SendArzooWeb" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/GalileoRestletInternationalProcess.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+
+<appender name="temp" class="org.apache.log4j.ConsoleAppender">
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+<logger name="webconnectlog"  additivity="false">
+		<level value="info"/>
+		<appender-ref ref="webconnect"/>
+</logger>
+
+<logger name="webconnectPricelog"  additivity="false">
+		<level value="info"/>
+		<appender-ref ref="webconnectPrice"/>
+</logger>
+
+<logger name="GalileoIntlWSLog"  additivity="false">
+		<level value="info"/>
+		<appender-ref ref="SendArzooWeb"/>
+</logger>
+
+
+<root>
+    <param name="Level" value="info"/>
+    <appender-ref ref="temp"/>
+</root>
+</log4j:configuration>

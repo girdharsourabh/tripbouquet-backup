@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+      <meta content="width=device-width" name="viewport" />
+      <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+   </head>
+   <meta charset="UTF-8">
+   <body style="background-color: black;">
+      <table width="900" style="border: 2px solid black; background: white;" align="center">
+         <tbody>
+            <tr style="background:#03afc3 " width="100%" height="20">
+               <td colspan="7"></td>
+            </tr>
+            <tr>
+               <td>
+                  <table width="900" border="0" style="font-family: Arial, Verdana, Helvetica, Georgia, Tahoma, Lucida, Trebuchet and Times">
+                     <thead>
+                        <tr>
+                           <th style="font-size: 19pt;text-align: right;" colspan="8"><-TAName-></th>
+                        </tr>
+                     </thead>
+                     <tbody style="font-size: 10pt;">
+                        <tr>
+                           <td width="100" colspan="3"><img src="https://www.gostree.com/travlogy_ws/api/v1/agency/view-file?type=EMAIL_IMAGES&fileName=logo_main.png" width="150"></td>
+                           <td style="text-align: right;" width="250">
+                              
+                           </td>
+                           
+						   <td style="text-align: right;" colspan="3" width="200">
+                              Booking Time :
+                              <br>Booking ID :
+                              <br>GDS PNR :
+                              <br>BOOKING STATUS :
+                           </td>
+                           <td style="float: right;" colspan="2"><-BoolingTime->
+                              <br><-BookingID->
+                              <br><-BookingConfirmationId->
+                              <br>Confirmed
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </td>
+            </tr>
+
+            <!-- itinary begins -->
+            
+			<-TravelItineraries->
+
+			<-PassengerDetails->
+
+			<-TravelItinerariesReturn->
+			
+			<-PassengerDetailsReturn->
+			
+
+			<!-- itinary ends -->
+
+			<tr>
+               <td >
+                  <table style="margin-right: 5%;font-size: 10pt;float:left;margin-top: 10px;text-align: center;font-family: Arial, Verdana, Helvetica, Georgia, Tahoma, Lucida, Trebuchet and Times;float: left;" width="450" cellspacing="0">
+                     <tbody>
+                        <tr>
+                           <td style="padding: 0px;" colspan="10">
+                              <div style="border-top-right-radius: 10px;padding-top: 1px;background: #03afc3;color: white;border-top-left-radius: 10px;width: 192px;height: 34px;">
+                                 <p>FARE DETAIL 
+                              </div>
+                           </td>
+                        <tr style="background: #4D4D4D; color: white; font-size: 9pt;">
+                           <td style="padding: 1%;"><-RefundableNonRefundable-></td>
+                           <td></td>
+                        </tr>
+                        <-FAREBreakup->
+                     </tbody>
+                  </table>
+                  <table style=" margin-left: 101px;font-size: 10pt;margin-top: 45px;text-align: center;font-family: Arial, Verdana, Helvetica, Georgia, Tahoma, Lucida, Trebuchet and Times; " width="350" cellspacing="0">
+                     <tbody>
+                        <tr>
+                           <td style="background: #03afc3; color: white; font-size: 9pt; font-weight: 700;">Agency Contact Detail</td>
+                        </tr>
+                        <tr>
+                           <td style="border-left: 1px solid black;border-right: 1px solid black;"><-TAAddress->
+                           </td>
+                        </tr>
+                        <tr>
+                           <td style="border-left: 1px solid black;border-right: 1px solid black;"><-TAMobileNumber-></td>
+                        </tr>
+                        <tr>
+                           <td style="border-bottom: 1px solid black;border-left: 1px solid black;border-right: 1px solid black;"><-TAEmailAddress-></td>
+                        </tr>
+                        <tr>
+                           <td style="">
+                              <br> 
+                           </td>
+                        </tr>
+                        <tr>
+                           <td style="background: #4D4D4D; color: white;font-size: 9pt;font-weight: 700; ">Airline Contact Detail</td>
+                        </tr>
+                        <-AirlineContactInformation->
+                     </tbody>
+                  </table>
+               </td>
+            </tr>
+            <tr>
+               <td>
+                  <table style=" margin-top:10px;font-family: Arial, Verdana, Helvetica, Georgia, Tahoma, Lucida, Trebuchet and Times; " width="900" cellspacing="0">
+                     <tbody>
+                        <tr>
+                           <td style="border-top: 1px solid black;">
+                              <h1 style=" text-align:center;font-size: 10pt;">Terms and Conditions</h1>
+                              <ul style="font-size: 10pt; ">
+                                 <li>All passengers (Adults, Children, and Infants) must carry a valid photo identification issued by Government of India as Passport, Aadhar card, Driving License, Pan Card, Voter Card etc. at entry point of the airport and at the airline check-in counter.</li>
+                                 <li><strong>Domestic Travel :</strong> Check-in counters for seat &amp; baggage assignment starts 02 hours prior to the flight departure &amp; it closes 45 minutes prior to the scheduled departure for.</li>
+                                 <li><strong>International Travel :</strong> Check-in counters for seat &amp; baggage assignment starts 03 hours prior to the flight departure &amp; it closes 60 minutes prior to the scheduled departure for.</li>
+                                 <li>In case of cancellations less than 6 hours before departure please cancel with the airlines directly.</li>
+                                 <li>We aren&rsquo;t responsible for any losses if the request is received less than 6 hours before departure.</li>
+                                 <li>We will not be Responsible for any Reschedule/Cancellation from airline&rsquo;s end.</li>
+                                 <li>Please carry printout of your reservations at the time of Travel.</li>
+                                 <li>Please reconfirm your PNR, DOJ, Name and flight details with airline at least before 24 hours of departure.</li>
+                                 <li>International Travel : It is Traveler&rsquo;s responsibility to verify that they have all the necessary visas, passport, and vaccinations prior to travel.</li>
+                                 <li>Most international travel requires a passport valid until at least six (6) months beyond the scheduled end of your Itinerary.</li>
+                                 <li>Due to security reasons / Government regulations, passengers travelling on flights from certain station like Jammu, Srinagar, etc. are not allowed to carry any Hand Baggage.</li>
+                                 <li>For terminal information please contact to Airline.</li>
+                                 <li>We are a travel agent and all reservations made through our website are as per the terms and conditions of the concerned airlines. All modifications, cancellations and refunds of the airline tickets shall be strictly in accordance with the policy of the concerned airlines and we disclaim all liability in connection thereof.</li>
+                              </ul>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </td>
+            </tr>
+            <tr style="background:#03afc3 " width="100%" height="20">
+               <td colspan="7" style="text-align: center;color: white;">
+                  THANK YOU FOR CHOOSING US . HAVE A SAFE AND HAPPY JOURNEY
+               </td>
+            </tr>
+         </tbody>
+      </table>
+   </body>
+</html>

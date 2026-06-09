@@ -1,0 +1,224 @@
+<html>
+	<head>
+		<style type="text/css">
+			.header
+			{
+			  font-family: verdana; 
+			  font-size: 12px; 
+			  color: #fffff; 
+			  font-weight: bold;
+			  text-decoration: none
+			}
+			.header1
+			{
+			  font-family: verdana; 
+			  font-size: 11px; 
+			  color: #0055AA; 
+			  font-weight: bold;
+			  text-decoration: none
+			}
+			.detail
+			{  
+			  font-family: verdana; 
+			  font-size: 10px; 
+			  color: #0055AA; 
+			  text-decoration: none
+			}
+		</style>
+	</head>
+	<body>
+		<table cellspacing="5" cellpadding="5" border="0" width="650">
+			<tr>
+				<td align="center">
+					<table border="0" cellspacing="5" cellpadding="1"  width="100%">
+						<tr>
+							<td align="left" bgcolor="#FFFFFF"><img src="cid:logo" border="0" /></td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+ 			<tr>
+				<td >
+					<table border="0" cellspacing="5" cellpadding="1"  width="100%">
+						<tr >
+							<td bgcolor="0077CC" align="center">
+								 <table align="left" width="100%" cellspacing="0" cellpadding="1" border="1"  bgcolor="#0049AD" >
+									<tr height="30">
+										<td align="center" bgcolor="#FFFFFF" class="header1">
+											<ref_string> <font color="red"><booking_details></font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+						<tr>
+							<td align="center">
+								 
+							</td>
+						</tr>
+						<tr height="30">
+							<td align="center" style='text-align:justify'  class="detail">
+								Your booking for Flight is confirmed. Your reference number is <ref_No>. Please use this reference number for all future communications.
+							</td>
+						</tr>
+						
+						<tr>
+							<td align="center">
+								 
+							</td>
+						</tr>
+						<tr height="10">
+							<td align="left" bgcolor="#FFFFFF" valign="top" class="header">
+								Contact Details :
+							</td>
+						</tr>
+						<tr>
+							<td align="left" bgcolor="0077CC">
+								 <table border="1" width="100%" cellpadding="0" cellspacing="1" bgcolor="#0049AD">
+									
+									<tr height="10">
+										<td align="left" bgcolor="#FFFFFF" width="8%" class="header1">
+											Name :
+										</td>
+										<td align="left" colspan="3" bgcolor="#FFFFFF" class="detail">
+											<user_Name>
+										</td>
+									</tr>
+									<tr height="10">
+										<td bgcolor="#FFFFFF" width="8%" class="header1" nowrap>
+											E-mail :
+										</td>
+										<td bgcolor="#FFFFFF" width="24%"  class="detail">
+											<user_email>
+										</td>
+										<!-- <td bgcolor="#FFFFFF" width="8%" class="header1">
+											Phone :
+										</td>
+										<td bgcolor="#FFFFFF" width="24%"  class="detail">
+											<user_phone>
+										</td> -->
+										<td bgcolor="#FFFFFF" width="8%" class="header1">
+											Mobile :
+										</td>
+										<td bgcolor="#FFFFFF" width="24%"  class="detail">
+											<user_mobile>
+										</td>
+									</tr>
+								 </table>
+							</td>
+						</tr>
+						<tr>
+							<td align="center" height="5">
+								 
+							</td>
+						</tr>
+						<tr height="10">
+							<th align="left" class="header1">
+								Flight :  <source> - <destination> <source1>
+							</th>
+						</tr>
+						<tr>
+							<td align="center" height="10">
+								 
+							</td>
+						</tr>
+						<tr height="10">
+							<td align="left" bgcolor="#FFFFFF" valign="top" class="header">
+								Flight Details (Onward) :
+							</td>
+						</tr>
+						<flight_details>
+						<tr>
+							<td align="center" height="10">
+								 
+							</td>
+						</tr>
+						
+						<tr height="10">
+							<td align="left" bgcolor="#FFFFFF" valign="top" class="header">
+								Fare Details :
+							</td>
+						</tr>
+						<tr>
+							<td align="left" bgcolor="0077CC">
+								<table align="left" width="100%" cellspacing="1" cellpadding="0" border="1"   bgcolor="#0049AD" >
+									
+									<tr height="10" align=center>
+										<td width="20%" align="left" bgcolor="#FFFFFF" class="header1" >Pass. Type</td>
+										<td width="20%" align="left" bgcolor="#FFFFFF" class="header1">Pass. Count</td>
+										<td width="20%" align="right" bgcolor="#FFFFFF" class="header1">Basic Fare</td>
+									</tr>
+									<fare_details>
+									<tr height="10">
+										<td colspan="2" bgcolor="#FFFFFF" align=right class="header1">
+											Taxes :
+										</td>
+										<td  bgcolor="#FFFFFF" align="right" class="detail"><taxes></td>
+									</tr>
+									<tr height="10">
+										<td colspan="2" bgcolor="#FFFFFF" align=right class="header1">
+											Service Tax & Fees :
+										</td>
+										<td  bgcolor="#FFFFFF" align="right" class="detail"><additional_taxes></td>
+									</tr>
+									<tr height="10">
+										<td align=right bgcolor="#FFFFFF" colspan="2" class="header1">
+											Total :
+										</td>
+										<td  bgcolor="#FFFFFF" align="right" class="detail"><total_fare></td>
+									</tr>
+
+								</table>
+							</td>
+						</tr>
+
+						<tr>
+							<td align="center" height="10">
+								 
+							</td>
+						</tr>
+						<tr>
+							<customer_support_Details>	 
+						</tr>
+						<tr>
+							<td align="center" height="10">
+								 
+							</td>
+						</tr>
+						<tr>
+							<td align="right"  class="header1">
+								<font color="red"> Payment Charged to your account  : Rs. <total_arzoo_fare> </font>
+							</td>
+						</tr>
+
+						<tr height="30">
+							<td align="center" style='text-align:justify'  class="detail"><font color="red">
+								* Passenger is requested to check-in 2hrs prior to scheduled depature (flights departing from international terminal check-in 3 hrs. prior to scheduled departure). <br /><br />
+
+* All Passengers including children and infants, must present valid identity proof ( Passport / Pan Card / election card or any photo identity proof ) at check-in. It is your responsibility to ensure you have the appropriate travel documents at all times.<br /><br />
+
+
+* Changes/Cancellations to booking must be made at least 5 hours prior to scheduled departure time or else should be cancelled directly from the respective airlines.<br /><br />
+		
+* If any flight is cancelled or rescheduled by the airline authority, passenger is requested to get a stamped/endorsed copy of the ticket to process the refund.<br /><br />
+		
+* Passenger travelling on Air India Express from Delhi and Mumbai, will have to check-in at International Airport.<br /><br />
+
+*As per Government guidelines, check-in counters at all Airports will now close 45 minutes before departure with immediate effect. Passengers are informed to plan their Airport arrival accordingly.<br /><br />
+
+
+* At IGI airport, New Delhi all international flights, arrivals and departures, operate from Terminal 3. Full-service domestic airlines - Air India, Air India Express, Jet Airways, Jet Konnect, Jetlite, Kingfisher Airlines, Kingfisher Red will operate from T3. Airline Carriers such as IndiGo Airlines, SpiceJet, Go Air shall depart from Terminal 1D and will arrive at Terminal 1C.<br /><br />(The above-said is for informational purpose only, we strongly recommend you to check with respective airline for updated flight and terminal information details.)	
+							</font>	
+							</td>
+						</tr>
+ 
+
+
+
+					</table>
+				</td>
+			</tr>
+
+		</table>
+	</body>
+</html>

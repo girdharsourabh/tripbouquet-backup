@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/companyadmin/static/css/main.017a02d5.chunk.css",
+    "main.js": "/companyadmin/static/js/main.12efc93d.chunk.js",
+    "main.js.map": "/companyadmin/static/js/main.12efc93d.chunk.js.map",
+    "runtime-main.js": "/companyadmin/static/js/runtime-main.264214a7.js",
+    "runtime-main.js.map": "/companyadmin/static/js/runtime-main.264214a7.js.map",
+    "static/js/2.f0aaab60.chunk.js": "/companyadmin/static/js/2.f0aaab60.chunk.js",
+    "static/js/2.f0aaab60.chunk.js.map": "/companyadmin/static/js/2.f0aaab60.chunk.js.map",
+    "index.html": "/companyadmin/index.html",
+    "precache-manifest.938462d74ea25ad37fcf0b9af165a013.js": "/companyadmin/precache-manifest.938462d74ea25ad37fcf0b9af165a013.js",
+    "service-worker.js": "/companyadmin/service-worker.js",
+    "static/css/main.017a02d5.chunk.css.map": "/companyadmin/static/css/main.017a02d5.chunk.css.map",
+    "static/js/2.f0aaab60.chunk.js.LICENSE.txt": "/companyadmin/static/js/2.f0aaab60.chunk.js.LICENSE.txt",
+    "static/js/main.12efc93d.chunk.js.LICENSE.txt": "/companyadmin/static/js/main.12efc93d.chunk.js.LICENSE.txt",
+    "static/media/XVo6.gif": "/companyadmin/static/media/XVo6.88714a27.gif",
+    "static/media/landingLogin.css": "/companyadmin/static/media/bg-admin.e8be7835.jpg",
+    "static/media/bg-pricing.jpeg": "/companyadmin/static/media/bg-pricing.4d2f2f4b.jpeg",
+    "static/media/bus.png": "/companyadmin/static/media/bus.b0238fc6.png",
+    "static/media/clint-mckoy.jpg": "/companyadmin/static/media/clint-mckoy.5b7c1cad.jpg",
+    "static/media/closeButton.png": "/companyadmin/static/media/closeButton.7c5860a3.png",
+    "static/media/company_logo.png": "/companyadmin/static/media/company_logo.efd5340b.png",
+    "static/media/company_logo@4x.png": "/companyadmin/static/media/company_logo@4x.c1d13113.png",
+    "static/media/geebaku-loading.gif": "/companyadmin/static/media/geebaku-loading.fb5d9282.gif",
+    "static/media/lock.jpeg": "/companyadmin/static/media/lock.35f7d126.jpeg",
+    "static/media/login-page-option-1.jpg": "/companyadmin/static/media/login-page-option-1.1d09b670.jpg",
+    "static/media/register.jpeg": "/companyadmin/static/media/register.49b54380.jpeg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.264214a7.js",
+    "static/js/2.f0aaab60.chunk.js",
+    "static/css/main.017a02d5.chunk.css",
+    "static/js/main.12efc93d.chunk.js"
+  ]
+}

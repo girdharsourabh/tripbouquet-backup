@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="76x76" href="%PUBLIC_URL%/apple-icon.png" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/chartist.js/latest/chartist.min.css" />
+
+  <script src="//cdn.jsdelivr.net/chartist.js/latest/chartist.min.js"></script>
+
+  <!-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/psa_web/br/js/bootstrap.min.js"></script> -->
+
+  <!--     Fonts and icons     -->
+  <link href="https://use.fontawesome.com/releases/v5.0.7/css/all.css" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons" rel="stylesheet"
+    type="text/css" />
+  <!-- <link
+      href="http://fonts.cdnfonts.com/css/century-gothic"
+      rel="stylesheet"
+    /> -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Prosto+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plaster&display=swap" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <title></title>
+  <script>
+    function getInputValues() {
+      // console.log("getInputValues function is called.............");
+      var value = {
+        path: "landingpage",
+        params: {
+          agencyId: "0",
+          loggedInUserId: "951",
+        },
+        loggedInUserId: 951,
+      };
+
+      return value;
+    }
+  </script>
+  <!-- Meta Pixel Code -->
+  <!-- <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '350542740784734');
+    fbq('track', 'PageView');
+  </script> 
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=350542740784734&ev=PageView&noscript=1" /></noscript> -->
+  <!-- End Meta Pixel Code -->
+
+</head>
+
+<body style="overflow-x: hidden !important">
+  <noscript> You need to enable JavaScript to run this app. </noscript>
+  <div id="root"></div>
+
+  <!--Start of Tawk.to Script-->
+  <!-- <script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/5808d25bc7829d0cd36a05d8/1f105kk9m';
+      s1.charset = 'UTF-8';
+      s1.setAttribute('crossorigin', '*');
+      s0.parentNode.insertBefore(s1, s0);
+    })();
+  </script> -->
+  <!--End of Tawk.to Script-->
+
+  <style type="text/css">
+    html {
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      scrollbar-width: thin;
+      /* overflow: auto; */
+    }
+
+    .MuiPaper-root {
+      color: #000000;
+    }
+
+    .MuiInputBase-input {
+      font-weight: 400;
+      height: auto;
+      color: #000000;
+    }
+
+    .MuiOutlinedInput-input {
+      padding-top: 12px;
+      padding-right: 14px;
+      padding-bottom: 12px;
+      padding-left: 14px;
+    }
+
+    .MuiInputLabel-outlined {
+      z-index: 1;
+      transform: translate(14px, 14px) scale(0.8);
+      pointer-events: none;
+    }
+
+    .MuiFormLabel-root.MuiInputLabel-root,
+    .MuiRadio-root,
+    .MuiCheckbox-root {
+      color: #666666;
+    }
+
+    div.error {
+      font-family: "Courier New", Courier, monospace;
+      color: red;
+      margin-left: 10px;
+    }
+
+    .oa-tabs-primary {
+      color: #fff;
+      background-color: #444444;
+      margin-top: -5px;
+    }
+
+    .oa-tabs-primary .MuiTab-wrapper {
+      color: #ffffff;
+    }
+
+    .oa-tabs-primary .MuiTab-wrapper {
+      font-size: 16px;
+    }
+
+    .oa-tabs-primary1 {
+      color: #fff;
+      background-color: #007a92ee;
+      margin-top: -5px;
+    }
+
+    .oa-head-primary {
+      color: #fff;
+      background-color: #444444;
+      font-size: 16px;
+      font-weight: 500;
+      text-transform: uppercase;
+      padding: 10px !important;
+      border: 1px solid white;
+    }
+
+    .oa-tabs-primary1 .MuiTab-wrapper {
+      color: #ffffff;
+    }
+
+    .oa-tabs-primary1 .MuiTab-wrapper {
+      font-size: 16px;
+    }
+
+    .oa-tabs-secondary .MuiTab-wrapper {
+      font-size: 14px;
+    }
+
+    .MuiFormControl-root {
+      margin-top: 5px;
+    }
+
+    .oa-input-white {
+      background-color: #ffffff;
+      border-radius: 10px;
+    }
+
+    .oa-input-white:focus-within {
+      background-color: #ffffcc;
+    }
+
+    h4.oa-form-header {
+      font-weight: bold;
+      color: #666666;
+      cursor: pointer;
+    }
+
+    /** table style */
+    div.rt-thead {
+      background-color: #666666;
+    }
+
+    div.-header {
+      border-radius: 6px 6px 0 0;
+    }
+
+    div.rt-thead .rt-resizable-header-content {
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.9rem;
+      padding: 0;
+      margin-top: 5px;
+    }
+
+    .ReactTable .rt-tbody .rt-td {
+      border-left: 1px solid #cccccc;
+      border-bottom: 1px solid #cccccc;
+      /* border-top: 1px solid #cccccc; */
+      height: 100%;
+    }
+
+    .ReactTable .rt-tbody:last-child {
+      border-right: 1px solid #cccccc;
+    }
+
+    .ReactTable.-highlight .rt-tbody .rt-tr:not(.-padRow):hover {
+      background: #ffffcc;
+    }
+
+    .ReactTable .rt-thead.-filters input {
+      border: 1px solid #ffffff;
+      background: #ffffff;
+      padding: 5px;
+      font-size: inherit;
+      border-radius: 3px;
+      font-weight: normal;
+      outline: none;
+    }
+
+    .ReactTable .rt-thead.-filters input:focus {
+      background-color: #ffffcc;
+    }
+
+    h4.oa-card-header {
+      font-weight: 600;
+      font-size: 16px;
+      color: #666666;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    div.oa-agency-details h5 {
+      color: #999;
+      font-weight: bold;
+    }
+
+    .oa-row-action-primary {
+      font-weight: bold;
+      color: #007a92;
+      cursor: pointer;
+    }
+
+    .oa-card-primary {
+      background-color: #cccccc;
+    }
+
+    .oa-card-primary>div {
+      padding-top: 0;
+    }
+
+    .oa-card-search {
+      background-color: rgba(0, 0, 0, 0.57);
+      border-radius: 0;
+    }
+
+    .oa-card-search>div {
+      padding-top: 0;
+    }
+
+    .oa-card-inner {
+      background-color: rgba(0, 0, 0, 0);
+    }
+
+    .oa-card-inner>div {
+      padding-top: 0;
+    }
+
+    .MuiAutocomplete-inputRoot[class*="MuiOutlinedInput-root"] .MuiAutocomplete-input {
+      padding: 5px;
+    }
+
+    div[name="optr"]>div>div {
+      padding: 7px !important;
+    }
+
+    .notice-board-header {
+      background-color: #ffd300;
+      color: #fff;
+      padding: 20px;
+      border-radius: 50px;
+      font-weight: bold;
+    }
+
+    .notification-card {
+      background-color: #fff;
+      padding: 20px;
+      margin-top: 10px;
+      border-radius: 15px;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .start-page-text-bg {
+      background-color: rgba(193, 39, 45, 0.6);
+      padding: 40px;
+      border-bottom-right-radius: 50px;
+      border-top-left-radius: 50px;
+    }
+
+    .carousel-control.right {
+      background-image: none !important;
+      background-image: none !important;
+      background-image: none !important;
+      background-image: none !important;
+    }
+
+    .carousel-control.left {
+      background-image: none !important;
+      background-image: none !important;
+      background-image: none !important;
+      background-image: none !important;
+    }
+
+    .carousel-inner {
+      border-radius: 25px;
+    }
+
+    .service-text-bg {
+      background-color: #f6f6f6;
+      padding: 12px;
+      border-radius: 50px;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    section h2.section-heading {
+      font-family: Roboto Bold;
+      font-size: 24px;
+      line-height: 42px;
+      letter-spacing: 2.62px;
+      text-transform: uppercase;
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 24px;
+      line-height: 42px;
+      letter-spacing: 2.62px;
+      text-transform: uppercase;
+    }
+
+    .heading-shadow {
+      text-shadow: 2px 2px #c1c1c1;
+    }
+
+    .OaIconTabBar-iconLabelWrapperActive-275 {
+      margin-left: 0 !important;
+    }
+
+    .OaIconTabBar-iconLabelWrapper-274 {
+      margin-left: 0 !important;
+    }
+
+    .OaActionButton-rowContainer-415 {
+      height: fit-content !important;
+    }
+
+    .arrow-container {
+      width: 99%;
+      height: 1px;
+      background: #000000;
+      margin: 1px auto;
+    }
+
+    @media (max-width: 950px) {
+      .arrow-container {
+        width: 70%;
+      }
+    }
+
+    /* @media (max-width: 763px) {
+        .arrow-container {
+          width: 160px;
+        }
+      } */
+
+    /* @media (max-width: 500px) {
+        .arrow-container {
+          width: 69px;
+        }
+      } */
+    .arrow-right {
+      width: 0;
+      height: 0;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      border-left: 5px solid #000000;
+      float: right;
+      margin-top: -5px;
+      margin-right: -5px;
+    }
+
+    .custom-select-new .MuiSelect-icon,
+    .custom-select-new>.MuiInputBase-input {
+      color: #e3a133;
+    }
+
+    .custom-select-new {
+      width: 65%;
+    }
+
+    /* .oatimer {
+        left: 250px;
+        top: 0;
+        height: 100%;       
+        position: absolute;
+        background-size: cover;
+        display: flex;
+        align-items: center;
+      } */
+
+    /* .oatimer-time {
+        color: #fff;
+        font-size: 22px;
+        letter-spacing: 2px;
+      } */
+
+    /* .oatimer-clock-card {
+        background: #c1272d;
+        padding: 0 11px;
+        text-align: center;
+        border-radius: 8px;
+        border: 3px solid #e4666b;
+        box-shadow: 0 1px 30px rgba(0, 0, 0, 0.2);
+      } */
+
+    body {
+      /* font-family: 'Poppins', sans-serif; */
+      font-family: "Roboto", sans-serif;
+      overflow-x: hidden !important;
+      font-weight: 400;
+    }
+
+    @import url("http://fonts.cdnfonts.com/css/century-gothic");
+
+    .MuiTypography-root {
+      /* font-family: 'Poppins', sans-serif; */
+      font-family: "Roboto", sans-serif;
+    }
+
+    @media (max-width: 600px) {
+      .landing-page-image {
+        background-size: 250px !important;
+      }
+
+      .login-image {
+        background-size: 500px !important;
+      }
+
+      .login-logo-image {
+        margin-left: 0px !important;
+      }
+
+      .login-form {
+        margin-bottom: 45px !important;
+      }
+
+      .login-secondary-form {
+        height: 425px;
+        margin-top: 20px;
+        background-color: white;
+        width: 90%;
+        border-radius: 10px;
+      }
+    }
+
+    /* .MuiInputLabel-formControl {
+      position: relative;
+    }
+    .MuiInputBase-input {
+      height: auto;
+    } */
+
+    /* input:-webkit-autofill,
+    input:-webkit-autofill:hover, 
+    input:-webkit-autofill:focus, 
+    input:-webkit-autofill:active  {
+        -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+        background-color: transparent !important;
+    } */
+    /* input:-webkit-autofill,
+    input:-webkit-autofill:hover, 
+    input:-webkit-autofill:focus,
+    textarea:-webkit-autofill,
+    textarea:-webkit-autofill:hover,
+    textarea:-webkit-autofill:focus,
+    select:-webkit-autofill,
+    select:-webkit-autofill:hover,
+    select:-webkit-autofill:focus {
+      border: none;
+      -webkit-text-fill-color: transparent;
+      -webkit-box-shadow: none;
+    } */
+    @media (max-width: 1619px) {
+      .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper {
+        /* top: 192px; */
+        top: 240px;
+        height: 70vh;
+        width: 270px;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper {
+        /* top: 192px; */
+        /* top:143px; */
+        top: 20px;
+        width: 100%;
+        height: 90vh;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 9px;
+    }
+
+    ::-webkit-scrollbar-track {
+      width: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 8px;
+      transition: ease-in-out 1s;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      opacity: 1;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper::-webkit-scrollbar-track {
+      width: 6px;
+    }
+
+    .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper::-webkit-scrollbar-thumb {
+      background: rgba(244, 112, 8, 0.1);
+      border-radius: 8px;
+      transition: ease-in-out 1s;
+    }
+
+    .flight-filter-drawer-root .MuiPaper-root.MuiDrawer-paper::-webkit-scrollbar-thumb:hover {
+      opacity: 1;
+      background: rgba(244, 112, 8, 0.8);
+    }
+
+    .MuiList-root.MuiMenu-list {
+      overflow-x: auto !important;
+    }
+
+    .MuiList-root.MuiMenu-list::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .MuiList-root.MuiMenu-list::-webkit-scrollbar-track {
+      width: 6px;
+    }
+
+    .MuiList-root.MuiMenu-list::-webkit-scrollbar-thumb {
+      background: rgba(244, 112, 8, 0.1);
+      border-radius: 8px;
+      transition: ease-in-out 1s;
+    }
+
+    .MuiList-root.MuiMenu-list::-webkit-scrollbar-thumb:hover {
+      opacity: 1;
+      background: rgba(244, 112, 8, 0.8);
+    }
+  </style>
+</body>
+
+</html>

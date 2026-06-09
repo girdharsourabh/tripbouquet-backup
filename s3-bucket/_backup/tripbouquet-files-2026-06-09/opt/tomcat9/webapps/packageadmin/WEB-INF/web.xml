@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+	id="WebApp_ID" version="3.1">
+	<display-name>packageadmin</display-name>
+
+	
+	<session-config>
+		<session-timeout>50</session-timeout>
+	</session-config>
+
+	<servlet>
+		<servlet-name>action</servlet-name>
+		<servlet-class>
+			org.apache.struts.action.ActionServlet
+		</servlet-class>
+		<init-param>
+			<param-name>config</param-name>
+			<param-value>/WEB-INF/conf/struts-config.xml</param-value>
+		</init-param>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet>
+		<servlet-name>log4jInit</servlet-name>
+		<servlet-class>
+			com.dev.utilities.Log4jInit
+		</servlet-class>
+		<init-param>
+			<param-name>log4jPropertyFile</param-name>
+			<param-value>/WEB-INF/conf/log4j.properties</param-value>
+		</init-param>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	
+	<servlet>
+        <servlet-name>getIntlAirportList</servlet-name>
+        <servlet-class>com.dev.admin.actions.GetIntlAirport</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>getIntlAirportList</servlet-name>
+        <url-pattern>/getIntlAirportList</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ImageReaderArticle</servlet-name>
+        <servlet-class>com.dev.packages.ImageReaderArticle</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ImageReaderArticle</servlet-name>
+        <url-pattern>/ImageReaderArticle</url-pattern>
+    </servlet-mapping>
+    
+    
+
+	<!-- 
+	<servlet>
+	  <servlet-name>UploadImageServlet</servlet-name> 
+	  <servlet-class>com.dev.packages.UploadImageServlet</servlet-class> 
+	</servlet>
+	<servlet-mapping>
+	  <servlet-name>UploadImageServlet</servlet-name> 
+	  <url-pattern>/UploadImageServlet</url-pattern> 
+	</servlet-mapping>
+    -->
+     
+    <servlet>
+	  <servlet-name>UploadItineraryImage</servlet-name> 
+	  <servlet-class>com.dev.packages.UploadItineraryImage</servlet-class> 
+	</servlet>
+	
+	<servlet-mapping>
+	  <servlet-name>UploadItineraryImage</servlet-name> 
+	  <url-pattern>/UploadItineraryImage</url-pattern> 
+	</servlet-mapping>
+    
+    
+    <servlet>
+	  <servlet-name>ImageServlet</servlet-name> 
+	  <servlet-class>com.dev.packages.ImageServlet</servlet-class> 
+	</servlet>
+	<servlet-mapping>
+	  <servlet-name>ImageServlet</servlet-name> 
+	  <url-pattern>/ImageServlet/*</url-pattern> 
+	</servlet-mapping>
+     
+    <servlet>
+        <servlet-name>getPsacorpList</servlet-name>
+        <servlet-class>com.dev.admin.actions.GetPsaList</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>getPsacorpList</servlet-name>
+        <url-pattern>/getPsacorpList</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>updateRequestStatus</servlet-name>
+        <servlet-class>com.dev.admin.actions.UpdateRequestStatus</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>updateRequestStatus</servlet-name>
+        <url-pattern>/UpdateRequestStatus</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>getRequestList</servlet-name>
+        <servlet-class>com.dev.admin.actions.GetRequestList</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>getRequestList</servlet-name>
+        <url-pattern>/GetRequestList</url-pattern>
+    </servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>action</servlet-name>
+		<url-pattern>*.do</url-pattern>
+	</servlet-mapping>
+
+	<welcome-file-list>
+		<welcome-file>/WEB-INF/home.jsp</welcome-file>
+	</welcome-file-list>
+
+	<jsp-config>
+		<taglib>
+			<taglib-uri>/tlds/struts-html</taglib-uri>
+			<taglib-location>/WEB-INF/tlds/struts-html.tld</taglib-location>
+		</taglib>
+		<taglib>
+			<taglib-uri>/tlds/struts-logic</taglib-uri>
+			<taglib-location>/WEB-INF/tlds/struts-logic.tld</taglib-location>
+		</taglib>
+		<taglib>
+			<taglib-uri>/tlds/pager-taglib.tld</taglib-uri>
+			<taglib-location>/WEB-INF/tlds/pager-taglib.tld</taglib-location>
+		</taglib>
+
+	</jsp-config>
+</web-app>
+

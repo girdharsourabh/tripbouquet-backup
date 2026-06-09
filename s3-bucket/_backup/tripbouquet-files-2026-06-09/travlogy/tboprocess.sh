@@ -1,0 +1,9 @@
+cd /travlogy/classes/
+
+
+
+java -server -Xms256m -Xmx512m -cp :/travlogy/lib_tbo/bcprov-jdk14-139.jar:/travlogy/lib_tbo/commons-httpclient-3.1.jar:/travlogy/lib_tbo/httpclient-4.5.1.jar:/travlogy/lib_tbo/json-simple-1.1.1.jar:/travlogy/lib_tbo/tbo-process.jar:/travlogy/lib_tbo/commons-codec-1.10.jar:/travlogy/lib_tbo/commons-logging-1.2.jar:/travlogy/lib_tbo/httpcore-4.4.1.jar:/travlogy/lib_tbo/log4j-1.2.8.jar:/travlogy/lib_tbo/commons-collections-3.2.1.jar:/travlogy/lib_tbo/commons-pool-20030825.183949.jar:/travlogy/lib_tbo/httpcore-4.4.3.jar:/travlogy/lib_tbo/mysql-connector-java-8.0.18.jar:/travlogy/lib_tbo/xstream-1.3.jar:/travlogy/lib_tbo/commons-dbcp-20030825.184428.jar:/travlogy/lib_tbo/gson-2.2.2.jar:/travlogy/lib_tbo/httpcore-4.4.4.jar:/travlogy/lib_tbo/org.apache.httpcomponents.httpclient_4.2.5.jar:/travlogy/lib_tbo/tbo-process-o.jar: com.tboprocess.availability.TBOProcess > /travlogy/logs/tboprocess.log 2>&1 &
+
+
+
+#java -server -cp  :/travlogy/lib_tbo/bcprov-jdk14-139.jar:/travlogy/lib_tbo/commons-httpclient-3.1.jar:/travlogy/lib_tbo/httpclient-4.5.1.jar:/travlogy/lib_tbo/json-simple-1.1.1.jar:/travlogy/lib_tbo/tbo-process.jar:/travlogy/lib_tbo/commons-codec-1.10.jar:/travlogy/lib_tbo/commons-logging-1.2.jar:/travlogy/lib_tbo/httpcore-4.4.1.jar:/travlogy/lib_tbo/log4j-1.2.8.jar:/travlogy/lib_tbo/commons-collections-3.2.1.jar:/travlogy/lib_tbo/commons-pool-20030825.183949.jar:/travlogy/lib_tbo/httpcore-4.4.3.jar:/travlogy/lib_tbo/mysql-connector-java-8.0.18.jar:/travlogy/lib_tbo/xstream-1.3.jar:/travlogy/lib_tbo/commons-dbcp-20030825.184428.jar:/travlogy/lib_tbo/gson-2.2.2.jar:/travlogy/lib_tbo/httpcore-4.4.4.jar:/travlogy/lib_tbo/org.apache.httpcomponents.httpclient_4.2.5.jar:/travlogy/lib_tbo/tbo-process-o.jar: com.tboprocess.booking.TBOBookingProcess >> /travlogy/logs/tbobooking.log 2>&1 &

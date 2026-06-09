@@ -1,0 +1,1388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowViewLayout Version="1.2">
+  <StrutsActivity path="/validateCreditCardhotel.do" location="3908,1630" dimension="332,88" />
+  <StrutsActivity path="/validateCreditCard.do" location="2950,1630" dimension="202,88" />
+  <StrutsActivity path="/errorCreditCard.do" location="3270,1630" dimension="331,88" />
+  <StrutsActivity path="/credit.do" location="3223,1293" dimension="292,88" />
+  <StrutsActivity path="/credithotel.do" location="3769,1293" dimension="317,88" />
+  <StrutsActivity path="/HotelFareDetailAction.do" location="3859,3280" dimension="321,88" />
+  <StrutsActivity path="/PrintActionHotel.do" location="2734,2489" dimension="294,88" />
+  <StrutsActivity path="/Hotelsuccessfull.do" location="2559,2152" dimension="295,88" />
+  <StrutsActivity path="/HotelSearchProgress.do" location="363,3562" dimension="317,88" />
+  <StrutsActivity path="/ContinueHotelBook.do" location="0,3280" dimension="352,88" />
+  <StrutsActivity path="/HotelSort.do" location="452,3280" dimension="294,88" />
+  <StrutsActivity path="/Hotelsorting.do" location="627,2528" dimension="356,88" />
+  <StrutsActivity path="/Hotelbooking.do" location="2469,2810" dimension="295,88" />
+  <StrutsActivity path="/changetraveller.do" location="3490,3280" dimension="324,88" />
+  <StrutsActivity path="/Hotelbookingnext.do" location="2864,2810" dimension="301,88" />
+  <StrutsActivity path="/HotelroomAction.do" location="4228,3562" dimension="296,88" />
+  <StrutsActivity path="/HotelOverviewAction.do" location="0,3562" dimension="318,88" />
+  <StrutsActivity path="/HotelattractionAction.do" location="4225,3280" dimension="319,88" />
+  <StrutsActivity path="/HotelserviceAction.do" location="1803,3562" dimension="307,88" />
+  <StrutsActivity path="/HotelFacilitiesAction.do" location="1446,3562" dimension="312,88" />
+  <StrutsActivity path="/hotels.do" location="3199,3562" dimension="299,88" />
+  <StrutsActivity path="/hotelsearch.do" location="213,2528" dimension="314,88" />
+  <StrutsActivity path="/hotelbookingdeal.do" location="2155,3562" dimension="304,88" />
+  <StrutsActivity path="/SaveHotelBookingDetails.do" location="16,2152" dimension="344,88" />
+  <StrutsActivity path="/StoreHotelDtls.do" location="0,2340" dimension="376,88" />
+  <StrutsActivity path="/hoteldetails.do" location="1087,3562" dimension="314,88" />
+  <StrutsActivity path="/SelectCAR.do" location="4427,2489" dimension="210,88" />
+  <StrutsActivity path="/bookCar.do" location="950,3844" dimension="186,88" />
+  <StrutsActivity path="/twowaycar.do" location="1544,3280" dimension="242,88" />
+  <StrutsActivity path="/payment.do" location="2804,1967" dimension="202,88" />
+  <StrutsActivity path="/adminlogin.do" location="1131,2985" dimension="270,88" />
+  <StrutsActivity path="/adminlogout.do" location="2131,2985" dimension="278,88" />
+  <StrutsActivity path="/LoadCustomerForm.do" location="3886,3562" dimension="297,88" />
+  <StrutsActivity path="/PrintAction.do" location="2023,2489" dimension="271,88" />
+  <StrutsActivity path="/PrintgoAirAction.do" location="3226,2489" dimension="296,88" />
+  <StrutsActivity path="/index.do" location="2423,1643" dimension="227,88" />
+  <StrutsActivity path="/home.do" location="2461,1831" dimension="264,88" />
+  <StrutsActivity path="/hotindiandeals.do" location="0,3844" dimension="285,88" />
+  <StrutsActivity path="/bookhotindiandeal.do" location="2504,3562" dimension="303,88" />
+  <StrutsActivity path="/serapthome.do" location="1764,2810" dimension="321,88" />
+  <StrutsActivity path="/airlinedeal.do" location="1275,337" dimension="289,88" />
+  <StrutsActivity path="/indianholidays.do" location="2693,525" dimension="304,88" />
+  <StrutsActivity path="/internationalholidays.do" location="3097,525" dimension="336,88" />
+  <StrutsActivity path="/grouptours.do" location="665,2810" dimension="290,88" />
+  <StrutsActivity path="/carhomepage.do" location="4435,2152" dimension="195,88" />
+  <StrutsActivity path="/activate.do" location="1152,4126" dimension="201,88" />
+  <StrutsActivity path="/serviceapts.do" location="1763,2998" dimension="323,88" />
+  <StrutsActivity path="/aptssearch.do" location="1252,2528" dimension="338,88" />
+  <StrutsActivity path="/bookingdeal.do" location="3117,3280" dimension="328,88" />
+  <StrutsActivity path="/SaveBookingDetails.do" location="1033,2152" dimension="368,88" />
+  <StrutsActivity path="/StoreServiceAptDtls.do" location="1028,2340" dimension="378,88" />
+  <StrutsActivity path="/apartmentdetails.do" location="3530,2810" dimension="338,88" />
+  <StrutsActivity path="/register.do" location="4156,2152" dimension="226,88" />
+  <StrutsActivity path="/registerFare.do" location="0,0" dimension="248,88" />
+  <StrutsActivity path="/login.do" location="3888,2152" dimension="213,88" />
+  <StrutsActivity path="/signup.do" location="3603,2152" dimension="219,88" />
+  <StrutsActivity path="/logout.do" location="886,4126" dimension="221,88" />
+  <StrutsActivity path="/RegistrationAction.do" location="4160,2489" dimension="218,88" />
+  <StrutsActivity path="/RegistrationFareAction.do" location="15,337" dimension="218,88" />
+  <StrutsActivity path="/ForgotpasswordAction.do" location="2205,3280" dimension="264,88" />
+  <StrutsActivity path="/LoadProfileAction.do" location="183,2810" dimension="239,88" />
+  <StrutsActivity path="/UserLoginAction.do" location="3878,2489" dimension="233,88" />
+  <StrutsActivity path="/UserSignUpAction.do" location="3592,2489" dimension="241,88" />
+  <StrutsActivity path="/UserReSignUpAction.do" location="295,1011" dimension="254,88" />
+  <StrutsActivity path="/updateProfileAction.do" location="0,3147" dimension="251,88" />
+  <StrutsActivity path="/ChangePasswordAction.do" location="351,3147" dimension="269,88" />
+  <StrutsActivity path="/flights.do" location="3543,3562" dimension="298,88" />
+  <StrutsActivity path="/search.do" location="1660,1643" dimension="282,88" />
+  <StrutsActivity path="/searchprogress.do" location="0,1643" dimension="324,88" />
+  <StrutsActivity path="/searchpnrprogress.do" location="326,674" dimension="344,88" />
+  <StrutsActivity path="/refineAction.do" location="2042,1643" dimension="280,88" />
+  <StrutsActivity path="/refineReturnAction.do" location="424,1643" dimension="313,88" />
+  <StrutsActivity path="/TermsConditionsAction.do" location="330,3844" dimension="265,88" />
+  <StrutsActivity path="/FareTermsConditionsAction.do" location="640,3844" dimension="265,88" />
+  <StrutsActivity path="/GeneralTermsConditionsAction.do" location="2852,3562" dimension="302,88" />
+  <StrutsActivity path="/fareBreakup.do" location="725,3562" dimension="317,88" />
+  <StrutsActivity path="/sortingPaginationFlight.do" location="1227,1643" dimension="333,88" />
+  <StrutsActivity path="/oneway.do" location="836,1643" dimension="291,88" />
+  <StrutsActivity path="/onewaytemp.do" location="791,3280" dimension="317,88" />
+  <StrutsActivity path="/twoway.do" location="1208,3280" dimension="291,88" />
+  <StrutsActivity path="/passengerDetails.do" location="333,337" dimension="331,88" />
+  <StrutsActivity path="/PNRgenerate.do" location="528,4126" dimension="313,88" />
+  <StrutsActivity path="/PNRsuccessfull.do" location="1793,2152" dimension="320,88" />
+  <StrutsActivity path="/PNRsuccessfullGoAir.do" location="3201,2152" dimension="346,88" />
+  <StrutsActivity path="/CreditCard.do" location="2213,2152" dimension="301,88" />
+  <StrutsActivity path="/guestDetails.do" location="1446,3134" dimension="272,88" />
+  <StrutsActivity path="/packagedeal.do" location="2714,713" dimension="292,88" />
+  <StrutsActivity path="/groupdeal.do" location="669,2998" dimension="282,88" />
+  <StrutsActivity path="/sortingDeals.do" location="1694,713" dimension="254,88" />
+  <StrutsActivity path="/topcategorylist.do" location="2426,2019" dimension="333,88" />
+  <StrutsActivity path="/airlinepackagedeal.do" location="1344,525" dimension="303,88" />
+  <StrutsActivity path="/guestDetailsAirline.do" location="1916,149" dimension="299,88" />
+  <StrutsActivity path="/airlinepackageratings.do" location="1926,337" dimension="278,88" />
+  <StrutsActivity path="/guestDetailsPackage.do" location="2304,337" dimension="299,88" />
+  <StrutsActivity path="/packageratings.do" location="2315,525" dimension="278,88" />
+  <StrutsActivity path="hotelsuccessgloble;6" location="2954,2158" dimension="202,75" />
+  <StrutsActivity path="gohome;6" location="1515,2810" dimension="134,75" />
+  <StrutsActivity path="error;6" location="193,4126" dimension="132,75" />
+  <StrutsActivity path="errorhotel;6" location="4424,3844" dimension="156,75" />
+  <StrutsActivity path="errorpnr;6" location="0,4126" dimension="148,75" />
+  <StrutsActivity path="errortimeout;6" location="4003,3844" dimension="168,75" />
+  <StrutsActivity path="noflights;6" location="3554,3844" dimension="182,75" />
+  <StrutsActivity path="timeout;6" location="3781,3844" dimension="177,75" />
+  <StrutsActivity path="registrationfailure;6" location="1738,3844" dimension="231,75" />
+  <StrutsActivity path="erroradmin;6" location="370,4126" dimension="113,75" />
+  <StrutsActivity path="gomain;6" location="2494,1468" dimension="85,75" />
+  <StrutsActivity path="sessionExpire;6" location="2536,3844" dimension="212,75" />
+  <StrutsActivity path="homepage;6" location="916,1293" dimension="154,75" />
+  <StrutsActivity path="goadmin;6" location="1211,2810" dimension="109,75" />
+  <StrutsActivity path="adminlogout;6" location="2211,2810" dimension="117,75" />
+  <StrutsActivity path="intpackage;6" location="3305,3844" dimension="204,75" />
+  <StrutsActivity path="dompackage;6" location="2793,3844" dimension="212,75" />
+  <StrutsActivity path="gotocustomersupport;6" location="3050,3844" dimension="210,75" />
+  <StrutsActivity path="sitemap;6" location="4216,3844" dimension="163,75" />
+  <StrutsActivity path="gotohotels;6" location="471,2158" dimension="165,75" />
+  <StrutsActivity path="gotoserviceapts;6" location="1501,2158" dimension="247,75" />
+  <StrutsActivity path="apartmentdetails;6" location="3968,2816" dimension="319,75" />
+  <StrutsActivity path="getpassengerdetails;6" location="764,343" dimension="249,75" />
+  <StrutsActivity path="getpassengerdetailshotel;6" location="3265,2816" dimension="220,75" />
+  <StrutsActivity path="carpassengerdetails;6" location="1886,3286" dimension="227,75" />
+  <StrutsActivity path="gocreditcard;6" location="1181,3844" dimension="235,75" />
+  <StrutsActivity path="godonecard;6" location="1461,3844" dimension="232,75" />
+  <StrutsActivity path="goitzcardcar;6" location="2014,3844" dimension="219,75" />
+  <StrutsActivity path="gohotellink;6" location="2278,3844" dimension="213,75" />
+  <StrutsActivity path="/WEB-INF/credit/error/Errorcreditcardhotel.jsp" location="3766,1818" dimension="253,49" />
+  <StrutsActivity path="/WEB-INF/credit/jsp/Validatecreditcardhotel.jsp" location="4119,1818" dimension="257,49" />
+  <StrutsActivity path="/WEB-INF/credit/jsp/creditcardhotel.jsp" location="3964,1481" dimension="219,49" />
+  <StrutsActivity path="/WEB-INF/credit/error/Errorcreditcard.jsp" location="3094,1818" dimension="229,49" />
+  <StrutsActivity path="/WEB-INF/credit/jsp/Validatecreditcard.jsp" location="3423,1818" dimension="233,49" />
+  <StrutsActivity path="/WEB-INF/credit/jsp/creditcard.jsp" location="2953,1481" dimension="195,49" />
+  <StrutsActivity path="/WEB-INF/credit/jsp/Errorcreditcard.jsp" location="3326,1481" dimension="219,49" />
+  <StrutsActivity path="/WEB-INF/credit/error.jsp" location="3645,1481" dimension="153,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelfare.jsp" location="3932,3468" dimension="175,49" />
+  <StrutsActivity path="/WEB-INF/hotels/PrintHotel.jsp" location="2792,2677" dimension="178,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelsuccess.jsp" location="2785,2340" dimension="192,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelprogress.jsp" location="423,3750" dimension="197,49" />
+  <StrutsActivity path="/WEB-INF/hotels/continuehotelbook.jsp" location="278,3468" dimension="219,49" />
+  <StrutsActivity path="/WEB-INF/hotels/resulthotel.jsp" location="497,2716" dimension="182,49" />
+  <StrutsActivity path="/WEB-INF/hotels/errorhotel.jsp" location="2454,2998" dimension="179,49" />
+  <StrutsActivity path="/WEB-INF/hotels/HotelPassDetails.jsp" location="2910,2998" dimension="210,49" />
+  <StrutsActivity path="/WEB-INF/hotels/changetraveller.jsp" location="3549,3468" dimension="206,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelroom.jsp" location="4286,3750" dimension="179,49" />
+  <StrutsActivity path="/WEB-INF/hotels/HotelOverview.jsp" location="58,3750" dimension="202,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelattraction.jsp" location="4283,3468" dimension="202,49" />
+  <StrutsActivity path="/WEB-INF/hotels/HotelService.jsp" location="1861,3750" dimension="191,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotelfacilities.jsp" location="1505,3750" dimension="193,49" />
+  <StrutsActivity path="/WEB-INF/hotels/searchhotelhome.jsp" location="3242,3750" dimension="213,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotel.jsp" location="476,2359" dimension="155,49" />
+  <StrutsActivity path="/WEB-INF/hotels/bookhotel.jsp" location="2218,3750" dimension="178,49" />
+  <StrutsActivity path="/WEB-INF/hotels/hotel_detail.jsp" location="1150,3750" dimension="187,49" />
+  <StrutsActivity path="/WEB-INF/select/result.jsp" location="4454,2677" dimension="157,49" />
+  <StrutsActivity path="/WEB-INF/select/form.jsp" location="4456,2340" dimension="152,49" />
+  <StrutsActivity path="/WEB-INF/select/terms.jsp" location="964,4032" dimension="157,49" />
+  <StrutsActivity path="/WEB-INF/select/Passenger_details.jsp" location="1723,3468" dimension="217,49" />
+  <StrutsActivity path="/WEB-INF/select/creditcard.jsp" location="2816,1818" dimension="178,49" />
+  <StrutsActivity path="/WEB-INF/jsp/menu.jsp" location="1000,3173" dimension="142,49" />
+  <StrutsActivity path="/WEB-INF/jsp/login.jsp" location="1242,3173" dimension="138,49" />
+  <StrutsActivity path="/WEB-INF/jsp/promptmsg.jsp" location="3950,3750" dimension="169,49" />
+  <StrutsActivity path="/WEB-INF/search/Print.jsp" location="2081,2677" dimension="156,49" />
+  <StrutsActivity path="/WEB-INF/search/pnrGenerate.jsp" location="2061,2340" dimension="195,49" />
+  <StrutsActivity path="/WEB-INF/search/PrintgoAir.jsp" location="3284,2677" dimension="181,49" />
+  <StrutsActivity path="/WEB-INF/search/pnrGenerate_Other.jsp" location="3260,2340" dimension="229,49" />
+  <StrutsActivity path="/WEB-INF/search/searchResults.jsp" location="1883,1850" dimension="201,49" />
+  <StrutsActivity path="/WEB-INF/hotdeals.jsp" location="73,4032" dimension="139,49" />
+  <StrutsActivity path="/WEB-INF/bookhotdeal.jsp" location="2577,3750" dimension="157,49" />
+  <StrutsActivity path="/WEB-INF/serviceApartment/resultapt.jsp" location="1306,2716" dimension="230,49" />
+  <StrutsActivity path="/WEB-INF/serviceApartment/serviceapt.jsp" location="1506,2359" dimension="237,49" />
+  <StrutsActivity path="/WEB-INF/serviceApartment/bookserviceapt.jsp" location="3151,3468" dimension="260,49" />
+  <StrutsActivity path="/WEB-INF/serviceApartment/service_apartment_detail.jsp" location="3759,2998" dimension="309,49" />
+  <StrutsActivity path="/WEB-INF/registration/register_user.jsp" location="4159,2340" dimension="221,49" />
+  <StrutsActivity path="/WEB-INF/registration/register_userfare.jsp" location="3,188" dimension="241,49" />
+  <StrutsActivity path="/WEB-INF/registration/login.jsp" location="3905,2340" dimension="179,49" />
+  <StrutsActivity path="/WEB-INF/registration/signup.jsp" location="3619,2340" dimension="188,49" />
+  <StrutsActivity path="/WEB-INF/jsp/registrationpromptmsg.jsp" location="4157,2677" dimension="224,49" />
+  <StrutsActivity path="/WEB-INF/registration/passengerDetails.jsp" location="379,525" dimension="239,49" />
+  <StrutsActivity path="/WEB-INF/registration/forgot_password.jsp" location="2158,3468" dimension="239,49" />
+  <StrutsActivity path="/WEB-INF/jsp/forgotpassmsg.jsp" location="2497,3468" dimension="187,49" />
+  <StrutsActivity path="/WEB-INF/registration/edit_profile.jsp" location="197,2998" dimension="211,49" />
+  <StrutsActivity path="/WEB-INF/registration/dealhome.jsp" location="3893,2677" dimension="203,49" />
+  <StrutsActivity path="/WEB-INF/errors/lowbalancemsg.jsp" location="3611,2677" dimension="203,49" />
+  <StrutsActivity path="/WEB-INF/search/searchPNRProgress.jsp" location="387,1199" dimension="228,49" />
+  <StrutsActivity path="/WEB-INF/registration/reregister_user.jsp" location="307,862" dimension="231,49" />
+  <StrutsActivity path="/WEB-INF/searchflights.jsp" location="3612,3750" dimension="159,49" />
+  <StrutsActivity path="/WEB-INF/dealhome.jsp" location="921,1481" dimension="144,49" />
+  <StrutsActivity path="/WEB-INF/search/searchProgress.jsp" location="58,1850" dimension="208,49" />
+  <StrutsActivity path="/WEB-INF/search/onewayResults.jsp" location="878,1850" dimension="207,49" />
+  <StrutsActivity path="/WEB-INF/registration/IndoFlights_tnc.jsp" location="347,4032" dimension="231,49" />
+  <StrutsActivity path="/general/creditcard.jsp" location="703,4032" dimension="139,49" />
+  <StrutsActivity path="/general/generaltc.jsp" location="2935,3750" dimension="136,49" />
+  <StrutsActivity path="/WEB-INF/search/fareBreakup.jsp" location="787,3750" dimension="193,49" />
+  <StrutsActivity path="/WEB-INF/search/twowayResults.jsp" location="818,3468" dimension="207,49" />
+  <StrutsActivity path="/WEB-INF/search/FareBreakUpDetails.jsp" location="1255,3468" dimension="228,49" />
+  <StrutsActivity path="/WEB-INF/home.jsp" location="1520,2985" dimension="124,49" />
+  <StrutsActivity path="/WEB-INF/MutliMonthCalendar/pages/mmc-core/mmc-cal-host.jsp" location="2729,3468" dimension="343,49" />
+  <StrutsActivity path="/WEB-INF/jsp/packagedealsummary.jsp" location="1686,921" dimension="219,49" />
+  <StrutsActivity path="/WEB-INF/jsp/packagedealsummary_home.jsp" location="2544,921" dimension="251,49" />
+  <StrutsActivity path="/WEB-INF/jsp/PackagedealDetails.jsp" location="2938,921" dimension="208,49" />
+  <StrutsActivity path="/WEB-INF/jsp/grouptoursummary.jsp" location="706,3186" dimension="207,49" />
+  <StrutsActivity path="/WEB-INF/jsp/airlinedealsummary.jsp" location="2048,732" dimension="207,49" />
+  <StrutsActivity path="/WEB-INF/jsp/airlinedealsummary_home.jsp" location="1057,732" dimension="239,49" />
+  <StrutsActivity path="/WEB-INF/jsp/AirlinedealDetails.jsp" location="1397,732" dimension="197,49" />
+  <StrutsActivity path="/WEB-INF/airline/airline.jsp" location="1986,0" dimension="158,49" />
+  <StrutsActivity path="/WEB-INF/error.jsp" location="198,4301" dimension="122,49" />
+  <StrutsActivity path="/WEB-INF/errorhotel.jsp" location="4429,4019" dimension="146,49" />
+  <StrutsActivity path="/WEB-INF/errorpnr.jsp" location="5,4301" dimension="138,49" />
+  <StrutsActivity path="/WEB-INF/errortimeout.jsp" location="4008,4019" dimension="158,49" />
+  <StrutsActivity path="/WEB-INF/errors/noflights.jsp" location="3559,4019" dimension="172,49" />
+  <StrutsActivity path="/WEB-INF/errors/timeout.jsp" location="3786,4019" dimension="167,49" />
+  <StrutsActivity path="/WEB-INF/errors/RegistrationFailure.jsp" location="1743,4019" dimension="221,49" />
+  <StrutsActivity path="/erroradmin.jsp" location="375,4301" dimension="103,49" />
+  <StrutsActivity path="/WEB-INF/errors/sessionexpired.jsp" location="2541,4019" dimension="202,49" />
+  <StrutsActivity path="/WEB-INF/package/intpackage.jsp" location="3310,4019" dimension="194,49" />
+  <StrutsActivity path="/WEB-INF/package/dompackage.jsp" location="2798,4019" dimension="202,49" />
+  <StrutsActivity path="/WEB-INF/jsp/CustomerSupport.jsp" location="3055,4019" dimension="200,49" />
+  <StrutsActivity path="/WEB-INF/jsp/sitemap.jsp" location="4221,4019" dimension="153,49" />
+  <StrutsActivity path="/WEB-INF/search/redirect_creditcard.jsp" location="1186,4019" dimension="225,49" />
+  <StrutsActivity path="/WEB-INF/search/redirect_donecard.jsp" location="1466,4019" dimension="222,49" />
+  <StrutsActivity path="/WEB-INF/search/redirect_itzcard.jsp" location="2019,4019" dimension="209,49" />
+  <StrutsActivity path="/WEB-INF/hotels/redirect_hotels.jsp" location="2283,4019" dimension="203,49" />
+  <StrutsTransition id="/adminlogin.do,success,/WEB-INF/jsp/menu.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1176,3073" />
+      <AbsolutePoint location="1176,3123" />
+      <AbsolutePoint location="1071,3123" />
+      <AbsolutePoint location="1071,3173" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/refineReturnAction.do,twowayresult,/WEB-INF/search/onewayResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="580,1731" />
+      <AbsolutePoint location="580,1766" />
+      <AbsolutePoint location="913,1766" />
+      <AbsolutePoint location="913,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/fareBreakup.do,result,/WEB-INF/search/fareBreakup.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="883,3650" />
+      <AbsolutePoint location="883,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/SaveBookingDetails.do,store_book_dtls,/StoreServiceAptDtls.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1217,2240" />
+      <AbsolutePoint location="1217,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/credit.do,error,/WEB-INF/credit/error.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3442,1381" />
+      <AbsolutePoint location="3442,1431" />
+      <AbsolutePoint location="3684,1431" />
+      <AbsolutePoint location="3684,1481" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/sortingPaginationFlight.do,searchresult,/WEB-INF/search/searchResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1477,1731" />
+      <AbsolutePoint location="1477,1796" />
+      <AbsolutePoint location="1908,1796" />
+      <AbsolutePoint location="1908,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="adminlogout;6,null,/adminlogout.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2270,2885" />
+      <AbsolutePoint location="2270,2985" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/credit/jsp/creditcardhotel.jsp,null,/validateCreditCardhotel.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4074,1530" />
+      <AbsolutePoint location="4074,1630" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/search/pnrGenerate.jsp,null,/PrintAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2159,2389" />
+      <AbsolutePoint location="2159,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/edit_profile.jsp,null,/ChangePasswordAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="329,3047" />
+      <AbsolutePoint location="329,3112" />
+      <AbsolutePoint location="418,3112" />
+      <AbsolutePoint location="418,3147" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/packagedeal.do,viewoneliner,/WEB-INF/jsp/packagedealsummary_home.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2860,801" />
+      <AbsolutePoint location="2860,891" />
+      <AbsolutePoint location="2733,891" />
+      <AbsolutePoint location="2733,921" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/register_userfare.jsp,null,/RegistrationFareAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="63,237" />
+      <AbsolutePoint location="63,287" />
+      <AbsolutePoint location="69,287" />
+      <AbsolutePoint location="69,337" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/packagedeal.do,viewsummary,/WEB-INF/jsp/packagedealsummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2763,801" />
+      <AbsolutePoint location="2763,861" />
+      <AbsolutePoint location="1850,861" />
+      <AbsolutePoint location="1850,921" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/twowaycar.do,passenger_details,/WEB-INF/select/Passenger_details.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1665,3368" />
+      <AbsolutePoint location="1665,3418" />
+      <AbsolutePoint location="1778,3418" />
+      <AbsolutePoint location="1778,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/RegistrationAction.do,registrationpage,/WEB-INF/registration/register_user.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4324,2489" />
+      <AbsolutePoint location="4325,2389" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/Hotelbookingnext.do,hotel_booknext,/WEB-INF/hotels/HotelPassDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3015,2898" />
+      <AbsolutePoint location="3015,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="intpackage;6,null,/WEB-INF/package/intpackage.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3407,3919" />
+      <AbsolutePoint location="3407,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserLoginAction.do,loginFailure,/WEB-INF/registration/login.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4053,2489" />
+      <AbsolutePoint location="4053,2439" />
+      <AbsolutePoint location="4040,2439" />
+      <AbsolutePoint location="4040,2389" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/onewaytemp.do,FareBreakupDtls,/WEB-INF/search/FareBreakUpDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1028,3368" />
+      <AbsolutePoint location="1028,3403" />
+      <AbsolutePoint location="1312,3403" />
+      <AbsolutePoint location="1312,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/guestDetailsPackage.do,userstatus,/packageratings.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2454,425" />
+      <AbsolutePoint location="2454,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/select/creditcard.jsp,null,/payment.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2861,1867" />
+      <AbsolutePoint location="2861,1917" />
+      <AbsolutePoint location="2855,1917" />
+      <AbsolutePoint location="2855,1967" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/StoreServiceAptDtls.do,store_service_booking_dtls,/aptssearch.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1217,2428" />
+      <AbsolutePoint location="1217,2478" />
+      <AbsolutePoint location="1337,2478" />
+      <AbsolutePoint location="1337,2528" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/searchpnrprogress.do,searchrelogin,/WEB-INF/registration/reregister_user.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="412,762" />
+      <AbsolutePoint location="412,812" />
+      <AbsolutePoint location="422,812" />
+      <AbsolutePoint location="422,862" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/bookhotindiandeal.do,bookhotindiandeal,/WEB-INF/bookhotdeal.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2655,3650" />
+      <AbsolutePoint location="2655,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/internationalholidays.do,internationalHolidaysHome,/packagedeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3265,613" />
+      <AbsolutePoint location="3265,663" />
+      <AbsolutePoint location="2957,663" />
+      <AbsolutePoint location="2957,713" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/apartmentdetails.do,aptsdetails,/WEB-INF/serviceApartment/service_apartment_detail.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3699,2898" />
+      <AbsolutePoint location="3699,2948" />
+      <AbsolutePoint location="3836,2948" />
+      <AbsolutePoint location="3836,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/packageratings.do,viewdetail,/packagedeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2523,613" />
+      <AbsolutePoint location="2523,663" />
+      <AbsolutePoint location="2763,663" />
+      <AbsolutePoint location="2763,713" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/SelectCAR.do,carhome123,/WEB-INF/select/result.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4532,2577" />
+      <AbsolutePoint location="4532,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/dealhome.jsp,null,/searchprogress.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="957,1530" />
+      <AbsolutePoint location="957,1593" />
+      <AbsolutePoint location="162,1593" />
+      <AbsolutePoint location="162,1643" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/hotelbookingdeal.do,booknow,/WEB-INF/hotels/bookhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2307,3650" />
+      <AbsolutePoint location="2307,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelroomAction.do,viewmainpage,/WEB-INF/hotels/hotelroom.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4376,3650" />
+      <AbsolutePoint location="4376,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/twoway.do,FareBreakupDtls,/WEB-INF/search/FareBreakUpDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1426,3368" />
+      <AbsolutePoint location="1426,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/search/pnrGenerate_Other.jsp,null,/PrintgoAirAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3374,2389" />
+      <AbsolutePoint location="3374,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/CreditCard.do,pnr_generatecredit,/WEB-INF/search/pnrGenerate.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2364,2240" />
+      <AbsolutePoint location="2364,2290" />
+      <AbsolutePoint location="2207,2290" />
+      <AbsolutePoint location="2207,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/payment.do,payment_details,/WEB-INF/select/creditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2956,1967" />
+      <AbsolutePoint location="2956,1917" />
+      <AbsolutePoint location="2950,1917" />
+      <AbsolutePoint location="2950,1867" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/credithotel.do,error,/WEB-INF/credit/error.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3848,1381" />
+      <AbsolutePoint location="3848,1431" />
+      <AbsolutePoint location="3760,1431" />
+      <AbsolutePoint location="3760,1481" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/index.do,homepage,/home.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2593,1731" />
+      <AbsolutePoint location="2593,1831" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/validateCreditCardhotel.do,error,/WEB-INF/credit/error/Errorcreditcardhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3991,1718" />
+      <AbsolutePoint location="3991,1753" />
+      <AbsolutePoint location="3892,1753" />
+      <AbsolutePoint location="3892,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinepackageratings.do,viewdetail,/airlinepackagedeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1996,425" />
+      <AbsolutePoint location="1996,475" />
+      <AbsolutePoint location="1571,475" />
+      <AbsolutePoint location="1571,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gomain;6,null,/index.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2536,1543" />
+      <AbsolutePoint location="2536,1643" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/sortingDeals.do,viewsummary,/WEB-INF/jsp/packagedealsummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1757,801" />
+      <AbsolutePoint location="1757,831" />
+      <AbsolutePoint location="1741,831" />
+      <AbsolutePoint location="1741,921" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  
+  <StrutsTransition id="/FareTermsConditionsAction.do,termsConditionsAction,/general/creditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="772,3932" />
+      <AbsolutePoint location="772,4032" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinepackagedeal.do,viewoneliner,/WEB-INF/jsp/airlinedealsummary_home.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1394,613" />
+      <AbsolutePoint location="1394,663" />
+      <AbsolutePoint location="1177,663" />
+      <AbsolutePoint location="1177,732" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/packageratings.do,viewsummary,/WEB-INF/jsp/airlinedealsummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2384,613" />
+      <AbsolutePoint location="2384,663" />
+      <AbsolutePoint location="2220,663" />
+      <AbsolutePoint location="2220,732" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/bookCar.do,termscar,/WEB-INF/select/terms.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1043,3932" />
+      <AbsolutePoint location="1043,4032" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/PrintgoAirAction.do,printgoairpage,/WEB-INF/search/PrintgoAir.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3374,2577" />
+      <AbsolutePoint location="3374,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/passengerDetails.do,passenger_details,/WEB-INF/registration/passengerDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="498,425" />
+      <AbsolutePoint location="498,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/hotels/hotelsuccess.jsp,null,/PrintActionHotel.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2881,2389" />
+      <AbsolutePoint location="2881,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/groupdeal.do,viewsummary,/WEB-INF/jsp/grouptoursummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="810,3086" />
+      <AbsolutePoint location="810,3186" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelattractionAction.do,viewmainpage,/WEB-INF/hotels/hotelattraction.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4384,3368" />
+      <AbsolutePoint location="4384,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/credit/jsp/creditcard.jsp,null,/validateCreditCard.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3051,1530" />
+      <AbsolutePoint location="3051,1630" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="getpassengerdetailshotel;6,null,/WEB-INF/hotels/HotelPassDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3375,2891" />
+      <AbsolutePoint location="3375,2948" />
+      <AbsolutePoint location="3085,2948" />
+      <AbsolutePoint location="3085,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="godonecard;6,null,/WEB-INF/search/redirect_donecard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1577,3919" />
+      <AbsolutePoint location="1577,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gohotellink;6,null,/WEB-INF/hotels/redirect_hotels.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2384,3919" />
+      <AbsolutePoint location="2384,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/flights.do,flightSearch,/WEB-INF/searchflights.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3692,3650" />
+      <AbsolutePoint location="3692,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/LoadProfileAction.do,editProfilepage,/WEB-INF/registration/edit_profile.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="303,2898" />
+      <AbsolutePoint location="303,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelFacilitiesAction.do,viewmainpage,/WEB-INF/hotels/hotelfacilities.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1602,3650" />
+      <AbsolutePoint location="1602,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="getpassengerdetails;6,null,/WEB-INF/registration/passengerDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="888,418" />
+      <AbsolutePoint location="888,475" />
+      <AbsolutePoint location="578,475" />
+      <AbsolutePoint location="578,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/signup.do,signuppage,/WEB-INF/registration/signup.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3713,2240" />
+      <AbsolutePoint location="3713,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/login.jsp,null,/UserLoginAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3950,2389" />
+      <AbsolutePoint location="3950,2439" />
+      <AbsolutePoint location="3937,2439" />
+      <AbsolutePoint location="3937,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/reregister_user.jsp,null,/UserReSignUpAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="364,911" />
+      <AbsolutePoint location="364,961" />
+      <AbsolutePoint location="359,961" />
+      <AbsolutePoint location="359,1011" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserSignUpAction.do,loginFailure,/WEB-INF/registration/signup.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3773,2489" />
+      <AbsolutePoint location="3773,2439" />
+      <AbsolutePoint location="3760,2439" />
+      <AbsolutePoint location="3760,2389" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="registrationfailure;6,null,/WEB-INF/errors/RegistrationFailure.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1853,3919" />
+      <AbsolutePoint location="1853,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinepackagedeal.do,viewdetail,/WEB-INF/jsp/AirlinedealDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1495,613" />
+      <AbsolutePoint location="1495,732" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelOverviewAction.do,viewmainpage,/WEB-INF/hotels/HotelOverview.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="159,3650" />
+      <AbsolutePoint location="159,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/validateCreditCardhotel.do,success,/WEB-INF/credit/jsp/Validatecreditcardhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4157,1718" />
+      <AbsolutePoint location="4157,1753" />
+      <AbsolutePoint location="4247,1753" />
+      <AbsolutePoint location="4247,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinepackagedeal.do,viewsummary,/WEB-INF/jsp/airlinedealsummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1596,613" />
+      <AbsolutePoint location="1596,663" />
+      <AbsolutePoint location="2082,663" />
+      <AbsolutePoint location="2082,732" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/dealhome.jsp,null,/search.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1029,1530" />
+      <AbsolutePoint location="1029,1593" />
+      <AbsolutePoint location="1801,1593" />
+      <AbsolutePoint location="1801,1643" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/register.do,registrationpage,/WEB-INF/registration/register_user.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4269,2240" />
+      <AbsolutePoint location="4269,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/RegistrationFareAction.do,registrationsuccess,/WEB-INF/registration/passengerDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="124,425" />
+      <AbsolutePoint location="124,475" />
+      <AbsolutePoint location="418,475" />
+      <AbsolutePoint location="418,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/credit.do,creditcard,/WEB-INF/credit/jsp/creditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3296,1381" />
+      <AbsolutePoint location="3296,1431" />
+      <AbsolutePoint location="3051,1431" />
+      <AbsolutePoint location="3051,1481" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/Hotelbooking.do,errorhotel,/WEB-INF/hotels/errorhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2543,2898" />
+      <AbsolutePoint location="2543,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/aptssearch.do,aptsresult,/WEB-INF/serviceApartment/resultapt.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1421,2616" />
+      <AbsolutePoint location="1421,2716" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/home.do,viewmainpage,/topcategorylist.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2593,1919" />
+      <AbsolutePoint location="2593,2019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="homepage;6,null,/WEB-INF/dealhome.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="993,1368" />
+      <AbsolutePoint location="993,1481" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/StoreHotelDtls.do,store_service_booking_dtls,/hotelsearch.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="188,2428" />
+      <AbsolutePoint location="188,2478" />
+      <AbsolutePoint location="292,2478" />
+      <AbsolutePoint location="292,2528" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/select/form.jsp,null,/SelectCAR.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4532,2389" />
+      <AbsolutePoint location="4532,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/validateCreditCard.do,success,/WEB-INF/credit/jsp/Validatecreditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3126,1718" />
+      <AbsolutePoint location="3126,1753" />
+      <AbsolutePoint location="3482,1753" />
+      <AbsolutePoint location="3482,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/RegistrationAction.do,registrationsuccess,/WEB-INF/jsp/registrationpromptmsg.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4269,2577" />
+      <AbsolutePoint location="4269,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/register_user.jsp,null,/RegistrationAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4214,2389" />
+      <AbsolutePoint location="4215,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="sitemap;6,null,/WEB-INF/jsp/sitemap.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4297,3919" />
+      <AbsolutePoint location="4297,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserReSignUpAction.do,searchpnrprogress,/WEB-INF/search/searchPNRProgress.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="422,1099" />
+      <AbsolutePoint location="422,1149" />
+      <AbsolutePoint location="444,1149" />
+      <AbsolutePoint location="444,1199" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/Hotelsorting.do,hotelresult,/WEB-INF/hotels/resulthotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="805,2616" />
+      <AbsolutePoint location="805,2666" />
+      <AbsolutePoint location="633,2666" />
+      <AbsolutePoint location="633,2716" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/credithotel.do,creditcardhotel,/WEB-INF/credit/jsp/creditcardhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4006,1381" />
+      <AbsolutePoint location="4006,1431" />
+      <AbsolutePoint location="4074,1431" />
+      <AbsolutePoint location="4074,1481" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/ContinueHotelBook.do,continuehotelbook,/WEB-INF/hotels/continuehotelbook.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="176,3368" />
+      <AbsolutePoint location="176,3418" />
+      <AbsolutePoint location="332,3418" />
+      <AbsolutePoint location="332,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="goadmin;6,null,/adminlogin.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1266,2885" />
+      <AbsolutePoint location="1266,2985" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="error;6,null,/WEB-INF/error.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="259,4201" />
+      <AbsolutePoint location="259,4301" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="errorhotel;6,null,/WEB-INF/errorhotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4502,3919" />
+      <AbsolutePoint location="4502,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/RegistrationFareAction.do,registrationpage,/WEB-INF/registration/register_userfare.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="178,337" />
+      <AbsolutePoint location="178,287" />
+      <AbsolutePoint location="184,287" />
+      <AbsolutePoint location="184,237" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/login.do,loginpage,/WEB-INF/registration/login.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3995,2240" />
+      <AbsolutePoint location="3995,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="erroradmin;6,null,/erroradmin.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="426,4201" />
+      <AbsolutePoint location="426,4301" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="goitzcardcar;6,null,/WEB-INF/search/redirect_itzcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2123,3919" />
+      <AbsolutePoint location="2123,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gotocustomersupport;6,null,/WEB-INF/jsp/CustomerSupport.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3155,3919" />
+      <AbsolutePoint location="3155,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gotoserviceapts;6,null,/WEB-INF/serviceApartment/serviceapt.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1625,2233" />
+      <AbsolutePoint location="1625,2359" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="timeout;6,null,/WEB-INF/errors/timeout.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3869,3919" />
+      <AbsolutePoint location="3869,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/SaveHotelBookingDetails.do,store_book_dtls,/StoreHotelDtls.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="188,2240" />
+      <AbsolutePoint location="188,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelSort.do,hotelsort,/WEB-INF/hotels/continuehotelbook.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="599,3368" />
+      <AbsolutePoint location="599,3418" />
+      <AbsolutePoint location="442,3418" />
+      <AbsolutePoint location="442,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserLoginAction.do,success,/WEB-INF/registration/dealhome.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3995,2577" />
+      <AbsolutePoint location="3995,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/ForgotpasswordAction.do,success,/WEB-INF/jsp/forgotpassmsg.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2425,3368" />
+      <AbsolutePoint location="2425,3418" />
+      <AbsolutePoint location="2590,3418" />
+      <AbsolutePoint location="2590,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/guestDetailsAirline.do,userstatus,/airlinepackageratings.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2065,237" />
+      <AbsolutePoint location="2065,337" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/errorCreditCard.do,success,/WEB-INF/credit/jsp/Validatecreditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3519,1718" />
+      <AbsolutePoint location="3519,1753" />
+      <AbsolutePoint location="3598,1753" />
+      <AbsolutePoint location="3598,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/GeneralTermsConditionsAction.do,generalTermsConditionsAction,/general/generaltc.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3003,3650" />
+      <AbsolutePoint location="3003,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/PNRsuccessfull.do,pnrsuccess,/WEB-INF/search/pnrGenerate.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1953,2240" />
+      <AbsolutePoint location="1953,2290" />
+      <AbsolutePoint location="2110,2290" />
+      <AbsolutePoint location="2110,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/ChangePasswordAction.do,editProfilepage,/WEB-INF/registration/edit_profile.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="552,3147" />
+      <AbsolutePoint location="552,3082" />
+      <AbsolutePoint location="382,3082" />
+      <AbsolutePoint location="382,3047" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="dompackage;6,null,/WEB-INF/package/dompackage.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2899,3919" />
+      <AbsolutePoint location="2899,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/serapthome.do,servAptHome,/serviceapts.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1924,2898" />
+      <AbsolutePoint location="1924,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/airline/airline.jsp,null,/guestDetailsAirline.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2065,49" />
+      <AbsolutePoint location="2065,149" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserReSignUpAction.do,loginFailure,/WEB-INF/registration/reregister_user.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="486,1011" />
+      <AbsolutePoint location="486,961" />
+      <AbsolutePoint location="480,961" />
+      <AbsolutePoint location="480,911" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/sortingPaginationFlight.do,searchresultret,/WEB-INF/search/onewayResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1311,1731" />
+      <AbsolutePoint location="1311,1766" />
+      <AbsolutePoint location="1051,1766" />
+      <AbsolutePoint location="1051,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinedeal.do,airlineDealsHome,/airlinepackagedeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1419,425" />
+      <AbsolutePoint location="1419,525" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="hotelsuccessgloble;6,null,/WEB-INF/hotels/hotelsuccess.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3055,2233" />
+      <AbsolutePoint location="3055,2290" />
+      <AbsolutePoint location="2929,2290" />
+      <AbsolutePoint location="2929,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelSearchProgress.do,hotelsearch,/WEB-INF/hotels/hotelprogress.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="521,3650" />
+      <AbsolutePoint location="521,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="apartmentdetails;6,null,/WEB-INF/serviceApartment/service_apartment_detail.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4128,2891" />
+      <AbsolutePoint location="4128,2948" />
+      <AbsolutePoint location="3991,2948" />
+      <AbsolutePoint location="3991,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/changetraveller.do,changetraveller,/WEB-INF/hotels/changetraveller.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3652,3368" />
+      <AbsolutePoint location="3652,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/airlinepackageratings.do,viewsummary,/WEB-INF/jsp/airlinedealsummary.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2135,425" />
+      <AbsolutePoint location="2135,663" />
+      <AbsolutePoint location="2151,663" />
+      <AbsolutePoint location="2151,732" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="sessionExpire;6,null,/WEB-INF/errors/sessionexpired.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2642,3919" />
+      <AbsolutePoint location="2642,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/searchpnrprogress.do,searchpnrprogress,/WEB-INF/search/searchPNRProgress.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="584,762" />
+      <AbsolutePoint location="584,812" />
+      <AbsolutePoint location="580,812" />
+      <AbsolutePoint location="580,1149" />
+      <AbsolutePoint location="558,1149" />
+      <AbsolutePoint location="558,1199" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/select/creditcard.jsp,null,/validateCreditCard.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2950,1818" />
+      <AbsolutePoint location="2950,1783" />
+      <AbsolutePoint location="3025,1783" />
+      <AbsolutePoint location="3025,1718" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelFareDetailAction.do,hotelfare,/WEB-INF/hotels/hotelfare.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4019,3368" />
+      <AbsolutePoint location="4019,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/index.do,searchresultpage,/WEB-INF/search/searchResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2479,1731" />
+      <AbsolutePoint location="2479,1796" />
+      <AbsolutePoint location="2059,1796" />
+      <AbsolutePoint location="2059,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/credit/jsp/Errorcreditcard.jsp,null,/errorCreditCard.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3436,1530" />
+      <AbsolutePoint location="3436,1630" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/errorCreditCard.do,error,/WEB-INF/credit/error/Errorcreditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3353,1718" />
+      <AbsolutePoint location="3353,1783" />
+      <AbsolutePoint location="3266,1783" />
+      <AbsolutePoint location="3266,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="errorpnr;6,null,/WEB-INF/errorpnr.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="74,4201" />
+      <AbsolutePoint location="74,4301" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="carpassengerdetails;6,null,/WEB-INF/select/Passenger_details.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1999,3361" />
+      <AbsolutePoint location="1999,3418" />
+      <AbsolutePoint location="1886,3418" />
+      <AbsolutePoint location="1886,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/ForgotpasswordAction.do,goToForgotPasswordPage,/WEB-INF/registration/forgot_password.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2249,3368" />
+      <AbsolutePoint location="2249,3418" />
+      <AbsolutePoint location="2217,3418" />
+      <AbsolutePoint location="2217,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/adminlogin.do,failure,/WEB-INF/jsp/login.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1266,3073" />
+      <AbsolutePoint location="1266,3123" />
+      <AbsolutePoint location="1276,3123" />
+      <AbsolutePoint location="1276,3173" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/hoteldetails.do,hoteldetails,/WEB-INF/hotels/hotel_detail.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1244,3650" />
+      <AbsolutePoint location="1244,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/carhomepage.do,carhome,/WEB-INF/select/form.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4532,2240" />
+      <AbsolutePoint location="4532,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/hotelsearch.do,hotelresult,/WEB-INF/hotels/resulthotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="370,2616" />
+      <AbsolutePoint location="370,2666" />
+      <AbsolutePoint location="542,2666" />
+      <AbsolutePoint location="542,2716" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/PrintActionHotel.do,printpage,/WEB-INF/hotels/PrintHotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2881,2577" />
+      <AbsolutePoint location="2881,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/searchprogress.do,searchprogress,/WEB-INF/search/searchProgress.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="162,1731" />
+      <AbsolutePoint location="162,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/validateCreditCard.do,error,/WEB-INF/credit/error/Errorcreditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3076,1718" />
+      <AbsolutePoint location="3076,1783" />
+      <AbsolutePoint location="3152,1783" />
+      <AbsolutePoint location="3152,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/home.jsp,null,/guestDetails.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1582,3034" />
+      <AbsolutePoint location="1582,3134" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/signup.jsp,null,/UserSignUpAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3666,2389" />
+      <AbsolutePoint location="3666,2439" />
+      <AbsolutePoint location="3653,2439" />
+      <AbsolutePoint location="3653,2489" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/bookingdeal.do,booknow,/WEB-INF/serviceApartment/bookserviceapt.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3281,3368" />
+      <AbsolutePoint location="3281,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/Hotelbooking.do,hotel_book,/WEB-INF/hotels/HotelPassDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2691,2898" />
+      <AbsolutePoint location="2691,2948" />
+      <AbsolutePoint location="2945,2948" />
+      <AbsolutePoint location="2945,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/hotindiandeals.do,hotindiandeals,/WEB-INF/hotdeals.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="142,3932" />
+      <AbsolutePoint location="142,4032" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/UserSignUpAction.do,lowbalance,/WEB-INF/errors/lowbalancemsg.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3713,2577" />
+      <AbsolutePoint location="3713,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/refineAction.do,searchresult,/WEB-INF/search/searchResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2183,1731" />
+      <AbsolutePoint location="2183,1766" />
+      <AbsolutePoint location="2008,1766" />
+      <AbsolutePoint location="2008,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/edit_profile.jsp,null,/updateProfileAction.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="224,3047" />
+      <AbsolutePoint location="224,3082" />
+      <AbsolutePoint location="62,3082" />
+      <AbsolutePoint location="62,3147" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gocreditcard;6,null,/WEB-INF/search/redirect_creditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1298,3919" />
+      <AbsolutePoint location="1298,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gotohotels;6,null,/WEB-INF/hotels/hotel.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="553,2233" />
+      <AbsolutePoint location="553,2359" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="noflights;6,null,/WEB-INF/errors/noflights.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3645,3919" />
+      <AbsolutePoint location="3645,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/oneway.do,twowayresult,/WEB-INF/search/onewayResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="982,1731" />
+      <AbsolutePoint location="982,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/hotels.do,hotelsearchhome,/WEB-INF/hotels/searchhotelhome.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3348,3650" />
+      <AbsolutePoint location="3348,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/ForgotpasswordAction.do,failure,/WEB-INF/registration/forgot_password.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2337,3368" />
+      <AbsolutePoint location="2337,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="gohome;6,null,/WEB-INF/home.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1582,2885" />
+      <AbsolutePoint location="1582,2985" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/registerFare.do,registrationpagefare,/WEB-INF/registration/register_userfare.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="124,88" />
+      <AbsolutePoint location="124,188" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/Hotelsuccessfull.do,hotelsuccess,/WEB-INF/hotels/hotelsuccess.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2707,2240" />
+      <AbsolutePoint location="2707,2290" />
+      <AbsolutePoint location="2833,2290" />
+      <AbsolutePoint location="2833,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/twoway.do,result,/WEB-INF/search/twowayResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1280,3368" />
+      <AbsolutePoint location="1280,3433" />
+      <AbsolutePoint location="973,3433" />
+      <AbsolutePoint location="973,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/sortingDeals.do,viewoneliner,/WEB-INF/jsp/packagedealsummary_home.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1884,801" />
+      <AbsolutePoint location="1884,831" />
+      <AbsolutePoint location="2607,831" />
+      <AbsolutePoint location="2607,921" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/onewaytemp.do,result,/WEB-INF/search/twowayResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="870,3368" />
+      <AbsolutePoint location="870,3468" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/TermsConditionsAction.do,termsConditionsAction,/WEB-INF/registration/IndoFlights_tnc.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="462,3932" />
+      <AbsolutePoint location="462,4032" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/validateCreditCard.do,payment_details,/WEB-INF/select/creditcard.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2975,1718" />
+      <AbsolutePoint location="2975,1753" />
+      <AbsolutePoint location="2861,1753" />
+      <AbsolutePoint location="2861,1818" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/grouptours.do,groupToursHome,/groupdeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="810,2898" />
+      <AbsolutePoint location="810,2998" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/hotels/hotel.jsp,null,/hotelsearch.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="553,2408" />
+      <AbsolutePoint location="553,2478" />
+      <AbsolutePoint location="449,2478" />
+      <AbsolutePoint location="449,2528" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/LoadCustomerForm.do,promptmsg,/WEB-INF/jsp/promptmsg.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4034,3650" />
+      <AbsolutePoint location="4034,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/PrintAction.do,printpage,/WEB-INF/search/Print.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2159,2577" />
+      <AbsolutePoint location="2159,2677" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/updateProfileAction.do,editProfilepage,/WEB-INF/registration/edit_profile.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="188,3147" />
+      <AbsolutePoint location="188,3112" />
+      <AbsolutePoint location="276,3112" />
+      <AbsolutePoint location="276,3047" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/HotelserviceAction.do,viewmainpage,/WEB-INF/hotels/HotelService.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1956,3650" />
+      <AbsolutePoint location="1956,3750" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/indianholidays.do,indianHolidaysHome,/packagedeal.do,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2845,613" />
+      <AbsolutePoint location="2845,663" />
+      <AbsolutePoint location="2860,663" />
+      <AbsolutePoint location="2860,713" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/packagedeal.do,viewdetail,/WEB-INF/jsp/PackagedealDetails.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="2957,801" />
+      <AbsolutePoint location="2957,831" />
+      <AbsolutePoint location="3042,831" />
+      <AbsolutePoint location="3042,921" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/serviceApartment/serviceapt.jsp,null,/aptssearch.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1625,2408" />
+      <AbsolutePoint location="1625,2478" />
+      <AbsolutePoint location="1506,2478" />
+      <AbsolutePoint location="1506,2528" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="errortimeout;6,null,/WEB-INF/errortimeout.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="4087,3919" />
+      <AbsolutePoint location="4087,4019" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/PNRsuccessfullGoAir.do,pnrsuccess,/WEB-INF/search/pnrGenerate_Other.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="3374,2240" />
+      <AbsolutePoint location="3374,2340" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/search.do,searchresult,/WEB-INF/search/searchResults.jsp,1" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1801,1731" />
+      <AbsolutePoint location="1801,1766" />
+      <AbsolutePoint location="1958,1766" />
+      <AbsolutePoint location="1958,1850" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/registration/passengerDetails.jsp,null,/searchpnrprogress.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="498,574" />
+      <AbsolutePoint location="498,674" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+  <StrutsTransition id="/WEB-INF/jsp/login.jsp,null,/adminlogin.do,2" routingType="0">
+    <AutomaticBendpoints>
+      <AbsolutePoint location="1345,3173" />
+      <AbsolutePoint location="1345,3123" />
+      <AbsolutePoint location="1356,3123" />
+      <AbsolutePoint location="1356,3073" />
+    </AutomaticBendpoints>
+  </StrutsTransition>
+</FlowViewLayout>
+

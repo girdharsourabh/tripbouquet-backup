@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- the proxool configuration can be embedded within your own application's.
+Anything outside the "proxool" tag is ignored. -->
+<travlogydeal>
+  <proxool>
+    <alias>travlogydeal-database</alias>
+    <driver-url>jdbc:mysql://productiondb.cc1s57fiie6t.ap-south-1.rds.amazonaws.com:3306/deals_deploy</driver-url>
+    <driver-class>org.gjt.mm.mysql.Driver</driver-class>
+    <driver-properties>
+      <property name="user" value="root"/>
+      <property name="password" value="LsgHAeGt91ceg6B112xo"/>
+    </driver-properties>
+    <maximum-connection-count>100</maximum-connection-count>
+    <house-keeping-test-sql>select count(*) from if_carrier_dtls</house-keeping-test-sql>
+    <verbose>true</verbose>
+	<trace>true</trace>
+	<statistics>5m</statistics>
+	<statistics-log-level>INFO</statistics-log-level>
+  </proxool>
+  <proxool>
+    <alias>travlogydealcache-database</alias>
+    <driver-url>jdbc:mysql://productiondb.cc1s57fiie6t.ap-south-1.rds.amazonaws.com:3306/travlogy_productioncache</driver-url>
+    <driver-class>org.gjt.mm.mysql.Driver</driver-class>
+    <driver-properties>
+      <property name="user" value="root"/>
+      <property name="password" value="LsgHAeGt91ceg6B112xo"/>
+    </driver-properties>
+    <maximum-connection-count>100</maximum-connection-count>
+    <house-keeping-test-sql>select count(*) from cache_block_mst</house-keeping-test-sql>
+    <verbose>true</verbose>
+	<trace>true</trace>
+	<statistics>5m</statistics>
+	<statistics-log-level>INFO</statistics-log-level>
+  </proxool>
+  
+</travlogydeal>
+
+LsgHAeGt91ceg6B112xo
+

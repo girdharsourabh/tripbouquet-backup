@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts-config PUBLIC "-//Apache Software Foundation//DTD Struts Configuration 1.2//EN" "http://struts.apache.org/dtds/struts-config_1_2.dtd">
+
+<struts-config>
+	<data-sources />
+	<form-beans>
+		<form-bean name="loginForm" type="com.dev.form.LoginForm" />
+		<form-bean name="selectPartnerNameForm"
+			type="com.dev.form.SelectPartnerNameForm" />
+		<form-bean name="editForm" type="com.dev.form.EditForm" />
+
+	</form-beans>
+
+	<global-exceptions />
+	<global-forwards>
+		<forward name="errorPartner"
+			path="/WEB-INF/jsp/errors/error.jsp" />
+		<forward name="loginError" path="/WEB-INF/login.jsp" />
+	</global-forwards>
+	<action-mappings>
+		<action attribute="loginForm" input="/WEB-INF/login.jsp" name="selectPartnerNameForm"
+			path="/login" scope="request" type="com.dev.action.LoginAction">
+			<exception key="suraj" path="/WEB-INF/login.jsp"
+				type="java.lang.Exception" />
+			<forward name="successAdmin"
+				path="/WEB-INF/jsp/serviceSelectionPage.jsp" />
+		</action>
+		
+		
+		<action attribute="loginForm" input="/WEB-INF/login.jsp" name="selectPartnerNameForm"
+			path="/logins" scope="request" type="com.dev.action.LoginAction">
+			<exception key="suraj" path="/WEB-INF/login.jsp"
+				type="java.lang.Exception" />
+			<forward name="successAdmin"
+				path="/WEB-INF/jsp/serviceSelectionPage.jsp" />
+		</action>
+		
+		<action attribute="loginForm" name="loginForm"
+			path="/logout" scope="request" type="com.dev.action.LogoutAction">
+			<forward name="success"
+				path="/login.do" />
+		</action>
+		
+		
+		
+		<action forward="/login.do" path="/home" />
+		
+		
+		<action 
+			name="selectPartnerNameForm" path="/selectPartnerName"
+			scope="request" type="com.dev.action.SelectPartnerNameAction">
+			<forward name="success" path="/WEB-INF/jsp/edit.jsp" />
+		</action>
+		<action input="/WEB-INF/jsp/edit.jsp" path="/edit"
+			forward="/WEB-INF/jsp/editOne.jsp" />
+		<action input="/WEB-INF/jsp/editOne.jsp" path="/editOne"
+			type="com.dev.action.EditOneAction" name="editForm">
+			<forward name="success" path="/WEB-INF/jsp/edit.jsp" />
+		</action>
+	
+		
+	</action-mappings>
+	<message-resources parameter="com.dev.ApplicationResources" />
+	<plug-in className="com.dev.utilities.ArzooPlugIn"></plug-in>
+</struts-config>
+

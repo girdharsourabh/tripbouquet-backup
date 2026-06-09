@@ -1,0 +1,6 @@
+cd /travlogy/classes/
+
+
+java -server -Xms512m -Xmx768m -cp :/travlogy/lib_flights/bcprov-jdk14-139.jar:/travlogy/lib_flights/commons-httpclient-3.1.jar:/travlogy/lib_flights/org.restlet.jar:/travlogy/lib_flights/com.fasterxml.jackson.annotations.jar:/travlogy/lib_flights/commons-httpclient-3.1-source.jar:/travlogy/lib_flights/gson-2.2.2.jar:/travlogy/lib_flights/org.simpleframework.jar:/travlogy/lib_flights/com.fasterxml.jackson.core.jar:/travlogy/lib_flights/commons-io-1.4.jar:/travlogy/lib_flights/httpclient-4.5.1.jar:/travlogy/lib_flights/ostermillerutils_1_04_03_for_java_1_4.jar:/travlogy/lib_flights/com.fasterxml.jackson.databind.jar:/travlogy/lib_flights/commons-logging-1.0.4.jar:/travlogy/lib_flights/httpcore-4.4.4.jar:/travlogy/lib_flights/xstream-1.3.jar:/travlogy/lib_flights/commons-codec-1.10.jar:/travlogy/lib_flights/commons-pool-1.2.jar:/travlogy/lib_flights/log4j-1.2.15.jar:/travlogy/lib_flights/commons-collections-3.1.jar:/travlogy/lib_flights/com.noelios.restlet.ext.simple_3.1.jar:/travlogy/lib_flights/mysql-connector-java-8.0.18.jar:/travlogy/lib_flights/commons-dbcp-1.2.1.jar:/travlogy/lib_flights/com.noelios.restlet.jar:/travlogy/lib_flights/org.restlet.ext.json.jar:/travlogy/lib_flights/flight-process.jar: com.dev.flight.startup.FlightProcessWS > /travlogy/logs/FlightProcess.log 2>&1 &
+
+

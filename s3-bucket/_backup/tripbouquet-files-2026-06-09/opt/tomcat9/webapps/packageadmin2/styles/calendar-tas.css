@@ -1,0 +1,362 @@
+DIV.calendar {
+	POSITION: relative
+}
+
+.calendar {
+	BORDER-RIGHT: #655 1px solid;
+	BORDER-TOP: #655 1px solid;
+	FONT-SIZE: 11px;
+	BACKGROUND: #ffd;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #DDDCCC, EndColorStr =
+		#FFFFFF);
+	BORDER-LEFT: #655 1px solid;
+	CURSOR: default;
+	COLOR: #000;
+	BORDER-BOTTOM: #655 1px solid;
+	FONT-FAMILY: tahoma, verdana, sans-serif;
+	z-index:11;
+}
+
+.calendar TABLE {
+	BORDER-RIGHT: #337CDF 1px solid;
+	BORDER-TOP: #655 1px solid;
+	FONT-SIZE: 11px;
+	BACKGROUND: #ffffff;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #337CDF, EndColorStr =
+		#FFFFFF);
+	BORDER-LEFT: #337CDF 1px solid;
+	CURSOR: default;
+	COLOR: #337CDF;
+	BORDER-BOTTOM: #655 1px solid;
+	FONT-FAMILY: tahoma, verdana, sans-serif
+}
+
+.calendar .button {
+	PADDING-RIGHT: 2px;
+	PADDING-LEFT: 2px;
+	PADDING-BOTTOM: 2px;
+	COLOR: #363636;
+	PADDING-TOP: 2px;
+	TEXT-ALIGN: center
+}
+
+.calendar .nav {
+	BACKGROUND: #ffeed7 no-repeat 100% 100%
+}
+
+.calendar THEAD .title {
+	PADDING-RIGHT: 2px;
+	PADDING-LEFT: 2px;
+	FONT-WEIGHT: bold;
+	BACKGROUND: #FFFFFF;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #ffffff, EndColorStr =
+		#337CDF);
+	PADDING-BOTTOM: 2px;
+	COLOR: #363636;
+	PADDING-TOP: 2px;
+	TEXT-ALIGN: center
+}
+
+.calendar THEAD .headrow {
+	FONT-WEIGHT: bold;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #ffffff, EndColorStr =
+		#3b86a0);
+	COLOR: #363636
+}
+
+.calendar THEAD .name {
+	PADDING-RIGHT: 2px;
+	PADDING-LEFT: 2px;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #DDDCCC, EndColorStr =
+		#FFFFFF);
+	PADDING-BOTTOM: 2px;
+	COLOR: #363636;
+	PADDING-TOP: 2px;
+	BORDER-BOTTOM: #655 1px solid;
+	TEXT-ALIGN: center
+}
+
+.calendar THEAD .weekend {
+	COLOR: #af0000
+}
+
+.calendar THEAD .hilite {
+	BORDER-RIGHT: #b59345 1px solid;
+	PADDING-RIGHT: 1px;
+	BORDER-TOP: #b59345 1px solid;
+	PADDING-LEFT: 1px;
+	PADDING-BOTTOM: 1px;
+	BORDER-LEFT: #b59345 1px solid;
+	COLOR: #000;
+	PADDING-TOP: 1px;
+	BORDER-BOTTOM: #b59345 1px solid;
+	BACKGROUND-COLOR: #ffcc86
+}
+
+.calendar THEAD .active {
+	PADDING-RIGHT: 0px;
+	PADDING-LEFT: 2px;
+	PADDING-BOTTOM: 0px;
+	PADDING-TOP: 2px;
+	BACKGROUND-COLOR: #c77
+}
+
+.calendar THEAD .daynames {
+	BACKGROUND: #ffeed7
+}
+
+.calendar TBODY .day {
+	PADDING-RIGHT: 4px;
+	PADDING-LEFT: 2px;
+	PADDING-BOTTOM: 2px;
+	WIDTH: 2em;
+	PADDING-TOP: 2px;
+	TEXT-ALIGN: right
+}
+
+.calendar TBODY .othermonth {
+	FONT-SIZE: 80%;
+	COLOR: #aaa
+}
+
+.calendar TBODY .oweekend {
+	COLOR: #faa
+}
+
+.calendar TABLE .wn {
+	BORDER-RIGHT: #000 1px solid;
+	PADDING-RIGHT: 3px;
+	PADDING-LEFT: 2px;
+	BACKGROUND: #ffffff;
+	PADDING-BOTTOM: 2px;
+	PADDING-TOP: 2px
+}
+
+.calendar TBODY .rowhilite TD {
+	BACKGROUND: #ddf
+}
+
+.calendar TBODY .rowhilite TD.wn {
+	BACKGROUND: #efe
+}
+
+.calendar TBODY TD.hilite {
+	BORDER-RIGHT: #bbb 1px solid;
+	PADDING-RIGHT: 3px;
+	BORDER-TOP: #bbb 1px solid;
+	PADDING-LEFT: 1px;
+	BACKGROUND: #ffe;
+	PADDING-BOTTOM: 1px;
+	BORDER-LEFT: #bbb 1px solid;
+	PADDING-TOP: 1px;
+	BORDER-BOTTOM: #bbb 1px solid
+}
+
+.calendar TBODY TD.active {
+	PADDING-RIGHT: 2px;
+	PADDING-LEFT: 2px;
+	BACKGROUND: #ddc;
+	PADDING-BOTTOM: 0px;
+	PADDING-TOP: 2px
+}
+
+.calendar TBODY TD.selected {
+	BORDER-RIGHT: #000 1px solid;
+	PADDING-RIGHT: 3px;
+	BORDER-TOP: #000 1px solid;
+	PADDING-LEFT: 1px;
+	FONT-WEIGHT: bold;
+	BACKGROUND: #ffeed7;
+	PADDING-BOTTOM: 1px;
+	BORDER-LEFT: #000 1px solid;
+	PADDING-TOP: 1px;
+	BORDER-BOTTOM: #000 1px solid
+}
+
+.calendar TBODY TD.weekend {
+	COLOR: #af0000
+}
+
+.calendar TBODY TD.today {
+	FONT-WEIGHT: bold
+}
+
+.calendar TBODY .disabled {
+	COLOR: #999
+}
+
+.calendar TBODY .emptycell {
+	VISIBILITY: hidden
+}
+
+.calendar TBODY .emptyrow {
+	DISPLAY: none
+}
+
+.calendar TFOOT .footrow {
+	BACKGROUND: #988;
+	COLOR: #000;
+	TEXT-ALIGN: center
+}
+
+.calendar TFOOT .ttip {
+	BORDER-TOP: #655 1px solid;
+	FONT-WEIGHT: bold;
+	BACKGROUND: #ffeed7;
+	FILTER: progid : DXImageTransform . Microsoft .
+		Gradient(GradientType = 0, StartColorStr = #FFFFFF, EndColorStr =
+		#DDDCCC);
+	COLOR: #363636
+}
+
+.calendar TFOOT .hilite {
+	BORDER-RIGHT: #f40 1px solid;
+	PADDING-RIGHT: 1px;
+	BORDER-TOP: #f40 1px solid;
+	PADDING-LEFT: 1px;
+	BACKGROUND: #faa;
+	PADDING-BOTTOM: 1px;
+	BORDER-LEFT: #f40 1px solid;
+	PADDING-TOP: 1px;
+	BORDER-BOTTOM: #f40 1px solid
+}
+
+.calendar TFOOT .active {
+	PADDING-RIGHT: 0px;
+	PADDING-LEFT: 2px;
+	BACKGROUND: #c77;
+	PADDING-BOTTOM: 0px;
+	PADDING-TOP: 2px
+}
+
+.combo {
+	BORDER-RIGHT: #655 1px solid;
+	BORDER-TOP: #655 1px solid;
+	DISPLAY: none;
+	FONT-SIZE: smaller;
+	Z-INDEX: 100;
+	BACKGROUND: #ffe;
+	LEFT: 0px;
+	BORDER-LEFT: #655 1px solid;
+	WIDTH: 4em;
+	CURSOR: default;
+	COLOR: #000;
+	BORDER-BOTTOM: #655 1px solid;
+	POSITION: absolute;
+	TOP: 0px
+}
+
+.combo .label {
+	PADDING-RIGHT: 1px;
+	PADDING-LEFT: 1px;
+	PADDING-BOTTOM: 1px;
+	PADDING-TOP: 1px;
+	TEXT-ALIGN: center
+}
+
+.combo .label-IEfix {
+	PADDING-RIGHT: 1px;
+	PADDING-LEFT: 1px;
+	PADDING-BOTTOM: 1px;
+	PADDING-TOP: 1px;
+	TEXT-ALIGN: center
+}
+
+.combo .label-IEfix {
+	WIDTH: 4em
+}
+
+.combo .hilite {
+	BACKGROUND: #fc8
+}
+
+.combo .active {
+	BORDER-TOP: #a64 1px solid;
+	FONT-WEIGHT: bold;
+	BACKGROUND: #fee;
+	BORDER-BOTTOM: #a64 1px solid
+}
+
+.calendar TD.time {
+	PADDING-RIGHT: 0px;
+	BORDER-TOP: #a88 1px solid;
+	PADDING-LEFT: 0px;
+	PADDING-BOTTOM: 1px;
+	PADDING-TOP: 1px;
+	BACKGROUND-COLOR: #fed;
+	TEXT-ALIGN: center
+}
+
+.calendar TD.time .hour {
+	BORDER-RIGHT: #988 1px solid;
+	PADDING-RIGHT: 3px;
+	BORDER-TOP: #988 1px solid;
+	PADDING-LEFT: 4px;
+	FONT-WEIGHT: bold;
+	PADDING-BOTTOM: 0px;
+	BORDER-LEFT: #988 1px solid;
+	PADDING-TOP: 0px;
+	BORDER-BOTTOM: #988 1px solid;
+	BACKGROUND-COLOR: #fff
+}
+
+.calendar TD.time .minute {
+	BORDER-RIGHT: #988 1px solid;
+	PADDING-RIGHT: 3px;
+	BORDER-TOP: #988 1px solid;
+	PADDING-LEFT: 4px;
+	FONT-WEIGHT: bold;
+	PADDING-BOTTOM: 0px;
+	BORDER-LEFT: #988 1px solid;
+	PADDING-TOP: 0px;
+	BORDER-BOTTOM: #988 1px solid;
+	BACKGROUND-COLOR: #fff
+}
+
+.calendar TD.time .ampm {
+	BORDER-RIGHT: #988 1px solid;
+	PADDING-RIGHT: 3px;
+	BORDER-TOP: #988 1px solid;
+	PADDING-LEFT: 4px;
+	FONT-WEIGHT: bold;
+	PADDING-BOTTOM: 0px;
+	BORDER-LEFT: #988 1px solid;
+	PADDING-TOP: 0px;
+	BORDER-BOTTOM: #988 1px solid;
+	BACKGROUND-COLOR: #fff
+}
+
+.calendar TD.time .ampm {
+	TEXT-ALIGN: center
+}
+
+.calendar TD.time .colon {
+	PADDING-RIGHT: 2px;
+	PADDING-LEFT: 3px;
+	FONT-WEIGHT: bold;
+	PADDING-BOTTOM: 0px;
+	PADDING-TOP: 0px
+}
+
+.calendar TD.time SPAN.hilite {
+	BORDER-LEFT-COLOR: #000;
+	BORDER-BOTTOM-COLOR: #000;
+	COLOR: #fff;
+	BORDER-TOP-COLOR: #000;
+	BACKGROUND-COLOR: #866;
+	BORDER-RIGHT-COLOR: #000
+}
+
+.calendar TD.time SPAN.active {
+	BORDER-LEFT-COLOR: #f00;
+	BORDER-BOTTOM-COLOR: #f00;
+	COLOR: #0f0;
+	BORDER-TOP-COLOR: #f00;
+	BACKGROUND-COLOR: #000;
+	BORDER-RIGHT-COLOR: #f00
+}

@@ -1,0 +1,334 @@
+[
+        {
+            "agencyName": "ANANT TRAVELS",
+            "agencyId": "NEP03864",
+            "panNumber": "APZPK5384B",
+            "agentName": "ANGAD KUMAR",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7390938594",
+            "officePhone": "7390938594",
+            "email": "angadkumar171981@gmail.com",
+            "address": "kalicharab ahiwar gram hatee post nota jhansi\njhansi"
+
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Amit Cyber Cafe",
+            "agencyId": "NEP03612",
+            "panNumber": "ASSPG5465B",
+            "agentName": "Amit Gupta",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9795448442",
+            "officePhone": "9795448442",
+            "email": "amitcafe1@gmail.com",
+            "address": "In front of Gautam Hospital, Main Road, Hansari"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Paradise Tours",
+            "agencyId": "NEP03609",
+            "panNumber": "AMOPY9768K",
+            "agentName": "Ankesh Yadav",
+            "balance": "1.647001",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9651807886",
+            "officePhone": "9651807886",
+            "email": "ankeshydv123@gmail.com",
+            "address": "90 Ashique Chouraha"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Shyam Travels",
+            "agencyId": "NEP03557",
+            "panNumber": "AIEPA1094N",
+            "agentName": "YOGENDRA SARAN  AGARWAL",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "988969602",
+            "officePhone": "988969602",
+            "email": "shyam1928@gmail.com",
+            "address": "560 SADAR BAZAR \nJHANSI"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Kanha Holidays & Travels Service",
+            "agencyId": "NEP03295",
+            "panNumber": "CFUPG9244R",
+            "agentName": "Anjana Gupta",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9993929958",
+            "officePhone": "9993929951",
+            "email": "info@kanhaholidays.com",
+            "address": "Opp Shiv Sagar Lake \nKhajuraho"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "JAIN TOUR   TRAVELS",
+            "agencyId": "NEP03265",
+            "panNumber": "AQZPJ1778M",
+            "agentName": "Arpit Jain",
+            "balance": "93.658",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7898007007",
+            "officePhone": "7592403777",
+            "email": "arpitniharika@gmail.com",
+            "address": "Agarwal Complex \nVIDISHA"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Mishra Electrical & Cyber Cafe",
+            "agencyId": "NEP03236",
+            "panNumber": "CNGPM2828D",
+            "agentName": "Dinesh  Mishra",
+            "balance": "83.05998764",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9415057754",
+            "officePhone": "9415057754",
+            "email": "mishraphotostate23@gmail.com",
+            "address": "233 Sadar Bazar Jhansi\nJhansi"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Kamal Sehgal Ticket House",
+            "agencyId": "NEP03200",
+            "panNumber": "ASQPS2129E",
+            "agentName": "Kamal Sehgal",
+            "balance": "0.112994225",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9415456663",
+            "officePhone": "9415456663",
+            "email": "rohitraikwar553@gmail.com",
+            "address": "S/O BABULAL RAIKWAR 563 NAI BASTI JHANSI\nJHANSI"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Travel Funz",
+            "agencyId": "NEP03196",
+            "panNumber": "ABTPA1782H",
+            "agentName": "Manoj Kumar Agarwal",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9415113667",
+            "officePhone": "9415113667",
+            "email": "ag-manoj76@rediffmail.com",
+            "address": "153 Civil Line Jhansi"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Gajanan Computers",
+            "agencyId": "NEP03191",
+            "panNumber": "ASCPV0035G",
+            "agentName": "Dinesh Verma",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9452359780",
+            "officePhone": "5102321562",
+            "email": "dineshkonch@gmail.com",
+            "address": "Medical college, gate no 1, near police chouky"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Yash Computers",
+            "agencyId": "NEP03190",
+            "panNumber": "AQSPR1353H",
+            "agentName": "Vinod Kumar Raikwar",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "8543923411",
+            "officePhone": "8543923411",
+            "email": "vkraikwwar76@gmail.com",
+            "address": "C2, awas vikas, shivaji naga"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Vishal Mobile and Communication",
+            "agencyId": "NEP03189",
+            "panNumber": "AZRPR3147F",
+            "agentName": "Vishal Rai",
+            "balance": "0.372645794",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9889881349",
+            "officePhone": "9889881349",
+            "email": "786vishalrai@gmail.com",
+            "address": " Behind Maa Sherawali Hospital, shivaji nagar, Kanpur Road, Jhansi H.O, Jhansi, UTTAR PRADESH - 284001\n"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Easy Link Tours and Travels",
+            "agencyId": "NEP03188",
+            "panNumber": "AFRPA8282J",
+            "agentName": "Rohit Agrawal",
+            "balance": "0.690418636",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9415194252",
+            "officePhone": "5102451264",
+            "email": "easylinkrohit@gmail.com",
+            "address": "OLD 205 NEW 262 GUSAI PURA RANI MAHAL, Jhansi City S.O, Jhansi, UTTAR PRADESH - 284002\n"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Maheshwari Travels",
+            "agencyId": "NEP03046",
+            "panNumber": "CLHPS2103L",
+            "agentName": "Suchi  Maheshwari",
+            "balance": "13781.89834",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9473798777",
+            "officePhone": "8765711250",
+            "email": "suchi25maheshwari@gmail.com",
+            "address": "7 Sadar Bazar jhansi"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Jain Computer",
+            "agencyId": "NEP03022",
+            "panNumber": "AHKPJ6620L",
+            "agentName": "Shailesh  Jain",
+            "balance": "0.3400264",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7007805521",
+            "officePhone": "7007805523",
+            "email": "jainrailticket@gmail.com",
+            "address": "7 sunder market elite jhansi\njhansi"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Karishma Tech",
+            "agencyId": "NEP02994",
+            "panNumber": "BRHPK0303F",
+            "agentName": "MOHD ASIF KHAN",
+            "balance": "0.416505464",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7619864037",
+            "officePhone": "7619864037",
+            "email": "karishmatech02@gmail.com",
+            "address": "70 Masjid Mohalla sadar bazar jhansi\nJHANSI"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Kanha Cyber Point",
+            "agencyId": "NEP02992",
+            "panNumber": "AYIPA2012L",
+            "agentName": "ANSHUL AGARWAL",
+            "balance": "0.650127977",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9140565850",
+            "officePhone": "9140565850",
+            "email": "kanhacyer07@gmail.com",
+            "address": "242 Sadar Bazar Jhansi , Jhansi Sadar Bazar S.O, Jhansi, UTTAR PRADESH - 284001\nJHANSI"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Maheshwari Tours & travels",
+            "agencyId": "NEP02991",
+            "panNumber": "ASFPS8449C",
+            "agentName": "SAKET  MAHESHWARI",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "8765711250",
+            "officePhone": "5102370128",
+            "email": "mttdistributor@gmail.com",
+            "address": "7 & 8 SADAR BAZAR OPP THE JAIN TEMPLE\nJHANSI"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Taran Travels",
+            "agencyId": "NEP02990",
+            "panNumber": "AMAPJ3413E",
+            "agentName": "PRADEEP KUMAR  JAIN",
+            "balance": "0.374517524",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7594220225",
+            "officePhone": "7594220225",
+            "email": "tttbaq123@gmail.com",
+            "address": "Vijaya bank ke neeche ganjbasoda \nganjbasoda"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "JAI JYOTI TOURS AND TRAVELS",
+            "agencyId": "NEP02556",
+            "panNumber": "AKPPR5279R",
+            "agentName": "PREM KUMAR RATNANI",
+            "balance": "0",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9300980456",
+            "officePhone": "7522407839",
+            "email": "prem123ratnani@gmail.com",
+            "address": "JYOTI COMPLEX,BEHIND SUPER MARKET"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Pari Internet Plaza",
+            "agencyId": "NEP02434",
+            "panNumber": "BFVPS0182N",
+            "agentName": "Bhanu Shrivastava",
+            "balance": "202.0700072",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "7985577054",
+            "officePhone": "7985577054",
+            "email": "pariinternetplaza@gmail.com",
+            "address": "914 Khati Baba, 1210 NandanPura"
+          ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209},
+        {
+            "agencyName": "Maheshwari Tours and Travels",
+            "agencyId": "NEP02406",
+            "panNumber": "BAHPM3353A",
+            "agentName": "Gaurav Maheshwari",
+            "balance": "0.361481703",
+            "dueAmount": "0",
+            "creditLimit": "0",
+            "phone": "9752527372",
+            "officePhone": "9935156837",
+            "email": "gauravmaheshwaritravlogy@gmail.com",
+            "address": "7-8 Sadar Bazar opp the jain temple, "
+            ,"status": 1
+            ,"state": "MP",
+            "pincode" :2013209
+        }
+    ]

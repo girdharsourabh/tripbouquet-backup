@@ -1,0 +1,1277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.0.final using JasperReports Library version 6.21.0-4f56c4f36cd19e17675219a9ac4692d5f0f13b06  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="InvoiceFlight_A4" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="dec53111-243c-4823-8fb8-547b9f262fa4">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+	<property name="com.jaspersoft.studio.report.description" value=""/>
+	<property name="net.sf.jasperreports.export.html.embed.font" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.image" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.svg" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.ttf" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.eot" value="true"/>
+	<property name="net.sf.jasperreports.awt.ignore.missing.font" value="true"/>
+	<property name="net.sf.jasperreports.default.font.name" value="Sans Serif"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Transparent" backcolor="#C2D87E">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table 1_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table 1_CH" mode="Opaque" backcolor="rgba(194, 216, 126, 0.0)">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table 1_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="InvoiceHeader" uuid="2e2279a8-a575-4ecb-baa3-6d0c1f93d51c">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+		<queryString language="json">
+			<![CDATA[data.invoiceHeader]]>
+		</queryString>
+		<field name="corporateName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="corporateName"/>
+			<fieldDescription><![CDATA[corporateName]]></fieldDescription>
+		</field>
+		<field name="email" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="email"/>
+			<fieldDescription><![CDATA[email]]></fieldDescription>
+		</field>
+		<field name="address" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="address"/>
+			<fieldDescription><![CDATA[address]]></fieldDescription>
+		</field>
+		<field name="mobileNumber" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="mobileNumber"/>
+			<fieldDescription><![CDATA[mobileNumber]]></fieldDescription>
+		</field>
+		<field name="landlineNumber" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="landlineNumber"/>
+			<fieldDescription><![CDATA[landlineNumber]]></fieldDescription>
+		</field>
+		<field name="psaLogo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="psaLogo"/>
+			<fieldDescription><![CDATA[psaLogo]]></fieldDescription>
+		</field>
+		<field name="userGSTNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="userGSTNo"/>
+			<fieldDescription><![CDATA[userGSTNo]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="InvoiceFlightDetails" uuid="272b702e-24ce-4ad7-9ddb-e3aade1b1514">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+		<parameter name="tPrimaryContrastColor" class="java.lang.String"/>
+		<parameter name="tPrimaryColor" class="java.lang.String"/>
+		<queryString language="json">
+			<![CDATA[data.flightDetails]]>
+		</queryString>
+		<field name="airlLine" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="airlLine"/>
+			<fieldDescription><![CDATA[airlLine]]></fieldDescription>
+		</field>
+		<field name="flightNo" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightNo"/>
+			<fieldDescription><![CDATA[flightNo]]></fieldDescription>
+		</field>
+		<field name="departureDate" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDate"/>
+			<fieldDescription><![CDATA[departureDate]]></fieldDescription>
+		</field>
+		<field name="arrivalDate" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalDate"/>
+			<fieldDescription><![CDATA[arrivalDate]]></fieldDescription>
+		</field>
+		<field name="ticket" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="ticket"/>
+			<fieldDescription><![CDATA[ticket]]></fieldDescription>
+		</field>
+		<field name="flightUid" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightUid"/>
+			<fieldDescription><![CDATA[flightUid]]></fieldDescription>
+		</field>
+		<field name="origin" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="origin"/>
+			<fieldDescription><![CDATA[origin]]></fieldDescription>
+		</field>
+		<field name="destination" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destination"/>
+			<fieldDescription><![CDATA[destination]]></fieldDescription>
+		</field>
+		<field name="journeyType" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="journeyType"/>
+			<fieldDescription><![CDATA[journeyType]]></fieldDescription>
+		</field>
+		<field name="cabin" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="cabin"/>
+			<fieldDescription><![CDATA[cabin]]></fieldDescription>
+		</field>
+		<field name="cabinType" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="cabinType"/>
+			<fieldDescription><![CDATA[cabinType]]></fieldDescription>
+		</field>
+		<field name="isConnected" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="isConnected"/>
+			<fieldDescription><![CDATA[isConnected]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="InvoicePaxDetails" uuid="15cdd7de-f5ff-41c8-8fed-e7639de694d2">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+		<parameter name="tnPrimaryColor" class="java.lang.String"/>
+		<parameter name="tnPrimaryContrastColor" class="java.lang.String"/>
+		<queryString language="json">
+			<![CDATA[data.passengerDetails]]>
+		</queryString>
+		<field name="fullName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="fullName"/>
+			<fieldDescription><![CDATA[fullName]]></fieldDescription>
+		</field>
+		<field name="passengerType" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="passengerType"/>
+			<fieldDescription><![CDATA[passengerType]]></fieldDescription>
+		</field>
+		<field name="eticketNO" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="eticketNO"/>
+			<fieldDescription><![CDATA[eticketNO]]></fieldDescription>
+		</field>
+		<field name="mealRequest" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="mealRequest"/>
+			<fieldDescription><![CDATA[mealRequest]]></fieldDescription>
+		</field>
+		<field name="age" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="age"/>
+			<fieldDescription><![CDATA[age]]></fieldDescription>
+		</field>
+		<field name="oneWayFrequentFlyerNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="oneWayFrequentFlyerNo"/>
+			<fieldDescription><![CDATA[oneWayFrequentFlyerNo]]></fieldDescription>
+		</field>
+		<field name="returnFrequentFlyerNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="returnFrequentFlyerNo"/>
+			<fieldDescription><![CDATA[returnFrequentFlyerNo]]></fieldDescription>
+		</field>
+		<field name="id" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="id"/>
+			<fieldDescription><![CDATA[id]]></fieldDescription>
+		</field>
+		<field name="airline" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="airline"/>
+			<fieldDescription><![CDATA[airline]]></fieldDescription>
+		</field>
+		<field name="departureDate" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDate"/>
+			<fieldDescription><![CDATA[departureDate]]></fieldDescription>
+		</field>
+		<field name="origin" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="origin"/>
+			<fieldDescription><![CDATA[origin]]></fieldDescription>
+		</field>
+		<field name="destination" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destination"/>
+			<fieldDescription><![CDATA[destination]]></fieldDescription>
+		</field>
+		<field name="flightNo" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightNo"/>
+			<fieldDescription><![CDATA[flightNo]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="InvoiceFareDetails" uuid="4f48eb01-f8cb-4156-a1a7-4ea2c8eda09d">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+		<parameter name="tInvoiceType" class="java.lang.String"/>
+		<parameter name="tNetFare" class="java.lang.Double"/>
+		<queryString language="json">
+			<![CDATA[data.fareDtlForInvoice]]>
+		</queryString>
+		<field name="tax1" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="tax1"/>
+			<fieldDescription><![CDATA[tax1]]></fieldDescription>
+		</field>
+		<field name="k3_adt" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="k3_adt"/>
+			<fieldDescription><![CDATA[k3_adt]]></fieldDescription>
+		</field>
+		<field name="k3_chd" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="k3_chd"/>
+			<fieldDescription><![CDATA[k3_chd]]></fieldDescription>
+		</field>
+		<field name="k3_inf" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="k3_inf"/>
+			<fieldDescription><![CDATA[k3_inf]]></fieldDescription>
+		</field>
+		<field name="adultCount" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="adultCount"/>
+			<fieldDescription><![CDATA[adultCount]]></fieldDescription>
+		</field>
+		<field name="infantBaseFare" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="infantBaseFare"/>
+			<fieldDescription><![CDATA[infantBaseFare]]></fieldDescription>
+		</field>
+		<field name="childCount" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="childCount"/>
+			<fieldDescription><![CDATA[childCount]]></fieldDescription>
+		</field>
+		<field name="infantCount" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="infantCount"/>
+			<fieldDescription><![CDATA[infantCount]]></fieldDescription>
+		</field>
+		<field name="adultBaseFare" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="adultBaseFare"/>
+			<fieldDescription><![CDATA[adultBaseFare]]></fieldDescription>
+		</field>
+		<field name="childBaseFare" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="childBaseFare"/>
+			<fieldDescription><![CDATA[childBaseFare]]></fieldDescription>
+		</field>
+		<field name="tax2" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="tax2"/>
+			<fieldDescription><![CDATA[tax2]]></fieldDescription>
+		</field>
+		<field name="agentMarkup" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="agentMarkup"/>
+			<fieldDescription><![CDATA[agentMarkup]]></fieldDescription>
+		</field>
+		<field name="distributorMarkup" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="distributorMarkup"/>
+			<fieldDescription><![CDATA[distributorMarkup]]></fieldDescription>
+		</field>
+		<field name="distributorCommission" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="distributorCommission"/>
+			<fieldDescription><![CDATA[distributorCommission]]></fieldDescription>
+		</field>
+		<field name="agentCommission" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="agentCommission"/>
+			<fieldDescription><![CDATA[agentCommission]]></fieldDescription>
+		</field>
+		<field name="taxPaidOnCommissionByAgent" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="taxPaidOnCommissionByAgent"/>
+			<fieldDescription><![CDATA[taxPaidOnCommissionByAgent]]></fieldDescription>
+		</field>
+		<field name="taxPaidOnMarkupByDistrbutor" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="taxPaidOnMarkupByDistrbutor"/>
+			<fieldDescription><![CDATA[taxPaidOnMarkupByDistrbutor]]></fieldDescription>
+		</field>
+		<field name="taxPaidOnCommissionByDistrbutor" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="taxPaidOnCommissionByDistrbutor"/>
+			<fieldDescription><![CDATA[taxPaidOnCommissionByDistrbutor]]></fieldDescription>
+		</field>
+		<field name="totalBaseFare" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="totalBaseFare"/>
+			<fieldDescription><![CDATA[totalBaseFare]]></fieldDescription>
+		</field>
+		<field name="totalTax" class="java.lang.Double">
+			<property name="net.sf.jasperreports.json.field.expression" value="totalTax"/>
+			<fieldDescription><![CDATA[totalTax]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="invoiceGstDetails" uuid="de436244-65e1-41b4-98dd-b108801e826a">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightInvoiceGST"/>
+		<queryString language="json">
+			<![CDATA[data.gstInfo]]>
+		</queryString>
+		<field name="gstNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstNo"/>
+			<fieldDescription><![CDATA[gstNo]]></fieldDescription>
+		</field>
+		<field name="gstCompanyName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstCompanyName"/>
+			<fieldDescription><![CDATA[gstCompanyName]]></fieldDescription>
+		</field>
+		<field name="gstCompanyAddress" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstCompanyAddress"/>
+			<fieldDescription><![CDATA[gstCompanyAddress]]></fieldDescription>
+		</field>
+		<field name="gstEmail" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstEmail"/>
+			<fieldDescription><![CDATA[gstEmail]]></fieldDescription>
+		</field>
+		<field name="gstMobile" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstMobile"/>
+			<fieldDescription><![CDATA[gstMobile]]></fieldDescription>
+		</field>
+	</subDataset>
+	<parameter name="baseUrl" class="java.lang.String">
+		<defaultValueExpression><![CDATA["http://oari.co:8080"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="agentLogo" class="java.lang.String">
+		<defaultValueExpression><![CDATA["company_logo.png"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="invoiceType" class="java.lang.String">
+		<defaultValueExpression><![CDATA["agent_invoice"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="primaryColor" class="java.lang.String">
+		<defaultValueExpression><![CDATA["#c2d87e"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="primaryContrastColor" class="java.lang.String">
+		<defaultValueExpression><![CDATA["#000000"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="isGstHide" class="java.lang.Boolean">
+		<defaultValueExpression><![CDATA[false]]></defaultValueExpression>
+	</parameter>
+	<queryString language="JSON">
+		<![CDATA[data]]>
+	</queryString>
+	<field name="referenceNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="referenceNo"/>
+		<fieldDescription><![CDATA[referenceNo]]></fieldDescription>
+	</field>
+	<field name="transactionDate" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="transactionDate"/>
+		<fieldDescription><![CDATA[transactionDate]]></fieldDescription>
+	</field>
+	<field name="transactionCharges" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="transactionCharges"/>
+		<fieldDescription><![CDATA[transactionCharges]]></fieldDescription>
+	</field>
+	<field name="transactionType" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="transactionType"/>
+		<fieldDescription><![CDATA[transactionType]]></fieldDescription>
+	</field>
+	<field name="invoiceHeader" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="invoiceHeader"/>
+		<fieldDescription><![CDATA[invoiceHeader]]></fieldDescription>
+	</field>
+	<field name="netFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="netFare"/>
+		<fieldDescription><![CDATA[netFare]]></fieldDescription>
+	</field>
+	<field name="netFareInWords" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="netFareInWords"/>
+		<fieldDescription><![CDATA[netFareInWords]]></fieldDescription>
+	</field>
+	<field name="departureDate" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="departureDate"/>
+		<fieldDescription><![CDATA[departureDate]]></fieldDescription>
+	</field>
+	<field name="addressedToUser" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="addressedToUser"/>
+		<fieldDescription><![CDATA[addressedToUser]]></fieldDescription>
+	</field>
+	<field name="passengerDetails" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="passengerDetails"/>
+		<fieldDescription><![CDATA[passengerDetails]]></fieldDescription>
+	</field>
+	<field name="flightDetails" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightDetails"/>
+		<fieldDescription><![CDATA[flightDetails]]></fieldDescription>
+	</field>
+	<field name="agentId" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentId"/>
+		<fieldDescription><![CDATA[agentId]]></fieldDescription>
+	</field>
+	<field name="agentMarkup" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentMarkup"/>
+		<fieldDescription><![CDATA[agentMarkup]]></fieldDescription>
+	</field>
+	<field name="fareDtlForInvoice" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="fareDtlForInvoice"/>
+		<fieldDescription><![CDATA[fareDtlForInvoice]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="216" splitType="Stretch">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<image>
+				<reportElement x="11" y="9" width="80" height="65" uuid="2bb47987-b2f6-4fd8-8c65-aeaf5db3ce51"/>
+				<imageExpression><![CDATA[$P{baseUrl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+$P{agentLogo}+"&type=AGENT_LOGO"]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement x="11" y="78" width="150" height="18" uuid="0abaef37-8bb8-4365-be42-2454d10f8558">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Invoice No: " + $F{referenceNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement key="" x="212" y="78" width="65" height="18" uuid="128b3d89-cec2-4f2b-b2fe-a6edcbe57271">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Invoice Date:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="278" y="78" width="150" height="18" uuid="a68600af-8da5-4474-a555-3bbbf7e0ba97">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{transactionDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="245" y="98" width="72" height="18" uuid="3feaabd7-5e97-4aff-a1eb-189083614034">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[INVOICE]]></text>
+			</staticText>
+			<componentElement>
+				<reportElement x="360" y="120" width="188" height="90" uuid="5e1d140c-55c8-456c-9a03-0d1606f889b9"/>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="InvoiceHeader" uuid="cc5af9ea-8863-4745-b3d9-e3ef5adeeb18">
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("invoiceHeader")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="90" width="188">
+						<textField>
+							<reportElement x="3" y="3" width="182" height="14" uuid="4d664418-eeac-4df2-b056-b4fe65753e8c">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box padding="0" leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{corporateName}]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="3" y="17" width="182" height="14" uuid="fbdcb1a7-cd6f-4919-a45e-40b272bcf196">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{address}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="3" y="31" width="40" height="14" uuid="ba96afca-a04e-4ff0-af1c-5d5b6423e887">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[TEL:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="43" y="31" width="142" height="14" uuid="759b3446-93d6-4c3b-9511-6cceedca00b9">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{landlineNumber}]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="43" y="45" width="142" height="14" uuid="5f1a7864-72d8-490d-b4c4-5604ecc14caf">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{mobileNumber}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="3" y="45" width="40" height="14" uuid="090801fb-81ee-4b8f-970d-9eeddb7867d4">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[PHONE:]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="3" y="59" width="40" height="14" uuid="10418882-2234-468e-a14b-b86addd2669c">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[EMAIL:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="43" y="59" width="142" height="14" uuid="a04e1d6c-be1b-46c0-82fa-184c5b7619a2">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{email}]]></textFieldExpression>
+						</textField>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+		</band>
+		<band height="55">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<componentElement>
+				<reportElement x="11" y="6" width="537" height="43" uuid="4c7db284-3cf2-4cb5-b4a5-14a6809c7b88">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="InvoiceFlightDetails" uuid="07ed2c53-56bb-4de8-8e14-43a103369b94">
+						<datasetParameter name="tPrimaryColor">
+							<datasetParameterExpression><![CDATA[$P{primaryColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="tPrimaryContrastColor">
+							<datasetParameterExpression><![CDATA[$P{primaryContrastColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("flightDetails")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="80" uuid="7591fc4d-a78d-46d5-9173-b238c49d308a">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="80" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="270c2323-7052-4a07-9079-b7d132f2d260">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Airline]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="80" height="20" uuid="5540b020-10b6-4fa5-b900-276636d401da"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{airlLine}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="7ee72c46-ddc6-43dc-8f45-662367dd11cb">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="70" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="b129c4c7-89e9-4a62-b65d-d0f176a90ad1">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Airline No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="70" height="20" uuid="5881b346-c0bd-41b7-92f2-da604c472d71"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{flightNo}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="60" uuid="2b2701a6-0abf-4e9d-a9ba-f634e2f118a6">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="60" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="d2470a5c-289d-494e-a0bc-25b3f67d96cb">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[From]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="60" height="20" uuid="99658217-0c52-4d21-9b9a-a17d2371e3d6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{origin}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="60" uuid="780c584d-f685-43ca-a8f2-b6cc8e955004">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="60" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="b3efcbcf-9f9e-47be-b5bf-b81756889b30">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[To]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="60" height="20" uuid="051f0dbf-caba-40eb-9224-a4e368f56e49"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{destination}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="100" uuid="571b779d-75e5-4c40-bf44-eeeafdedd161">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="100" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="3f049da4-8854-4528-8c26-a1ea71bb0be2">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Dep. Date]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="100" height="20" uuid="db3c58df-6342-403f-a1ab-61125de120d6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{departureDate}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="100" uuid="dc24399b-0dc2-401e-908e-1b190c7ba31d">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="100" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="ef32e56c-fd52-4df9-a935-4e1c24950baf">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Arr. Date]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="100" height="20" uuid="4f63fea1-32d0-4a48-b8d0-24b362fe8dff"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{arrivalDate}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="67" uuid="eaa272e5-54b4-44e4-a4a2-2a3356f57d55">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+						<jr:columnHeader style="Table_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="67" height="20" forecolor="#000000" backcolor="#C2D87E" uuid="860e4655-b850-486b-ad4f-cf302beb1cc1">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Airline PNR]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="20">
+							<textField>
+								<reportElement x="0" y="0" width="67" height="20" uuid="1e5d56c1-191e-48f8-8084-c3bb586456d9"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{ticket}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+		<band height="55">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<componentElement>
+				<reportElement x="11" y="6" width="537" height="43" uuid="422ed761-d607-4933-b13b-570f98175647">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table 1_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table 1_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table 1_TD"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="InvoicePaxDetails" uuid="8bcdc2be-d6e9-422c-a5a3-8c03988ffdcc">
+						<datasetParameter name="tnPrimaryColor">
+							<datasetParameterExpression><![CDATA[$P{primaryColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="tnPrimaryContrastColor">
+							<datasetParameterExpression><![CDATA[$P{primaryContrastColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("passengerDetails")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="50" uuid="cf151850-3235-4dcc-b868-b37d95ca9089">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="50" height="20" backcolor="#C2D87E" uuid="c14c3b48-9446-4b4a-8252-497273cee778">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Sr. No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="50" height="23" uuid="62dde9cc-4ee8-45df-b376-4b0b64ccdc9f"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$V{COLUMN_COUNT}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="bc47737d-6f0d-40a3-abc7-fff8168bf5fd">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="70" height="20" backcolor="#C2D87E" uuid="a636cac6-d565-4b1a-baff-3d8f0ef197e7">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Ticket No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="70" height="23" uuid="d3385c20-ae17-48da-8750-a6f467448dea"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{eticketNO}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="4a218a99-e263-4db7-9b2b-edd3421afa68">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="90" height="20" backcolor="#C2D87E" uuid="75445885-18d7-44f5-8db9-d1da6224ddf2">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Sectors]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="90" height="23" uuid="d8085c8c-f506-4717-b2f4-d8b3256132de"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{origin}+" - "+$F{destination}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="140" uuid="ee477031-1177-4901-8373-603d9ec5fdfd">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="140" height="20" backcolor="#C2D87E" uuid="8e66f295-34d4-493e-9333-9fb4bddd23f4">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Pax Name]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="140" height="23" uuid="dff3adf1-0aca-4cee-a871-a08de719271d"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{fullName}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="60" uuid="763f692c-1b6c-4d1a-bd1d-ed1fd1b95743">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="60" height="20" backcolor="#C2D87E" uuid="20c8e34c-71cf-4551-afa6-7faeb018ce55">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Type]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="60" height="23" uuid="09cd7dca-03ab-448e-ad10-39aa96f1bfe9"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{passengerType}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="bd6549bd-a897-4c43-9345-1a7dd6243cca">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="70" height="20" backcolor="#C2D87E" uuid="109b64e6-925a-4d5b-8eb5-a7c2518f57ae">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Baggage]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="70" height="23" uuid="2a1acd8b-120f-47a2-990e-1f2724e6f482"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="57" uuid="4cf6ff5f-5626-4511-b9cc-b294bfee11df">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+						<jr:columnHeader style="Table 1_CH" height="20">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="57" height="20" backcolor="#C2D87E" uuid="0aad28c7-04e2-4b98-bcb9-0d3cac484f9c">
+									<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{tnPrimaryColor}]]></propertyExpression>
+									<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{tnPrimaryContrastColor}]]></propertyExpression>
+								</reportElement>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Meal]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table 1_TD" height="23">
+							<textField>
+								<reportElement x="0" y="0" width="57" height="23" uuid="b0523b77-bbbd-4a9a-ab0d-cdcfdbf7af48"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{mealRequest}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+		<band height="166">
+			<componentElement>
+				<reportElement x="317" y="10" width="229" height="150" uuid="7bbb0a96-f2e0-4871-8892-003600de1b42">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="InvoiceFareDetails" uuid="12ecfdbd-9fe5-417b-afac-0ac9b6ecbc93">
+						<datasetParameter name="tInvoiceType">
+							<datasetParameterExpression><![CDATA[$P{invoiceType}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="tNetFare">
+							<datasetParameterExpression><![CDATA[$F{netFare}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("fareDtlForInvoice")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="150" width="229">
+						<staticText>
+							<reportElement x="2" y="2" width="108" height="20" uuid="703eb529-043c-42e0-b79e-787e3cd2db85">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Payment Details]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="114" y="2" width="108" height="20" uuid="28b397ee-a3b6-447e-aa12-1b4fb4e40756">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Amount (INR)]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="2" y="22" width="108" height="20" uuid="6d78d47f-eab8-44e0-a04a-121911ad76dc">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<text><![CDATA[Air Fare]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="2" y="42" width="108" height="20" uuid="7d13c39d-69a7-4331-bc78-3381d69ca65d">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<text><![CDATA[Tax & other charges]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="2" y="62" width="108" height="20" uuid="018265c3-d0c1-4e6d-b833-b63f72dd4266">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<text><![CDATA[Commission (-)]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="2" y="82" width="108" height="20" uuid="7c1adcf2-51e0-4859-98c2-3f30f2ec56af">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<text><![CDATA[TDS on Commission (+)]]></text>
+						</staticText>
+						<textField pattern="#,##0.00#;#,##0.00#-">
+							<reportElement x="114" y="22" width="108" height="20" uuid="cb11c996-7bae-4b07-80a2-34d85d4c486a">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{totalBaseFare}]]></textFieldExpression>
+						</textField>
+						<textField pattern="#,##0.00#;#,##0.00#-">
+							<reportElement x="114" y="42" width="108" height="20" uuid="6480a329-32b8-413b-817f-54d09439718c">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{totalTax}]]></textFieldExpression>
+						</textField>
+						<textField pattern="#,##0.00#;#,##0.00#-">
+							<reportElement x="114" y="62" width="108" height="20" uuid="e9d590cf-9c0e-48e7-b1cb-21e69295ff00">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$P{tInvoiceType}.equalsIgnoreCase( "agent_invoice" ) ? $F{agentCommission} : $F{agentMarkup}]]></textFieldExpression>
+						</textField>
+						<textField pattern="#,##0.00#;#,##0.00#-">
+							<reportElement x="114" y="82" width="108" height="20" uuid="2b35b52a-5bef-412b-9e53-6cdc806245c5">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{taxPaidOnCommissionByAgent}]]></textFieldExpression>
+						</textField>
+						<rectangle>
+							<reportElement x="2" y="104" width="220" height="24" forecolor="rgba(0, 0, 0, 0.0)" uuid="c556b88c-5331-4a28-8e28-e8695b0ffb9f">
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineColor="rgba(0, 0, 0, 0.15686275)"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="2" y="106" width="108" height="20" uuid="cc91dc14-5350-451b-a990-51296153eb88">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="false"/>
+							</textElement>
+							<text><![CDATA[Total]]></text>
+						</staticText>
+						<textField pattern="#,##0.00#;#,##0.00#-">
+							<reportElement x="114" y="106" width="108" height="20" uuid="f85bc020-52f7-4a52-aace-7b33396c3df6">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="5" rightPadding="5"/>
+							<textElement textAlignment="Right" verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$P{tNetFare}]]></textFieldExpression>
+						</textField>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+			<componentElement>
+				<reportElement x="10" y="10" width="235" height="140" uuid="112d9a77-6724-40dd-9dc3-e1bef168b758"/>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="invoiceGstDetails" uuid="fbea8310-916b-411e-a38f-1e2311b44099">
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("gstInfo")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="140" width="235">
+						<staticText>
+							<reportElement x="3" y="21" width="50" height="14" uuid="72717fc8-8b77-4e23-850d-9c35f0ea47df">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[GST No.:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="53" y="21" width="167" height="14" uuid="a76f8bea-4bb8-48be-ab7a-95fa5878df12">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{gstNo}.equals( null ) ? "" : $F{gstNo}]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="53" y="35" width="167" height="14" uuid="4608afc5-0e4d-4724-b846-8444d3d883fa">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{gstMobile}.equals( null ) ? "" : $F{gstMobile}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="3" y="35" width="50" height="14" uuid="9ea965d0-af58-4ed6-899e-ea6df436348a">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Mobile:]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="3" y="50" width="50" height="14" uuid="90cf6f8e-096a-45d5-b7a1-8660bbea2824">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Email:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="53" y="50" width="167" height="14" uuid="e753b576-d69a-45fa-9c8c-819d7ef16b43">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{gstEmail}.equals( null ) ? "" : $F{gstEmail}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="3" y="2" width="182" height="16" uuid="4240a98e-f411-4605-b2ff-9cedaa59535b">
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[GST Details:]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="3" y="65" width="50" height="14" uuid="37a716c0-66e5-4d0f-bf8d-d26a738083db">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Name:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="53" y="65" width="167" height="14" uuid="12b95f15-c3c2-4c96-b874-f0e2349bb083">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{gstCompanyName}.equals( null ) ? "" : $F{gstCompanyName}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="3" y="80" width="50" height="14" uuid="3747aa25-d983-4a76-85c2-e838730c4da3">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Middle">
+								<font size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Address:]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="53" y="80" width="167" height="50" uuid="6ba7b2f3-336a-4b88-ae1a-064861c2cd8e">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.y" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<property name="com.jaspersoft.studio.unit.x" value="px"/>
+							</reportElement>
+							<box leftPadding="2" rightPadding="2"/>
+							<textElement verticalAlignment="Top">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{gstCompanyAddress}.equals( null ) ? "" : $F{gstCompanyAddress}]]></textFieldExpression>
+						</textField>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+		</band>
+		<band height="32">
+			<staticText>
+				<reportElement x="11" y="7" width="536" height="18" uuid="27ce4f2e-65eb-47f7-8653-f4453713d552"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[This is a computer generated invoice, hence signature is not required]]></text>
+			</staticText>
+		</band>
+	</detail>
+</jasperReport>

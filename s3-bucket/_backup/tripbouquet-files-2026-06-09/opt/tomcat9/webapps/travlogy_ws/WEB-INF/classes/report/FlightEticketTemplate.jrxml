@@ -1,0 +1,3468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.0.final using JasperReports Library version 6.21.0-4f56c4f36cd19e17675219a9ac4692d5f0f13b06  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="FlightEticketTemplate" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="15" bottomMargin="15" isIgnorePagination="true" uuid="bd467355-b3c2-4c48-bec0-c197f79f45dd">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightDetailsOneWayDom"/>
+	<property name="net.sf.jasperreports.export.html.embed.font" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.image" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.svg" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.ttf" value="true"/>
+	<property name="net.sf.jasperreports.export.html.embed.eot" value="true"/>
+	<property name="net.sf.jasperreports.awt.ignore.missing.font" value="true"/>
+	<property name="net.sf.jasperreports.default.font.name" value="Sans Serif"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#666666">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="passengers" uuid="db70f6ed-2c32-42ea-bfe1-643a619130e3">
+		<parameter name="tFlightBookingStatus" class="java.lang.String"/>
+		<field name="title" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="title"/>
+			<fieldDescription><![CDATA[title]]></fieldDescription>
+		</field>
+		<field name="firstName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="firstName"/>
+			<fieldDescription><![CDATA[firstName]]></fieldDescription>
+		</field>
+		<field name="lastName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="lastName"/>
+			<fieldDescription><![CDATA[lastName]]></fieldDescription>
+		</field>
+		<field name="dob" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="dob"/>
+			<fieldDescription><![CDATA[dob]]></fieldDescription>
+		</field>
+		<field name="passportNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="passportNo"/>
+			<fieldDescription><![CDATA[passportNo]]></fieldDescription>
+		</field>
+		<field name="passportExpiryDate" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="passportExpiryDate"/>
+			<fieldDescription><![CDATA[passportExpiryDate]]></fieldDescription>
+		</field>
+		<field name="type" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="type"/>
+			<fieldDescription><![CDATA[type]]></fieldDescription>
+		</field>
+		<field name="age" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="age"/>
+			<fieldDescription><![CDATA[age]]></fieldDescription>
+		</field>
+		<field name="eticketNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="eticketNo"/>
+			<fieldDescription><![CDATA[eticketNo]]></fieldDescription>
+		</field>
+		<field name="oneffno" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="oneffno"/>
+			<fieldDescription><![CDATA[oneffno]]></fieldDescription>
+		</field>
+		<field name="airlinePNR" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="airlinePNR"/>
+			<fieldDescription><![CDATA[airlinePNR]]></fieldDescription>
+		</field>
+		<field name="onward_EticketNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_EticketNo"/>
+			<fieldDescription><![CDATA[onward_EticketNo]]></fieldDescription>
+		</field>
+		<field name="return_EticketNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_EticketNo"/>
+			<fieldDescription><![CDATA[return_EticketNo]]></fieldDescription>
+		</field>
+		<field name="onward_AirlinePNR" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_AirlinePNR"/>
+			<fieldDescription><![CDATA[onward_AirlinePNR]]></fieldDescription>
+		</field>
+		<field name="return_AirlinePNR" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_AirlinePNR"/>
+			<fieldDescription><![CDATA[return_AirlinePNR]]></fieldDescription>
+		</field>
+		<field name="onward_baggage" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_baggage"/>
+			<fieldDescription><![CDATA[onward_baggage]]></fieldDescription>
+		</field>
+		<field name="return_baggage" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_baggage"/>
+			<fieldDescription><![CDATA[return_baggage]]></fieldDescription>
+		</field>
+		<field name="onward_meal" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_meal"/>
+			<fieldDescription><![CDATA[onward_meal]]></fieldDescription>
+		</field>
+		<field name="return_meal" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_meal"/>
+			<fieldDescription><![CDATA[return_meal]]></fieldDescription>
+		</field>
+		<field name="onward_seat" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_seat"/>
+			<fieldDescription><![CDATA[onward_seat]]></fieldDescription>
+		</field>
+		<field name="return_seat" class="java.math.BigDecimal">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_seat"/>
+			<fieldDescription><![CDATA[return_seat]]></fieldDescription>
+		</field>
+		<field name="onward_baggage_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_baggage_description"/>
+			<fieldDescription><![CDATA[onward_baggage_description]]></fieldDescription>
+		</field>
+		<field name="return_baggage_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_baggage_description"/>
+			<fieldDescription><![CDATA[return_baggage_description]]></fieldDescription>
+		</field>
+		<field name="onward_meal_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_meal_description"/>
+			<fieldDescription><![CDATA[onward_meal_description]]></fieldDescription>
+		</field>
+		<field name="return_meal_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_meal_description"/>
+			<fieldDescription><![CDATA[return_meal_description]]></fieldDescription>
+		</field>
+		<field name="onward_seat_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="onward_seat_description"/>
+			<fieldDescription><![CDATA[onward_seat_description]]></fieldDescription>
+		</field>
+		<field name="return_seat_description" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="return_seat_description"/>
+			<fieldDescription><![CDATA[return_seat_description]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="FlightSectorsOnward" uuid="bc17b54e-0356-4958-a08a-06c7f5a6c117">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightTicketDataAdapter"/>
+		<parameter name="baseurl" class="java.lang.String"/>
+		<parameter name="flightBookingStatus" class="java.lang.String">
+			<defaultValueExpression><![CDATA[""]]></defaultValueExpression>
+		</parameter>
+		<parameter name="primaryColorO" class="java.lang.String"/>
+		<parameter name="primaryContrastColorO" class="java.lang.String"/>
+		<queryString language="JSON">
+			<![CDATA[onwardJourney]]>
+		</queryString>
+		<field name="flightName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightName"/>
+			<fieldDescription><![CDATA[flightName]]></fieldDescription>
+		</field>
+		<field name="carrierName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierName"/>
+			<fieldDescription><![CDATA[carrierName]]></fieldDescription>
+		</field>
+		<field name="flightCode" class="java.lang.Integer">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightCode"/>
+			<fieldDescription><![CDATA[flightCode]]></fieldDescription>
+		</field>
+		<field name="flightInfo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightInfo"/>
+			<fieldDescription><![CDATA[flightInfo]]></fieldDescription>
+		</field>
+		<field name="flightBaggageInfo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightBaggageInfo"/>
+			<fieldDescription><![CDATA[flightBaggageInfo]]></fieldDescription>
+		</field>
+		<field name="departureDateTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDateTime"/>
+			<fieldDescription><![CDATA[departureDateTime]]></fieldDescription>
+		</field>
+		<field name="arrivalDateTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalDateTime"/>
+			<fieldDescription><![CDATA[arrivalDateTime]]></fieldDescription>
+		</field>
+		<field name="departureStation" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureStation"/>
+			<fieldDescription><![CDATA[departureStation]]></fieldDescription>
+		</field>
+		<field name="arrivalStation" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalStation"/>
+			<fieldDescription><![CDATA[arrivalStation]]></fieldDescription>
+		</field>
+		<field name="journeyTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="journeyTime"/>
+			<fieldDescription><![CDATA[journeyTime]]></fieldDescription>
+		</field>
+		<field name="carrierWebsite" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierWebsite"/>
+			<fieldDescription><![CDATA[carrierWebsite]]></fieldDescription>
+		</field>
+		<field name="carrierTollFreeNo" class="java.lang.Long">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierTollFreeNo"/>
+			<fieldDescription><![CDATA[carrierTollFreeNo]]></fieldDescription>
+		</field>
+		<field name="carrierImage" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierImage"/>
+			<fieldDescription><![CDATA[carrierImage]]></fieldDescription>
+		</field>
+		<field name="originCityName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="originCityName"/>
+			<fieldDescription><![CDATA[originCityName]]></fieldDescription>
+		</field>
+		<field name="destinationCityName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destinationCityName"/>
+			<fieldDescription><![CDATA[destinationCityName]]></fieldDescription>
+		</field>
+		<field name="originAirportDesc" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="originAirportDesc"/>
+			<fieldDescription><![CDATA[originAirportDesc]]></fieldDescription>
+		</field>
+		<field name="destinationAirpotDesc" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destinationAirpotDesc"/>
+			<fieldDescription><![CDATA[destinationAirpotDesc]]></fieldDescription>
+		</field>
+		<field name="fareType" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="fareType"/>
+			<fieldDescription><![CDATA[fareType]]></fieldDescription>
+		</field>
+		<field name="fareRule" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="fareRule"/>
+			<fieldDescription><![CDATA[fareRule]]></fieldDescription>
+		</field>
+		<field name="pnrNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="pnrNo"/>
+			<fieldDescription><![CDATA[pnrNo]]></fieldDescription>
+		</field>
+		<field name="departureTerminal" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureTerminal"/>
+			<fieldDescription><![CDATA[departureTerminal]]></fieldDescription>
+		</field>
+		<field name="arrivalTerminal" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalTerminal"/>
+			<fieldDescription><![CDATA[arrivalTerminal]]></fieldDescription>
+		</field>
+		<field name="departureDateTimeRaw" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDateTimeRaw"/>
+			<fieldDescription><![CDATA[departureDateTimeRaw]]></fieldDescription>
+		</field>
+		<field name="arrivalDateTimeRaw" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalDateTimeRaw"/>
+			<fieldDescription><![CDATA[arrivalDateTimeRaw]]></fieldDescription>
+		</field>
+		<field name="spMessage" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="spMessage"/>
+			<fieldDescription><![CDATA[spMessage]]></fieldDescription>
+		</field>
+		<field name="tollfree" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="tollfree"/>
+			<fieldDescription><![CDATA[tollfree]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="FlightSectorsReturn" uuid="06c32c58-8af2-4a5e-99d9-85c71a86461b">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightTicketDataAdapter"/>
+		<parameter name="baseurl" class="java.lang.String"/>
+		<parameter name="flightBookingStatusR" class="java.lang.String"/>
+		<parameter name="primaryColorR" class="java.lang.String"/>
+		<parameter name="primaryContrastColorR" class="java.lang.String"/>
+		<queryString language="JSON">
+			<![CDATA[returnJourney]]>
+		</queryString>
+		<field name="flightName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightName"/>
+			<fieldDescription><![CDATA[flightName]]></fieldDescription>
+		</field>
+		<field name="carrierName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierName"/>
+			<fieldDescription><![CDATA[carrierName]]></fieldDescription>
+		</field>
+		<field name="flightCode" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightCode"/>
+			<fieldDescription><![CDATA[flightCode]]></fieldDescription>
+		</field>
+		<field name="flightInfo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightInfo"/>
+			<fieldDescription><![CDATA[flightInfo]]></fieldDescription>
+		</field>
+		<field name="flightBaggageInfo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="flightBaggageInfo"/>
+			<fieldDescription><![CDATA[flightBaggageInfo]]></fieldDescription>
+		</field>
+		<field name="departureDateTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDateTime"/>
+			<fieldDescription><![CDATA[departureDateTime]]></fieldDescription>
+		</field>
+		<field name="arrivalDateTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalDateTime"/>
+			<fieldDescription><![CDATA[arrivalDateTime]]></fieldDescription>
+		</field>
+		<field name="departureStation" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureStation"/>
+			<fieldDescription><![CDATA[departureStation]]></fieldDescription>
+		</field>
+		<field name="arrivalStation" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalStation"/>
+			<fieldDescription><![CDATA[arrivalStation]]></fieldDescription>
+		</field>
+		<field name="journeyTime" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="journeyTime"/>
+			<fieldDescription><![CDATA[journeyTime]]></fieldDescription>
+		</field>
+		<field name="carrierWebsite" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierWebsite"/>
+			<fieldDescription><![CDATA[carrierWebsite]]></fieldDescription>
+		</field>
+		<field name="carrierTollFreeNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierTollFreeNo"/>
+			<fieldDescription><![CDATA[carrierTollFreeNo]]></fieldDescription>
+		</field>
+		<field name="carrierImage" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="carrierImage"/>
+			<fieldDescription><![CDATA[carrierImage]]></fieldDescription>
+		</field>
+		<field name="originCityName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="originCityName"/>
+			<fieldDescription><![CDATA[originCityName]]></fieldDescription>
+		</field>
+		<field name="destinationCityName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destinationCityName"/>
+			<fieldDescription><![CDATA[destinationCityName]]></fieldDescription>
+		</field>
+		<field name="originAirportDesc" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="originAirportDesc"/>
+			<fieldDescription><![CDATA[originAirportDesc]]></fieldDescription>
+		</field>
+		<field name="destinationAirpotDesc" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="destinationAirpotDesc"/>
+			<fieldDescription><![CDATA[destinationAirpotDesc]]></fieldDescription>
+		</field>
+		<field name="fareType" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="fareType"/>
+			<fieldDescription><![CDATA[fareType]]></fieldDescription>
+		</field>
+		<field name="fareRule" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="fareRule"/>
+			<fieldDescription><![CDATA[fareRule]]></fieldDescription>
+		</field>
+		<field name="pnrNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="pnrNo"/>
+			<fieldDescription><![CDATA[pnrNo]]></fieldDescription>
+		</field>
+		<field name="departureTerminal" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureTerminal"/>
+			<fieldDescription><![CDATA[departureTerminal]]></fieldDescription>
+		</field>
+		<field name="arrivalTerminal" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalTerminal"/>
+			<fieldDescription><![CDATA[arrivalTerminal]]></fieldDescription>
+		</field>
+		<field name="departureDateTimeRaw" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="departureDateTimeRaw"/>
+			<fieldDescription><![CDATA[departureDateTimeRaw]]></fieldDescription>
+		</field>
+		<field name="arrivalDateTimeRaw" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="arrivalDateTimeRaw"/>
+			<fieldDescription><![CDATA[arrivalDateTimeRaw]]></fieldDescription>
+		</field>
+		<field name="spMessage" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="spMessage"/>
+			<fieldDescription><![CDATA[spMessage]]></fieldDescription>
+		</field>
+		<field name="tollfree" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="tollfree"/>
+			<fieldDescription><![CDATA[tollfree]]></fieldDescription>
+		</field>
+	</subDataset>
+	<subDataset name="gstInfo" uuid="c11e0059-a628-43a3-ab73-b3e28668e9d8">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="FlightDetailsOneWayDom"/>
+		<queryString language="json">
+			<![CDATA[gstInfo]]>
+		</queryString>
+		<field name="gstNo" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstNo"/>
+			<fieldDescription><![CDATA[gstNo]]></fieldDescription>
+		</field>
+		<field name="gstCompanyName" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstCompanyName"/>
+			<fieldDescription><![CDATA[gstCompanyName]]></fieldDescription>
+		</field>
+		<field name="gstCompanyAddress" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstCompanyAddress"/>
+			<fieldDescription><![CDATA[gstCompanyAddress]]></fieldDescription>
+		</field>
+		<field name="gstEmail" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstEmail"/>
+			<fieldDescription><![CDATA[gstEmail]]></fieldDescription>
+		</field>
+		<field name="gstMobile" class="java.lang.String">
+			<property name="net.sf.jasperreports.json.field.expression" value="gstMobile"/>
+			<fieldDescription><![CDATA[gstMobile]]></fieldDescription>
+		</field>
+	</subDataset>
+	<parameter name="baseUrl" class="java.lang.String">
+		<defaultValueExpression><![CDATA["http://oari.co:8080"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="isAddressHide" class="java.lang.Boolean">
+		<defaultValueExpression><![CDATA[false]]></defaultValueExpression>
+	</parameter>
+	<parameter name="isFareHide" class="java.lang.Boolean">
+		<defaultValueExpression><![CDATA[false]]></defaultValueExpression>
+	</parameter>
+	<parameter name="isGSTHide" class="java.lang.Boolean">
+		<defaultValueExpression><![CDATA[false]]></defaultValueExpression>
+	</parameter>
+	<parameter name="currency" class="java.lang.String">
+		<defaultValueExpression><![CDATA["INR"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="logofilename" class="java.lang.String">
+		<defaultValueExpression><![CDATA["company_logo.png"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="primaryColor" class="java.lang.String">
+		<parameterDescription><![CDATA[Primary Color for the template]]></parameterDescription>
+		<defaultValueExpression><![CDATA["#F7B03A"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="primaryContrastText" class="java.lang.String">
+		<defaultValueExpression><![CDATA["#FFFFFF"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="companyName" class="java.lang.String">
+		<defaultValueExpression><![CDATA["Oari Collab Private Limited"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="companyShortName" class="java.lang.String">
+		<defaultValueExpression><![CDATA["Oari Collab Private Limited"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="agentLabel" class="java.lang.String">
+		<defaultValueExpression><![CDATA["Agent"]]></defaultValueExpression>
+	</parameter>
+	<queryString language="JSON">
+		<![CDATA[]]>
+	</queryString>
+	<field name="userType" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="userType"/>
+		<fieldDescription><![CDATA[userType]]></fieldDescription>
+	</field>
+	<field name="pnrNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="pnrNo"/>
+		<fieldDescription><![CDATA[pnrNo]]></fieldDescription>
+	</field>
+	<field name="onwardPnrNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="onwardPnrNo"/>
+		<fieldDescription><![CDATA[onwardPnrNo]]></fieldDescription>
+	</field>
+	<field name="retunPnrNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="retunPnrNo"/>
+		<fieldDescription><![CDATA[retunPnrNo]]></fieldDescription>
+	</field>
+	<field name="bookingDate" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="bookingDate"/>
+		<fieldDescription><![CDATA[bookingDate]]></fieldDescription>
+	</field>
+	<field name="bookingRef" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="bookingRef"/>
+		<fieldDescription><![CDATA[bookingRef]]></fieldDescription>
+	</field>
+	<field name="bookingStatus" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="bookingStatus"/>
+		<fieldDescription><![CDATA[bookingStatus]]></fieldDescription>
+	</field>
+	<field name="isOnwardRefundable" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="isOnwardRefundable"/>
+		<fieldDescription><![CDATA[isOnwardRefundable]]></fieldDescription>
+	</field>
+	<field name="isReturnRefundable" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="isReturnRefundable"/>
+		<fieldDescription><![CDATA[isReturnRefundable]]></fieldDescription>
+	</field>
+	<field name="mobileNumber" class="java.lang.Long">
+		<property name="net.sf.jasperreports.json.field.expression" value="mobileNumber"/>
+		<fieldDescription><![CDATA[mobileNumber]]></fieldDescription>
+	</field>
+	<field name="emailId" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="emailId"/>
+		<fieldDescription><![CDATA[emailId]]></fieldDescription>
+	</field>
+	<field name="deliveryAddress" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress"/>
+		<fieldDescription><![CDATA[deliveryAddress]]></fieldDescription>
+	</field>
+	<field name="onwardJourney" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="onwardJourney"/>
+		<fieldDescription><![CDATA[onwardJourney]]></fieldDescription>
+	</field>
+	<field name="returnJourney" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="returnJourney"/>
+		<fieldDescription><![CDATA[returnJourney]]></fieldDescription>
+	</field>
+	<field name="passengers" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="passengers"/>
+		<fieldDescription><![CDATA[passengers]]></fieldDescription>
+	</field>
+	<field name="adultFareBreakUpOneWay" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay]]></fieldDescription>
+	</field>
+	<field name="childFareBreakUpOneWay" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay]]></fieldDescription>
+	</field>
+	<field name="infantFareBreakUpOneWay" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay]]></fieldDescription>
+	</field>
+	<field name="adultFareBreakUpReturn" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpReturn"/>
+		<fieldDescription><![CDATA[adultFareBreakUpReturn]]></fieldDescription>
+	</field>
+	<field name="childFareBreakUpReturn" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpReturn"/>
+		<fieldDescription><![CDATA[childFareBreakUpReturn]]></fieldDescription>
+	</field>
+	<field name="infantFareBreakUpReturn" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpReturn"/>
+		<fieldDescription><![CDATA[infantFareBreakUpReturn]]></fieldDescription>
+	</field>
+	<field name="gstInfo" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="gstInfo"/>
+		<fieldDescription><![CDATA[gstInfo]]></fieldDescription>
+	</field>
+	<field name="agentInfo" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo"/>
+		<fieldDescription><![CDATA[agentInfo]]></fieldDescription>
+	</field>
+	<field name="clientInfo" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="clientInfo"/>
+		<fieldDescription><![CDATA[clientInfo]]></fieldDescription>
+	</field>
+	<field name="flightSummary" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary"/>
+		<fieldDescription><![CDATA[flightSummary]]></fieldDescription>
+	</field>
+	<field name="deliveryFirstName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.firstName"/>
+		<fieldDescription><![CDATA[deliveryAddress.firstName]]></fieldDescription>
+	</field>
+	<field name="deliverylastName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.lastName"/>
+		<fieldDescription><![CDATA[deliveryAddress.lastName]]></fieldDescription>
+	</field>
+	<field name="deliverycustomerMobileNumber" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.customerMobileNumber"/>
+		<fieldDescription><![CDATA[deliveryAddress.customerMobileNumber]]></fieldDescription>
+	</field>
+	<field name="deliveryemailId_1" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.emailId"/>
+		<fieldDescription><![CDATA[deliveryAddress.emailId]]></fieldDescription>
+	</field>
+	<field name="deliverycityName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.cityName"/>
+		<fieldDescription><![CDATA[deliveryAddress.cityName]]></fieldDescription>
+	</field>
+	<field name="deliverystateName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.stateName"/>
+		<fieldDescription><![CDATA[deliveryAddress.stateName]]></fieldDescription>
+	</field>
+	<field name="deliverypostalCode" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.postalCode"/>
+		<fieldDescription><![CDATA[deliveryAddress.postalCode]]></fieldDescription>
+	</field>
+	<field name="deliverycountryName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.countryName"/>
+		<fieldDescription><![CDATA[deliveryAddress.countryName]]></fieldDescription>
+	</field>
+	<field name="deliveryaddress" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="deliveryAddress.address"/>
+		<fieldDescription><![CDATA[deliveryAddress.address]]></fieldDescription>
+	</field>
+	<field name="agentCorpName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentCorpName"/>
+		<fieldDescription><![CDATA[agentInfo.agentCorpName]]></fieldDescription>
+	</field>
+	<field name="agentName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentName"/>
+		<fieldDescription><![CDATA[agentInfo.agentName]]></fieldDescription>
+	</field>
+	<field name="agentEmail" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentEmail"/>
+		<fieldDescription><![CDATA[agentInfo.agentEmail]]></fieldDescription>
+	</field>
+	<field name="agentAddress" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentAddress"/>
+		<fieldDescription><![CDATA[agentInfo.agentAddress]]></fieldDescription>
+	</field>
+	<field name="agentCity" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentCity"/>
+		<fieldDescription><![CDATA[agentInfo.agentCity]]></fieldDescription>
+	</field>
+	<field name="agentState" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentState"/>
+		<fieldDescription><![CDATA[agentInfo.agentState]]></fieldDescription>
+	</field>
+	<field name="agentCountry" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentCountry"/>
+		<fieldDescription><![CDATA[agentInfo.agentCountry]]></fieldDescription>
+	</field>
+	<field name="agentPincode" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentPincode"/>
+		<fieldDescription><![CDATA[agentInfo.agentPincode]]></fieldDescription>
+	</field>
+	<field name="agentLandlineNumber" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentLandlineNumber"/>
+		<fieldDescription><![CDATA[agentInfo.agentLandlineNumber]]></fieldDescription>
+	</field>
+	<field name="agentMobileNumber" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentMobileNumber"/>
+		<fieldDescription><![CDATA[agentInfo.agentMobileNumber]]></fieldDescription>
+	</field>
+	<field name="agentLogo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="agentInfo.agentLogo"/>
+		<fieldDescription><![CDATA[agentInfo.agentLogo]]></fieldDescription>
+	</field>
+	<field name="onwardAirlineNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="onwardJourney.tollfree"/>
+		<fieldDescription><![CDATA[onwardJourney.tollfree]]></fieldDescription>
+	</field>
+	<field name="onwardflightName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="onwardJourney.flightName"/>
+		<fieldDescription><![CDATA[onwardJourney.flightName]]></fieldDescription>
+	</field>
+	<field name="onwardAdultairFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay.airFare"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay.airFare]]></fieldDescription>
+	</field>
+	<field name="onwardAdulttaxes" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay.taxes"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay.taxes]]></fieldDescription>
+	</field>
+	<field name="onwardAdultotherTaxes" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay.otherTaxes"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay.otherTaxes]]></fieldDescription>
+	</field>
+	<field name="onwardAdultConvenience Fees" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay.otherTaxes.Convenience Fees"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay.otherTaxes.Convenience Fees]]></fieldDescription>
+	</field>
+	<field name="onwardAdultK3" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="adultFareBreakUpOneWay.otherTaxes.K3"/>
+		<fieldDescription><![CDATA[adultFareBreakUpOneWay.otherTaxes.K3]]></fieldDescription>
+	</field>
+	<field name="onwardChildairFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay.airFare"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay.airFare]]></fieldDescription>
+	</field>
+	<field name="onwardChildtaxes" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay.taxes"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay.taxes]]></fieldDescription>
+	</field>
+	<field name="onwardChildotherTaxes" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay.otherTaxes"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay.otherTaxes]]></fieldDescription>
+	</field>
+	<field name="onwardChildConvenience Fees" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay.otherTaxes.Convenience Fees"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay.otherTaxes.Convenience Fees]]></fieldDescription>
+	</field>
+	<field name="onwardChildK3" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="childFareBreakUpOneWay.otherTaxes.K3"/>
+		<fieldDescription><![CDATA[childFareBreakUpOneWay.otherTaxes.K3]]></fieldDescription>
+	</field>
+	<field name="onwardInfantairFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay.airFare"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay.airFare]]></fieldDescription>
+	</field>
+	<field name="onwardInfanttaxes" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay.taxes"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay.taxes]]></fieldDescription>
+	</field>
+	<field name="onwardInfantotherTaxes" class="java.lang.Object">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay.otherTaxes"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay.otherTaxes]]></fieldDescription>
+	</field>
+	<field name="onwardInfantConvenience Fees" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay.otherTaxes.Convenience Fees"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay.otherTaxes.Convenience Fees]]></fieldDescription>
+	</field>
+	<field name="onwardInfantK3" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="infantFareBreakUpOneWay.otherTaxes.K3"/>
+		<fieldDescription><![CDATA[infantFareBreakUpOneWay.otherTaxes.K3]]></fieldDescription>
+	</field>
+	<field name="onwardBaseFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.onwardBaseFare"/>
+		<fieldDescription><![CDATA[flightSummary.onwardBaseFare]]></fieldDescription>
+	</field>
+	<field name="onwardTaxNFees" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.onwardTaxNFees"/>
+		<fieldDescription><![CDATA[flightSummary.onwardTaxNFees]]></fieldDescription>
+	</field>
+	<field name="onwardGST" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.onwardGST"/>
+		<fieldDescription><![CDATA[flightSummary.onwardGST]]></fieldDescription>
+	</field>
+	<field name="onwardMealBeggageSeatNMisc" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.onwardMealBeggageSeatNMisc"/>
+		<fieldDescription><![CDATA[flightSummary.onwardMealBeggageSeatNMisc]]></fieldDescription>
+	</field>
+	<field name="onwardTotal" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.onwardTotal"/>
+		<fieldDescription><![CDATA[flightSummary.onwardTotal]]></fieldDescription>
+	</field>
+	<field name="returnBaseFare" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.returnBaseFare"/>
+		<fieldDescription><![CDATA[flightSummary.returnBaseFare]]></fieldDescription>
+	</field>
+	<field name="returnTaxNFees" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.returnTaxNFees"/>
+		<fieldDescription><![CDATA[flightSummary.returnTaxNFees]]></fieldDescription>
+	</field>
+	<field name="returnGST" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.returnGST"/>
+		<fieldDescription><![CDATA[flightSummary.returnGST]]></fieldDescription>
+	</field>
+	<field name="returnMealBeggageSeatNMisc" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.returnMealBeggageSeatNMisc"/>
+		<fieldDescription><![CDATA[flightSummary.returnMealBeggageSeatNMisc]]></fieldDescription>
+	</field>
+	<field name="returnTotal" class="java.lang.Double">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.returnTotal"/>
+		<fieldDescription><![CDATA[flightSummary.returnTotal]]></fieldDescription>
+	</field>
+	<field name="journeyType" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="flightSummary.journeyType"/>
+		<fieldDescription><![CDATA[flightSummary.journeyType]]></fieldDescription>
+	</field>
+	<field name="returnAirlineNo" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="returnJourney.tollfree"/>
+		<fieldDescription><![CDATA[returnJourney.tollfree]]></fieldDescription>
+	</field>
+	<field name="returnFlightName" class="java.lang.String">
+		<property name="net.sf.jasperreports.json.field.expression" value="returnJourney.flightName"/>
+		<fieldDescription><![CDATA[returnJourney.flightName]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="37" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-6" y="2" width="569" height="20" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="8bfa5c6e-7cf7-4f07-906f-c623f81e9c1c">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="40" y="3" width="470" height="18" forecolor="#FC0C08" uuid="84461568-c5bf-480d-9536-0765a28358c5">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" ) ? "E-Ticket" : "This is not an e-ticket"]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="88">
+			<image>
+				<reportElement x="9" y="5" width="120" height="80" uuid="b7dcfd14-8f46-4025-9515-1848cfb589e2">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<imageExpression><![CDATA[$P{baseUrl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+$P{logofilename}+"&type=AGENT_LOGO"]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement x="299" y="3" width="252" height="22" uuid="197d72a1-c2b0-419a-b9a8-2ef13e02ba19">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{agentCorpName}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="27" width="85" height="12" uuid="bab10970-d471-4b7d-87bb-a3f4d0e4b229">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Time:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="27" width="162" height="12" uuid="dc0c83ac-7380-4928-a225-bad794d887e0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="39" width="85" height="12" uuid="5224480f-9c47-4369-9aad-bd17ba3eee23">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Id:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="39" width="162" height="12" uuid="adda5234-bf94-4a1b-9d5f-b35f972a5501">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingRef}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="51" width="85" height="12" uuid="c0311da0-de43-44e0-9a1b-372cd78c42a0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[GDS PNR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" x="388" y="51" width="162" height="12" uuid="e630bd2d-d270-47cd-9913-3eedda075b54">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{onwardPnrNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="63" width="85" height="12" uuid="aff57338-8fd2-4270-b56b-129164c327c9">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Status:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="63" width="162" height="12" uuid="61ecf6f5-f013-4c12-8294-64ca768932a0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" ) ? "Confirmed" : "Under Process"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="74" width="85" height="12" uuid="60992d67-dd3b-48fc-bf5e-d8d521f4c05f">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Refund Policy]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="74" width="162" height="12" uuid="3749851e-a8e0-4fdd-bfb7-abad738b413a">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{isOnwardRefundable}]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="111">
+			<componentElement>
+				<reportElement x="-2" y="1" width="560" height="108" uuid="6f11fd57-a339-4748-8196-97e5bf4a3837">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="FlightSectorsOnward" uuid="786d8d74-b04a-4671-b890-59375a7a7673">
+						<datasetParameter name="baseurl">
+							<datasetParameterExpression><![CDATA[$P{baseUrl}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="flightBookingStatus">
+							<datasetParameterExpression><![CDATA[$F{bookingStatus}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="primaryColorO">
+							<datasetParameterExpression><![CDATA[$P{primaryColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="primaryContrastColorO">
+							<datasetParameterExpression><![CDATA[$P{primaryContrastText}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("onwardJourney")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="108" width="560">
+						<rectangle radius="5">
+							<reportElement mode="Transparent" x="4" y="11" width="552" height="87" uuid="81e75ae9-8957-4632-9e77-3d5c6c117862"/>
+							<graphicElement>
+								<pen lineWidth="0.5"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="477" y="26" width="64" height="14" uuid="5fd8a768-6f56-44bc-bed2-a704da0ac471"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Arrival]]></text>
+						</staticText>
+						<rectangle radius="5">
+							<reportElement mode="Opaque" x="4" y="4" width="75" height="100" uuid="728cd32c-9f40-46e2-a158-ff97eb628d26">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="0.5"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="15" y="15" width="60" height="14" forecolor="#666666" uuid="750d33c2-449a-44b5-b523-001de778a3f6">
+								<printWhenExpression><![CDATA[$P{flightBookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+							</reportElement>
+							<textElement>
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Your PNR]]></text>
+						</staticText>
+						<textField isBlankWhenNull="true">
+							<reportElement x="7" y="29" width="71" height="20" forecolor="#666666" uuid="894ca441-6da4-4669-900e-3b479dea4489"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="14" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{pnrNo}]]></textFieldExpression>
+						</textField>
+						<image>
+							<reportElement x="28" y="53" width="26" height="29" uuid="7793eb91-cf85-4415-841e-2b28090fa7ea"/>
+							<imageExpression><![CDATA[$P{baseurl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+$F{flightName}+".png&type=AIRLINE_IMAGES"]]></imageExpression>
+						</image>
+						<textField>
+							<reportElement x="5" y="83" width="72" height="20" uuid="d3fb24f2-7b34-4a7b-ba1c-df73d03a9d74"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{flightName}+"-"+$F{flightCode}]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="92" y="23" width="130" height="12" uuid="e225041a-0ade-4f88-9131-609b849e12ad">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{originCityName}+" ("+$F{departureStation}+")"]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="84" y="55" width="150" height="15" uuid="ed770f4d-9e57-4435-aed9-8b95ef41533a">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{destinationCityName}+" ("+$F{arrivalStation}+")"]]></textFieldExpression>
+						</textField>
+						<line>
+							<reportElement x="234" y="22" width="1" height="60" uuid="0e8dfd30-ac29-4680-8a64-aba82f57a936">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+						</line>
+						<staticText>
+							<reportElement x="268" y="26" width="66" height="14" uuid="b68cc2b2-1a1e-4875-98ae-913f8bc42579"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Departure]]></text>
+						</staticText>
+						<image>
+							<reportElement x="250" y="25" width="16" height="17" uuid="e976ab59-5c5c-43ce-bb20-6b10278a2d14"/>
+						</image>
+						<staticText>
+							<reportElement x="108" y="40" width="95" height="12" uuid="df8c2fa3-e2de-4a4c-ab7b-ec118fe64677">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[TO]]></text>
+						</staticText>
+						<line>
+							<reportElement x="244" y="41" width="96" height="1" forecolor="#666666" uuid="627eb71e-1468-45ab-8072-a7ca12ec9192">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="1.0" lineColor="#999999"/>
+							</graphicElement>
+						</line>
+						<image>
+							<reportElement x="458" y="25" width="16" height="17" uuid="1c5fc164-abb4-4ae5-a058-57b99aeb9eeb"/>
+						</image>
+						<line>
+							<reportElement x="451" y="41" width="96" height="1" forecolor="#666666" uuid="6b09e6e3-4f3e-4377-bf34-e9215e97eb3e">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="1.0" lineColor="#999999"/>
+							</graphicElement>
+						</line>
+						<textField>
+							<reportElement x="244" y="44" width="112" height="12" forecolor="#666666" uuid="bdc48f93-9f83-4ccc-be12-868585dae65c"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{departureDateTime}.substring( 0, 16 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="244" y="57" width="112" height="14" forecolor="#666666" uuid="3211f7ee-9d70-4d76-9660-0877878133bf"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{departureDateTime}.substring( 17 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="442" y="44" width="112" height="12" forecolor="#666666" uuid="ea722781-ceb2-484a-8233-b1b00ea44fe4"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{arrivalDateTime}.substring( 0, 16 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="444" y="57" width="112" height="14" forecolor="#666666" uuid="7b57a500-8656-49e6-84f9-a4d932608e43"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{arrivalDateTime}.substring( 17 )]]></textFieldExpression>
+						</textField>
+						<textField isBlankWhenNull="true">
+							<reportElement x="83" y="84" width="470" height="14" uuid="03a51c67-eae3-4649-a680-eef34b4f3d2f"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="8" isBold="false"/>
+							</textElement>
+							<textFieldExpression><![CDATA[($F{departureTerminal}.equalsIgnoreCase("") ? "" : "Departure Terminal - "+$F{departureTerminal})+
+($F{arrivalTerminal}.equalsIgnoreCase("") ? "" : " | Arrival Terminal - "+$F{arrivalTerminal})+
+($F{flightBaggageInfo}.equalsIgnoreCase("") ? "" : " | Checkin Baggage - "+$F{flightBaggageInfo})+
+(" | Cabin Baggage - 7 KG")+($F{fareType}.equalsIgnoreCase( "" ) ? " Normal Fare" : $F{fareType})]]></textFieldExpression>
+						</textField>
+						<rectangle radius="6">
+							<reportElement x="348" y="32" width="96" height="31" backcolor="#F7B03A" uuid="3ce11070-0228-4a5b-a33c-70cb4a6666f9">
+								<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColorO}]]></propertyExpression>
+								<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColorO}]]></propertyExpression>
+							</reportElement>
+							<graphicElement>
+								<pen lineColor="#F7B03A"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="353" y="37" width="84" height="13" forecolor="#FFFFFF" uuid="fd233f45-89da-4d65-8f11-e13a7fc38e94">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastColorO}]]></propertyExpression>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9"/>
+							</textElement>
+							<text><![CDATA[Duration]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="353" y="50" width="85" height="13" forecolor="#FFFFFF" uuid="8dd2712a-0e1e-4a00-b1cb-da7a03e2f3bb">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastColorO}]]></propertyExpression>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{journeyTime}]]></textFieldExpression>
+						</textField>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+		</band>
+		<band height="88">
+			<rectangle radius="15">
+				<reportElement mode="Opaque" x="10" y="3" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="3715d027-c95c-48b0-94fe-b6979d136e2a">
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+				<graphicElement>
+					<pen lineColor="#F7B03A"/>
+				</graphicElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="17" y="14" width="126" height="16" forecolor="#FFFFFF" uuid="b08c4290-c038-424b-ae3b-78d101b16c22">
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[PASSENGER(S) DETAIL]]></text>
+			</staticText>
+			<componentElement>
+				<reportElement x="1" y="27" width="552" height="60" uuid="ce386eff-ea46-4d16-bd09-b2fbbf05724c">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="passengers" uuid="bd629d3f-947d-45e7-bb5f-218b84b73ab2">
+						<datasetParameter name="tFlightBookingStatus">
+							<datasetParameterExpression><![CDATA[$F{bookingStatus}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("passengers")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="30" uuid="1c077b6d-e5ad-4c9f-8504-9032df503844">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="30" height="20" forecolor="#FFFFFF" uuid="1a944a4e-8883-416f-8ce8-47f8d41e6f62"/>
+								<box>
+									<pen lineWidth="0.5"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[S.No]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="30" height="40" uuid="4570165c-dce0-4f06-82df-3fdf0f2cfa55"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$V{COLUMN_COUNT}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="30" uuid="435e7094-b5f5-4831-8244-934155d56bfd">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="30" height="20" forecolor="#FFFFFF" uuid="5ff38450-f2cb-44c7-bccb-8eb0bfb7cc33"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Title]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="30" height="40" uuid="d90d6771-1937-45e8-ad08-c3ea773c1f6e"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{title}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="a0b1b82e-74a1-4f13-b96a-942ecf3249ce">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="c07c5265-c740-4f80-8249-678a2c081929"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[First Name]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="c72909f6-c5b0-45d1-a31e-a3880a2d4334"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{firstName}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="c4eef5e9-03c3-4d77-b4f0-90413e58f5ba">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="5c083b22-9d39-4b4d-a14f-d00a840ced5e"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Surname]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="77986d01-7b7e-4148-8dbd-e7c2879e69b3"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{lastName}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="40" uuid="d1d9482b-b852-4013-8397-a568c79492c5">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="20" forecolor="#FFFFFF" uuid="a539d66e-0132-4708-b935-4b1acfa8ae61"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Type]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="40" height="40" uuid="d96839be-e04d-4607-a00b-91430f27663f"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{type}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="40" uuid="8da31d8e-bc36-40ac-9665-b284b7407c4c">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="20" forecolor="#FFFFFF" uuid="4fe43692-58f6-4cf2-af44-31c5e3146830"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[FF No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="40" height="40" uuid="986b1f42-9a1e-43d5-b385-1dae81efae61"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{oneffno}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="12d89c04-5dc1-4d35-a167-673e77739577">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+						<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="70" height="20" forecolor="#FFFFFF" uuid="ebf4b4fe-c57c-4103-a8f4-9a75a32c18c2"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[E-Ticket No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="70" height="40" uuid="57455b46-9b29-426c-baad-2ef5deb8d215"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{onward_EticketNo}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="60" uuid="a76be9b9-0036-4782-89ad-79b1f34b647f">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column8"/>
+						<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="60" height="20" forecolor="#FFFFFF" uuid="3844a2f1-e17a-427c-9492-4fe86e9a5a4b"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Airline PNR]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="60" height="40" uuid="6519fbed-2b10-4a0e-9d69-4fddc6d2cd83"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{onward_AirlinePNR}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="102" uuid="bf07a134-0b93-4b7e-8e45-179b67200c23">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column9"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="102" height="20" forecolor="#FFFFFF" uuid="e85c46b3-451f-4891-874a-3cd54c107c9e"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Add On]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="102" height="40" uuid="3af88a75-add1-435d-9a45-8c17b8d07c55"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="8"/>
+								</textElement>
+								<textFieldExpression><![CDATA["Baggage: "+$F{onward_baggage}+"KG, "+" Meal: "+$F{onward_meal}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+		<band height="46">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<rectangle>
+				<reportElement x="1" y="4" width="273" height="37" uuid="8f11b5d4-5107-4479-8916-6c13198f3a47">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="4" width="273" height="17" backcolor="#666666" uuid="f72d98bd-0cdf-44ab-83e2-4e8f2fbb1e03">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="103" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="b15ecdb3-92ed-4144-a20a-4762ddb828e7"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone Number]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="1" y="23" width="273" height="18" uuid="da6975f5-b0f5-4f94-a55f-a7f6a54386c9"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{mobileNumber}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="377" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="bece39a8-7ee2-4d18-9592-66bfa4b20c35"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone Number]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="362" y="22" width="130" height="18" uuid="345d273b-45bb-415a-9d44-1e3b8f5d8ed1"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Text Field"]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="275" y="4" width="277" height="17" backcolor="#666666" uuid="3670075a-ed1d-4e9e-965e-7f118bca6311">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="274" y="4" width="278" height="37" uuid="0817db9d-d8af-4f51-ac12-68d38fd79b2c">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="274" y="4" width="278" height="17" backcolor="#666666" uuid="64a504dc-4afd-44a4-90d1-a6652f41cc90">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="352" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="ce3d265c-4cbc-42fb-a2c6-1d913ad1131e"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="283" y="23" width="266" height="18" uuid="1ce1a79f-d253-41b1-9c00-728df33b7859"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{emailId}]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="92">
+			<printWhenExpression><![CDATA[$P{isGSTHide} == false]]></printWhenExpression>
+			<rectangle radius="15">
+				<reportElement mode="Opaque" x="10" y="3" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="211106f4-2da5-4aa8-a1c1-03e2bfc8e531">
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+				<graphicElement>
+					<pen lineColor="#F7B03A"/>
+				</graphicElement>
+			</rectangle>
+			<componentElement>
+				<reportElement x="1" y="27" width="552" height="60" uuid="4ea92b7c-723e-487e-a81c-1051b110f1e7">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="gstInfo" uuid="e8021ec5-da1e-480e-8553-9d998598858a">
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("gstInfo")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="90" uuid="6090a8b3-2be1-40a7-8727-5108a9808bf1">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="75a42680-cdfc-4027-aa5b-a9d813363f2e"/>
+								<box>
+									<pen lineWidth="0.5"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[GST Number]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="6f645c02-80b6-4704-9fb2-dcb41d317eb6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstNo} != null ? $F{gstNo} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="100" uuid="ba93b797-e586-45e0-9e00-30e9ab61c559">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="100" height="20" forecolor="#FFFFFF" uuid="4e818976-06e0-4c69-86ab-c32475a20cc8"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Name]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="100" height="40" uuid="35a0f6ca-6889-4a77-baab-664205812676"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstCompanyName} != null ? $F{gstCompanyName} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="180" uuid="000d5976-5bad-4cdb-a475-48862f2d50b3">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="180" height="20" forecolor="#FFFFFF" uuid="122e627c-12a5-4624-9098-3d297f3bd8b9"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Address]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="180" height="40" uuid="099274a0-8b79-43f0-819c-ba0597171338"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstCompanyAddress} != null ? $F{gstCompanyAddress} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="110" uuid="5d52c52a-813d-47ae-b3f6-01e64df2cf4a">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="110" height="20" forecolor="#FFFFFF" uuid="b7aad4bb-6288-4188-a346-f207678d937b"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Email]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="110" height="40" uuid="fb94cdad-4e5c-41d1-9622-cca8058ab416"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstEmail} != null ? $F{gstEmail} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="0e265800-e9c6-467d-91df-b97478a5d492">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="70" height="20" forecolor="#FFFFFF" uuid="ead87d90-3d6a-4b2c-9ad0-e1b04552bff3"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Mobile]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="70" height="40" uuid="1f052175-2535-4541-9897-4203272a0042"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstMobile} != null ? $F{gstMobile} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+			<staticText>
+				<reportElement x="17" y="14" width="126" height="16" forecolor="#FFFFFF" uuid="b67d299c-d344-486c-b455-6feac4d8ca82">
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[GST DETAIL]]></text>
+			</staticText>
+		</band>
+		<band height="184" splitType="Stretch">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.grid.JSSGridBagLayout"/>
+			<frame>
+				<reportElement stretchType="ElementGroupHeight" x="1" y="0" width="277" height="184" uuid="35fed8f8-55c1-466a-85b2-174e53c37715">
+					<property name="com.jaspersoft.layout.grid.x" value="1"/>
+					<property name="com.jaspersoft.layout.grid.y" value="1"/>
+					<property name="com.jaspersoft.layout.grid.weight.x" value="1.0"/>
+					<property name="com.jaspersoft.layout.grid.weight.y" value="1.0"/>
+					<property name="com.jaspersoft.layout.grid.rowspan" value="1"/>
+					<property name="com.jaspersoft.layout.grid.colspan" value="1"/>
+					<property name="com.jaspersoft.layout.grid.weight.fixed" value="false"/>
+				</reportElement>
+				<rectangle radius="15">
+					<reportElement x="19" y="5" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="efde2c5a-407c-4abd-96d1-aa9881f68375">
+						<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+						<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<graphicElement>
+						<pen lineColor="#F7B03A"/>
+					</graphicElement>
+				</rectangle>
+				<staticText>
+					<reportElement x="26" y="16" width="126" height="16" forecolor="#FFFFFF" uuid="8ba5bc54-d173-47eb-845a-09fcf92ec01b">
+						<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat" size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[FARE DETAIL]]></text>
+				</staticText>
+				<rectangle>
+					<reportElement x="1" y="28" width="259" height="17" backcolor="#666666" uuid="8540ace6-c305-42f1-b6d0-870760531f62">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="1" y="45" width="174" height="17" uuid="cc1dfdf1-6d15-4647-9429-077f344d50d9">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="175" y="45" width="85" height="17" uuid="72267ced-5611-4c4b-9771-140e6e64b934">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="1" y="62" width="174" height="17" uuid="9ea5567e-9ff0-4a1c-a0a4-57bbf2d8f814">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="175" y="62" width="85" height="17" uuid="84af242b-2e83-422f-83af-377e9a7fc8fa">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="1" y="78" width="174" height="17" uuid="c3ec9b08-2090-4160-a611-36ea2039676d">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="175" y="78" width="85" height="17" uuid="448f803f-c337-48b5-a760-8533a062f61b">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="1" y="95" width="174" height="17" uuid="08977d2f-a0b2-4356-91e0-06e21f5648fa">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="175" y="95" width="85" height="17" uuid="a9fb25c2-adf9-443d-96bb-d9fe46c0cd8b">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="1" y="111" width="174" height="17" uuid="b80520fb-7ce7-47d7-b7cb-d66e5b6f3ed9">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="175" y="111" width="85" height="17" uuid="a3534676-483c-4d6b-90c7-dd16b8ba685d">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<staticText>
+					<reportElement x="9" y="47" width="100" height="14" uuid="39756e0f-44b2-4a8d-902c-2afc22e0c7d5">
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<text><![CDATA[Base Fare]]></text>
+				</staticText>
+				<textField textAdjust="ScaleFont" pattern="₹ #,##0.00;₹ -#,##0.00" isBlankWhenNull="true">
+					<reportElement x="192" y="46" width="66" height="14" uuid="068beedd-8743-451c-9cab-1d6c38eff54d">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardBaseFare}]]></textFieldExpression>
+				</textField>
+				<staticText>
+					<reportElement x="9" y="63" width="100" height="14" uuid="45b38305-156b-4a09-abce-7451e56461da">
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<text><![CDATA[Airline Taxes and Fees]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="9" y="79" width="100" height="14" uuid="d27305e9-1643-4743-ad7b-5e3a589bf1e1">
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<text><![CDATA[Airline GST]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="9" y="96" width="138" height="14" uuid="9b08f1c6-af10-449c-b35f-cecda3836867">
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<text><![CDATA[Meal/Seat/Baggage/Misc Charges]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="9" y="112" width="138" height="14" uuid="087fb951-47eb-4aab-9297-2cb28e5a81bd">
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Total]]></text>
+				</staticText>
+				<textField pattern="₹ #,##0.00#;₹ #,##0.00#-">
+					<reportElement x="192" y="62" width="66" height="14" uuid="ad4dcefd-ba61-4c24-b5b6-8122d16f73a0">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardTaxNFees}]]></textFieldExpression>
+				</textField>
+				<textField pattern="₹ #,##0.00#;₹ #,##0.00#-">
+					<reportElement x="192" y="79" width="66" height="14" uuid="7617ae03-bda9-49fb-a1f3-678cd86996a4">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardGST}]]></textFieldExpression>
+				</textField>
+				<textField pattern="₹ #,##0.00#;₹ #,##0.00#-">
+					<reportElement x="192" y="96" width="66" height="14" uuid="5499abaf-c9f9-499f-9a53-473b5245c2d7">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardMealBeggageSeatNMisc}]]></textFieldExpression>
+				</textField>
+				<textField pattern="₹ #,##0.00#;₹ #,##0.00#-">
+					<reportElement x="192" y="112" width="66" height="14" uuid="f1520099-7190-4bd9-93e8-10ccbdd17523">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8" isBold="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardTotal}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="175" y="29" width="85" height="14" forecolor="#FFFFFF" uuid="9b0831ff-103a-4638-9fa0-831bf71e6e6e">
+						<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8" isBold="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$P{currency}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="175" y="112" width="16" height="14" uuid="e9dbdd6c-5544-4c2c-8c6e-16e96e4d1fe7">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{currency}.equalsIgnoreCase( "INR" )]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat"/>
+					</textElement>
+					<textFieldExpression><![CDATA[""]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="175" y="96" width="16" height="14" uuid="7406f563-0430-442b-823e-0feb86d40d86">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<printWhenExpression><![CDATA[$P{currency}.equalsIgnoreCase( "INR" )]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat"/>
+					</textElement>
+					<textFieldExpression><![CDATA[""]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="175" y="80" width="16" height="14" uuid="9bc01645-48cd-413a-97cb-2c112d15efa5">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<printWhenExpression><![CDATA[$P{currency}.equalsIgnoreCase( "INR" )]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat"/>
+					</textElement>
+					<textFieldExpression><![CDATA[""]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="175" y="63" width="16" height="14" uuid="a281a3f4-07a0-4639-b9cc-0b768e7ad4de">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<printWhenExpression><![CDATA[$P{currency}.equalsIgnoreCase( "INR" )]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat"/>
+					</textElement>
+					<textFieldExpression><![CDATA[""]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="177" y="48" width="16" height="14" uuid="7f42c461-bf39-4fb1-be96-dfff684b5b1c">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<printWhenExpression><![CDATA[$P{currency}.equalsIgnoreCase( "INR" )]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="10"/>
+					</textElement>
+					<textFieldExpression><![CDATA[""]]></textFieldExpression>
+				</textField>
+			</frame>
+			<frame>
+				<reportElement stretchType="ElementGroupHeight" x="278" y="0" width="277" height="184" uuid="1e31784e-03ce-43a0-8b44-4a2de19542af"/>
+				<rectangle>
+					<reportElement x="7" y="28" width="269" height="41" uuid="06df4f9e-18fd-4cbb-a9d8-4869749f8951">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="7" y="28" width="269" height="17" backcolor="#666666" uuid="cd63d107-0d4f-4d55-b8b1-0f4edfabd8ae">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					</reportElement>
+				</rectangle>
+				<staticText>
+					<reportElement x="101" y="30" width="108" height="14" forecolor="#FFFFFF" uuid="cb2fe455-a92b-4583-9412-089b865790ca"/>
+					<textElement textAlignment="Center">
+						<font fontName="Montserrat" size="9" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Airline Contact Detail]]></text>
+				</staticText>
+				<textField>
+					<reportElement x="132" y="48" width="144" height="18" uuid="0f15e178-138e-4549-b5a3-cc6c5fbf83c7"/>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="9"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{onwardAirlineNo}.indexOf(",") > -1 ? $F{onwardAirlineNo}.substring(0, $F{onwardAirlineNo}.indexOf(",")-1).replace("[\"", ""): $F{onwardAirlineNo}.replace("[\"", "").replace("\"]", "")]]></textFieldExpression>
+				</textField>
+				<image>
+					<reportElement x="63" y="48" width="18" height="18" uuid="deae96e4-e7cb-4c3e-8fbb-fb1b51c9cf23">
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					</reportElement>
+					<imageExpression><![CDATA[$P{baseUrl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+($F{onwardflightName}.indexOf(",") > -1 ? $F{onwardflightName}.substring(0, $F{onwardflightName}.indexOf(",")-1).replace("[\"", ""): $F{onwardflightName}.replace("[\"", "").replace("\"]", ""))+".png&type=AIRLINE_IMAGES"]]></imageExpression>
+				</image>
+				<rectangle>
+					<reportElement x="7" y="78" width="269" height="20" backcolor="#F7B03A" uuid="2e8876d2-8c87-4fdf-9b8a-b4e295eff5ca">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+						<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<rectangle>
+					<reportElement x="7" y="98" width="269" height="40" uuid="eda7c882-3a3e-49e7-b4f1-9613e077bfbf">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<textField>
+					<reportElement x="8" y="100" width="269" height="38" uuid="c21b911b-38d9-4839-a77e-d56a352757f3">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="8" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{agentAddress} != null ? $F{agentAddress} : ""+
+$F{agentCity} != null ? " "+$F{agentCity} : "" +
+$F{agentState} != null ? ", "+$F{agentState} : ""+
+$F{agentCountry} != null ? ", "+$F{agentCountry} : ""+
+$F{agentPincode} != null ? ", "+$F{agentPincode} : ""]]></textFieldExpression>
+				</textField>
+				<rectangle>
+					<reportElement x="7" y="138" width="269" height="20" uuid="4fe3f58a-888c-4673-96de-7c9b2b63a551">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+					</reportElement>
+				</rectangle>
+				<textField>
+					<reportElement x="7" y="139" width="269" height="20" uuid="2f45e6b1-1eda-45a3-bf66-b52ec57e2408">
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					</reportElement>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="9"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{agentMobileNumber}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="8" y="78" width="269" height="20" uuid="caa2fa50-e402-4337-8438-5cd8f464ce28">
+						<property name="com.jaspersoft.studio.unit.x" value="px"/>
+						<property name="com.jaspersoft.studio.unit.y" value="px"/>
+						<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+					</reportElement>
+					<box>
+						<pen lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Montserrat" size="9"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$P{agentLabel}+" Contact Details"]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+		<band height="205">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<rectangle radius="10">
+				<reportElement x="160" y="17" width="240" height="19" backcolor="#000000" uuid="13bdeb5c-1474-4c8a-aeba-706ca2566129"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="185" y="17" width="200" height="18" forecolor="#FFFFFF" uuid="09733790-9b1a-4e43-a256-b25a3c7dc878"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="6.5"/>
+				</textElement>
+				<text><![CDATA[* Please verify departure time with airline before your flight]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="225" y="45" width="130" height="16" uuid="a1761579-bbab-48d3-bb7e-b4ef53f0b987"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" isUnderline="true"/>
+				</textElement>
+				<text><![CDATA[Terms and Conditions]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="69" width="546" height="15" uuid="a36e011d-8fbc-494d-ab17-800227868796">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* All Travel timings are as per the local time in 24 hrs format]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="84" width="546" height="15" uuid="00c1855c-35b3-4bfc-a971-c0ff0d4e4ac8">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Check passenger name and Travel Itinerary details carefully]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="99" width="546" height="15" uuid="25360f94-ed91-46a0-98f8-c814a580afdc">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Names provided should be with Valid Government Approved Photo ID/ Passport]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="114" width="546" height="15" uuid="67a20b4f-5286-4bf8-8857-e49ef9a65a60">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Automated Ticketing time limit provided as per airline]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="130" width="546" height="15" uuid="625a33ae-29a6-4409-8740-84f1d9f6d858">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Ensure Sufficient Funds are available for confirmation of services]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="145" width="546" height="15" uuid="110500f0-a21d-4a43-9ae0-12984d3bf247">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Fares and Taxes are subject to availability at the time of issuance]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="160" width="546" height="15" uuid="5a2fe409-a954-489f-9b08-b4469e57a96a">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* We are not liable if any increase occurs due to ROE fluctuation and taxes]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="175" width="546" height="15" uuid="2bbf9669-aed2-445a-8115-0ff4f5bc00e8">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Check all Visa requirement for Destination and Transit country with the respective airline and embassy]]></text>
+			</staticText>
+		</band>
+		<band height="26">
+			<rectangle>
+				<reportElement x="-6" y="3" width="569" height="20" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="8e0e958a-d858-4230-8f0f-9ccaa71a2095">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="5" y="3" width="546" height="20" forecolor="#FFFFFF" uuid="344fb803-3e57-4274-a1e9-4b3035148520">
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat"/>
+				</textElement>
+				<textFieldExpression><![CDATA["THANK YOU FOR CHOOSING "+$P{companyShortName}.toUpperCase( )]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="8">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<break>
+				<reportElement x="0" y="4" width="558" height="1" uuid="b6e3bb28-032b-44f2-a612-944a1ec53dc0">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+			</break>
+		</band>
+		<band height="30">
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle>
+				<reportElement x="-6" y="4" width="569" height="20" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="20b9f7c4-190d-4ea6-82be-67312c7ebd99">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="40" y="5" width="470" height="18" forecolor="#FC0C08" uuid="6d418168-fa9b-4086-bf85-4393b40da978">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" ) ? "E-Ticket" : "This is not an e-ticket"]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="88">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<textField>
+				<reportElement x="299" y="3" width="252" height="22" uuid="997716f4-c1f4-4ce8-969a-0122da9e2636">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{agentCorpName}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="27" width="85" height="12" uuid="c0e145ff-c97d-4dad-8131-a7a113f06a97">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Time:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="27" width="162" height="12" uuid="87f654e3-4982-4522-bb60-b775b08129d0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="39" width="85" height="12" uuid="ee4abdad-4c4d-4b3e-a63c-50a343e1a221">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Id:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="39" width="162" height="12" uuid="80bf7204-437a-4f75-a83f-1227b9ced0b8">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingRef}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="51" width="85" height="12" uuid="91e95076-17e1-414e-93d6-07996a7ece19">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[GDS PNR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="51" width="162" height="12" isRemoveLineWhenBlank="true" uuid="1f301042-ebf0-4e2c-acd5-c623f1d51065">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{retunPnrNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="299" y="63" width="85" height="12" uuid="792bd29f-141e-4bde-8c55-d0b710bde475">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Booking Status:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="63" width="162" height="12" uuid="b3865d2e-9daf-4992-9164-a4fc1fbea3b7">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" ) ? "Confirmed" : "Under Process"]]></textFieldExpression>
+			</textField>
+			<image>
+				<reportElement x="9" y="5" width="120" height="80" uuid="3bde37dc-f836-47aa-a71b-98f62b205137">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<imageExpression><![CDATA[$P{baseUrl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+$P{logofilename}+"&type=AGENT_LOGO"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="299" y="74" width="85" height="12" uuid="f2c7f0ec-df11-44f6-9632-dca5ab672103">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Refund Policy]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="388" y="74" width="162" height="12" uuid="3f04f589-103d-4dd3-8ca8-0b55f73f6f50">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{isReturnRefundable}]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="111">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<componentElement>
+				<reportElement x="-2" y="2" width="560" height="108" uuid="f1a0b108-fa92-4513-880c-c7248f0cfe65">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="FlightSectorsReturn" uuid="bdb3e8c5-1dcf-4f04-a92d-35759769d00b">
+						<datasetParameter name="baseurl">
+							<datasetParameterExpression><![CDATA[$P{baseUrl}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="flightBookingStatusR">
+							<datasetParameterExpression><![CDATA[$F{bookingStatus}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="primaryColorR">
+							<datasetParameterExpression><![CDATA[$P{primaryColor}]]></datasetParameterExpression>
+						</datasetParameter>
+						<datasetParameter name="primaryContrastColorR">
+							<datasetParameterExpression><![CDATA[$P{primaryContrastText}]]></datasetParameterExpression>
+						</datasetParameter>
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("returnJourney")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="108" width="560">
+						<rectangle radius="5">
+							<reportElement mode="Transparent" x="4" y="11" width="552" height="87" uuid="add4dfc9-f0cf-400b-a8cf-9b156b43b55c"/>
+							<graphicElement>
+								<pen lineWidth="0.5"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="477" y="26" width="64" height="14" uuid="0b561170-be01-43ea-98d3-9fb856a50f8f"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Arrival]]></text>
+						</staticText>
+						<rectangle radius="5">
+							<reportElement mode="Opaque" x="4" y="4" width="75" height="100" uuid="c9005f18-a18c-4cf3-b617-ea3a8c3f01a5">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="0.5"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="15" y="15" width="60" height="14" forecolor="#666666" uuid="97bdaf21-73ee-42ce-a270-c2c3c2a09ced">
+								<printWhenExpression><![CDATA[$P{flightBookingStatusR}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+							</reportElement>
+							<textElement>
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Your PNR]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="7" y="29" width="71" height="20" forecolor="#666666" uuid="c35d85df-6d30-4972-95d6-3852f2e3049a"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="14" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{pnrNo}]]></textFieldExpression>
+						</textField>
+						<image>
+							<reportElement x="28" y="53" width="26" height="29" uuid="bbdcf993-4da5-4605-8386-920d565f0397"/>
+							<imageExpression><![CDATA[$P{baseurl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+$F{flightName}+".png&type=AIRLINE_IMAGES"]]></imageExpression>
+						</image>
+						<textField>
+							<reportElement x="5" y="83" width="72" height="20" uuid="87a8baba-ed98-426a-b780-241c4d39ce52"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{flightName}+"-"+$F{flightCode}]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="92" y="23" width="130" height="12" uuid="320abae4-c03e-49a6-b2a7-95e1ad7839e8">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{originCityName}+" ("+$F{departureStation}+")"]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="84" y="55" width="150" height="15" uuid="9ab529b1-884a-484f-9cf6-b6ace0800fc9">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{destinationCityName}+" ("+$F{arrivalStation}+")"]]></textFieldExpression>
+						</textField>
+						<line>
+							<reportElement x="234" y="22" width="1" height="60" uuid="0b686186-4894-4ebd-9111-61cedd6ccc21">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+						</line>
+						<staticText>
+							<reportElement x="268" y="26" width="66" height="14" uuid="0d5ee608-f4d6-4b4c-8902-d136a5988ad2"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[Departure]]></text>
+						</staticText>
+						<image>
+							<reportElement x="250" y="25" width="16" height="17" uuid="21d3072c-85f2-410b-b718-7c0e6656ce33"/>
+						</image>
+						<staticText>
+							<reportElement x="108" y="40" width="95" height="12" uuid="d60d0bfd-9bc6-4884-9742-fc59f973d0e9">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<text><![CDATA[TO]]></text>
+						</staticText>
+						<line>
+							<reportElement x="244" y="41" width="96" height="1" forecolor="#666666" uuid="f48dfc9a-df62-4266-a11e-335dfb0d78e4">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="1.0" lineColor="#999999"/>
+							</graphicElement>
+						</line>
+						<image>
+							<reportElement x="458" y="25" width="16" height="17" uuid="d19f289c-6134-4347-ad6a-5bef37701373"/>
+						</image>
+						<line>
+							<reportElement x="451" y="41" width="96" height="1" forecolor="#666666" uuid="b8cf0c74-d6ca-46ce-907f-87dea2179e98">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+							</reportElement>
+							<graphicElement>
+								<pen lineWidth="1.0" lineColor="#999999"/>
+							</graphicElement>
+						</line>
+						<textField>
+							<reportElement x="244" y="44" width="112" height="12" forecolor="#666666" uuid="cc47dff4-645a-4acc-981c-9d9a92b8a382"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{departureDateTime}.substring( 0, 16 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="244" y="57" width="112" height="14" forecolor="#666666" uuid="30e25414-25e7-4ffe-8ae8-9261d5846b4b"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{departureDateTime}.substring( 17 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="442" y="44" width="112" height="12" forecolor="#666666" uuid="ea722d96-e57e-4cdf-94d2-4509a11ca6dd"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{arrivalDateTime}.substring( 0, 16 )]]></textFieldExpression>
+						</textField>
+						<textField>
+							<reportElement x="444" y="57" width="112" height="14" forecolor="#666666" uuid="a343455a-0f2f-4d09-952c-0df980e06a07"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{arrivalDateTime}.substring( 17 )]]></textFieldExpression>
+						</textField>
+						<textField isBlankWhenNull="true">
+							<reportElement x="83" y="84" width="470" height="14" uuid="104f96ce-37f2-4114-b226-773b60ed78db"/>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="8" isBold="false"/>
+							</textElement>
+							<textFieldExpression><![CDATA[($F{departureTerminal}.equalsIgnoreCase("") ? "" : "Departure Terminal - "+$F{departureTerminal})+
+($F{arrivalTerminal}.equalsIgnoreCase("") ? "" : " | Arrival Terminal - "+$F{arrivalTerminal})+
+($F{flightBaggageInfo}.equalsIgnoreCase("") ? "" : " | Checkin Baggage - "+$F{flightBaggageInfo})+
+(" | Cabin Baggage - 7 KG")+($F{fareType}.equalsIgnoreCase( "" ) ? " Normal Fare" : $F{fareType})]]></textFieldExpression>
+						</textField>
+						<rectangle radius="6">
+							<reportElement x="348" y="32" width="96" height="31" backcolor="#F7B03A" uuid="74fff99a-2409-425b-ab40-b72c5abdc831">
+								<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColorR}]]></propertyExpression>
+								<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColorR}]]></propertyExpression>
+							</reportElement>
+							<graphicElement>
+								<pen lineColor="#F7B03A"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="353" y="37" width="84" height="13" forecolor="#FFFFFF" uuid="77d24bb7-6ea5-4fbb-87ec-4ee46e21eb77">
+								<property name="com.jaspersoft.studio.unit.height" value="px"/>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastColorR}]]></propertyExpression>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font fontName="Montserrat" size="9"/>
+							</textElement>
+							<text><![CDATA[Duration]]></text>
+						</staticText>
+						<textField>
+							<reportElement x="353" y="50" width="85" height="13" forecolor="#FFFFFF" uuid="9cc5a78e-d1e9-44cb-8a20-ed7ec672a596">
+								<property name="com.jaspersoft.studio.unit.width" value="px"/>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastColorR}]]></propertyExpression>
+							</reportElement>
+							<textElement textAlignment="Center">
+								<font size="9"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{journeyTime}]]></textFieldExpression>
+						</textField>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+		</band>
+		<band height="88">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle radius="15">
+				<reportElement x="10" y="3" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="1d92ff87-f338-4644-b555-c6a92453a986">
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+				<graphicElement>
+					<pen lineColor="#F7B03A"/>
+				</graphicElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="17" y="14" width="126" height="16" forecolor="#FFFFFF" uuid="7d6d377d-c660-4498-898e-90055a90b0a4">
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[PASSENGER(S) DETAIL]]></text>
+			</staticText>
+			<componentElement>
+				<reportElement x="1" y="27" width="552" height="60" uuid="b48ebd6e-b1e3-47d9-ae4d-c19db83f56da">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="passengers" uuid="9e32d93a-648d-4cda-860f-c5f75b68d905">
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("passengers")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="30" uuid="0b5948a9-71bc-44b0-b051-445ae9d63926">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="30" height="20" forecolor="#FFFFFF" uuid="302e2a2f-0134-44bd-9699-6ee7d107d45f"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[S.No]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="30" height="40" uuid="2fe860e0-884b-4f2c-8769-25cd4a477580"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$V{COLUMN_COUNT}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="30" uuid="f674b036-585e-4f97-a2a7-e151629b9250">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="30" height="20" forecolor="#FFFFFF" uuid="0470d47c-7376-41e2-8377-232b6a5fb386"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Title]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="30" height="40" uuid="636b3250-8219-4157-9cf8-90e966887839"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{title}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="50b35e49-db2e-4e50-ba82-50b371a37edc">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="49e95266-d92b-4ff5-bf84-d33e03ffa498"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[First Name]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="40a61992-5c05-4fdc-8654-ebdea1a58cf3"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{firstName}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="064d8cf8-4b4b-4fc4-9fa4-d54a7af88aad">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="79c0f5f8-eae2-4f70-a5c0-69bb85b06c72"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Surname]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="5df33286-035a-4d25-9d6e-a8cbc33e3ca3"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{lastName}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="40" uuid="211cbbe9-449a-40f7-ae97-9779dbd02b82">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="20" forecolor="#FFFFFF" uuid="4569de25-975c-43e5-b00f-94ff181d0740"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Type]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="40" height="40" uuid="6836a27b-795f-4512-9287-e86f933511d0"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{type}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="40" uuid="9e191d02-c262-445c-ad61-8cba04b2d804">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="20" forecolor="#FFFFFF" uuid="37f5ed30-90ec-416d-be7b-db2ee2251d66"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[FF No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="40" height="40" uuid="5fb5353e-c9ff-4510-a98a-0e6f86d7d1f4"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{oneffno}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="d84d9543-6505-4b66-addf-7a0daaece702">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+						<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="70" height="20" forecolor="#FFFFFF" uuid="fe859e2c-4cb7-48ef-9d77-24eecbf7f884"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[E-Ticket No.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="70" height="40" uuid="bf34a9f1-2a1f-4b02-a212-c7bd43fe98b1"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{return_EticketNo}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="60" uuid="f1eb399d-4ede-4e9d-adf5-9d0f65f5c789">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column8"/>
+						<printWhenExpression><![CDATA[$F{bookingStatus}.equalsIgnoreCase( "SuccessTkd" )]]></printWhenExpression>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="60" height="20" forecolor="#FFFFFF" uuid="eae466f2-fcf2-498f-a15d-72fc14f38ff6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Airline PNR]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="60" height="40" uuid="dff99a1c-5aae-4d5c-aa8a-4b12716b0feb"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{return_AirlinePNR}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="102" uuid="88ca2899-7564-4123-83a5-26b87b2054dd">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column9"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="102" height="20" forecolor="#FFFFFF" uuid="69de48cd-8cf4-464f-b8f1-9257b850c2ff"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Add On]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="102" height="40" uuid="f34ff5cd-8b4c-4721-895b-b9c06574b04c"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA["Baggage: "+$F{return_baggage}+"KG, "+" Meal: "+$F{return_meal}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+		<band height="46">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle>
+				<reportElement x="2" y="4" width="273" height="37" uuid="3322d39d-1c7a-4145-bb47-adefd5b602f7">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="2" y="4" width="273" height="17" backcolor="#666666" uuid="9b7c0496-0bf4-4ae1-9afb-c98c3c0a03cf">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="104" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="951f96bb-ce7a-4f42-99c4-bee63b35e232"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone Number]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="89" y="22" width="130" height="18" uuid="b5063a85-cb45-46a9-a811-77d43ad8cd42"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{mobileNumber}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="378" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="04d7b8c4-c50e-484d-9bef-812a5317fd98"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone Number]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="363" y="22" width="130" height="18" uuid="775f108e-8140-4ab7-8d4a-fd97aba2ab0d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Text Field"]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="275" y="4" width="277" height="17" backcolor="#666666" uuid="ff5f208e-eab3-45b9-87f5-6ac3af046c2e">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="275" y="4" width="278" height="37" uuid="663a2e2a-8dce-496a-b582-148f0887b5c7">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="275" y="4" width="278" height="17" backcolor="#666666" uuid="04dcb2c3-98ef-4858-a121-8f03d230ad10">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="353" y="6" width="100" height="14" forecolor="#FFFFFF" uuid="6fc595c0-6af2-4ced-b0cd-a854704e468d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="339" y="22" width="130" height="18" uuid="8216c10c-15f8-4e67-803f-ed81334b17fe"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{emailId}]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="92">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return") && $P{isGSTHide} == false]]></printWhenExpression>
+			<rectangle radius="15">
+				<reportElement mode="Opaque" x="10" y="3" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="b441419d-1e4b-4b77-bf83-1a09ed29c2a5">
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+				<graphicElement>
+					<pen lineColor="#F7B03A"/>
+				</graphicElement>
+			</rectangle>
+			<componentElement>
+				<reportElement x="1" y="27" width="552" height="60" uuid="33f84e4c-1e69-4eb5-a119-15c2e7c2e5cd">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="gstInfo" uuid="4d33144e-36c0-48e3-a777-0a2952c687ce">
+						<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("gstInfo")]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="90" uuid="8aa7ca5e-518c-435f-843a-69a3ed42f11f">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="90" height="20" forecolor="#FFFFFF" uuid="b214af30-310e-4cd9-b066-2f7480d05311"/>
+								<box>
+									<pen lineWidth="0.5"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[GST Number]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="90" height="40" uuid="929ddf64-079d-4171-a794-8441a829abb2"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstNo} != null ? $F{gstNo} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="100" uuid="9078d15f-5f29-4157-9d89-70db874a57d9">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="100" height="20" forecolor="#FFFFFF" uuid="178bc9ae-1d48-41cf-b4e4-2e0318ae43c5"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Name]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="100" height="40" uuid="a0c5eff2-0013-4f9f-871f-63fd09b9c0e6"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstCompanyName} != null ? $F{gstCompanyName} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="180" uuid="0de397b5-0f67-4c7e-ab70-733161500e19">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="180" height="20" forecolor="#FFFFFF" uuid="7061c4c7-edbb-45c2-ac26-36b1cade852b"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Address]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="180" height="40" uuid="13551953-d5ca-43dd-9782-2fe7844361fa"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstCompanyAddress} != null ? $F{gstCompanyAddress} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="110" uuid="e62e9d2c-ba16-4b0c-b1b3-0459bb159b5d">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="110" height="20" forecolor="#FFFFFF" uuid="0cb0afcb-8a2f-413e-b03d-e1ef7ea63e20"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Email]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="110" height="40" uuid="03ec43c8-705f-4f81-8676-16835c94dfe8"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstEmail} != null ? $F{gstEmail} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="70" uuid="41b895f6-b368-4eff-b9c2-d803f30410ea">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="20" rowSpan="1">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement x="0" y="0" width="70" height="20" forecolor="#FFFFFF" uuid="6d95ec3e-ed3a-441f-a68c-7e58ff2c0e8a"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9" isBold="true"/>
+								</textElement>
+								<text><![CDATA[Mobile]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="40">
+							<box>
+								<pen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement x="0" y="0" width="70" height="40" uuid="6b235a26-d079-4037-9c76-4e52debb78df"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="Montserrat" size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{gstMobile} != null ? $F{gstMobile} : ""]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+			<staticText>
+				<reportElement x="17" y="14" width="126" height="16" forecolor="#FFFFFF" uuid="bd292d04-fd7e-471f-bd3f-681695922aa9">
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[GST DETAIL]]></text>
+			</staticText>
+		</band>
+		<band height="184">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle radius="15">
+				<reportElement x="19" y="7" width="143" height="46" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="092ef347-82b8-42b2-85a4-d9b8e804c0fd">
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<propertyExpression name="net.sf.jasperreports.style.pen.lineColor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<graphicElement>
+					<pen lineColor="#F7B03A"/>
+				</graphicElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="26" y="18" width="126" height="16" forecolor="#FFFFFF" uuid="a64adeca-d427-4c59-bd76-32eeb73c7961">
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FARE DETAIL]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="1" y="30" width="259" height="17" backcolor="#666666" uuid="1ac61613-270a-4103-8cd5-7429b50a85ed">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="47" width="174" height="17" uuid="f613bf02-287d-4710-a8fc-62ce9f2a1eda">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="175" y="47" width="85" height="17" uuid="1176c87e-da1b-467b-ae52-a81882b30899">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="64" width="174" height="17" uuid="10da53a3-ed12-4aae-9058-02f57e389d29">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="175" y="64" width="85" height="17" uuid="e219f54e-cc9e-4460-a7ce-b9ddec0948e7">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="80" width="174" height="17" uuid="a7cf7e87-ce67-4071-b8b2-be05efd23963">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="175" y="80" width="85" height="17" uuid="cabf6a36-d16e-4bc8-b821-8061a55228dd">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="97" width="174" height="17" uuid="04f5ed12-20fe-4361-aa96-79a750df939e">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="175" y="97" width="85" height="17" uuid="c272e241-8ee5-4829-bf2c-9c3b38c49244">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="113" width="174" height="17" uuid="68e0a9b1-d02a-4358-8fe6-7e3c8b2f6710">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="175" y="113" width="85" height="17" uuid="748a8b2b-1c8e-4b58-9a3f-dfbc6373c215">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="9" y="49" width="100" height="14" uuid="97fb4796-c30e-4e70-b2a7-5c7510ad11dc">
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Base Fare]]></text>
+			</staticText>
+			<textField textAdjust="ScaleFont" pattern="₹#,##0.00#;₹#,##0.00#-" isBlankWhenNull="true">
+				<reportElement x="176" y="48" width="80" height="14" uuid="1c16e90c-1763-4b63-8daa-d59ffd924066">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnBaseFare}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="9" y="65" width="100" height="14" uuid="91435176-aa8a-45bb-b28c-c2dc8b299a95">
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Airline Taxes and Fees]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="9" y="81" width="100" height="14" uuid="cc13dca3-d120-48ff-82c1-8f42c967da83">
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Airline GST]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="9" y="98" width="138" height="14" uuid="e1133245-5656-4f32-99f5-6b6abf5cb3f7">
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<text><![CDATA[Meal/Seat/Baggage/Misc Charges]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="9" y="114" width="138" height="14" uuid="fa484c32-c7e1-4a57-a528-b4678fea115a">
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Total]]></text>
+			</staticText>
+			<textField pattern="₹#,##0.00#;₹#,##0.00#-">
+				<reportElement x="176" y="64" width="80" height="14" uuid="5d16505f-7003-4673-9656-3505a1ced924">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnTaxNFees}]]></textFieldExpression>
+			</textField>
+			<textField pattern="₹#,##0.00#;₹#,##0.00#-">
+				<reportElement x="176" y="81" width="80" height="14" uuid="e43a0322-bf78-4044-bb16-a02d04525a85">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnGST}]]></textFieldExpression>
+			</textField>
+			<textField pattern="₹#,##0.00#;₹#,##0.00#-">
+				<reportElement x="176" y="98" width="80" height="14" uuid="ece08f66-3421-427c-a021-4f5a273e8189">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnMealBeggageSeatNMisc}]]></textFieldExpression>
+			</textField>
+			<textField pattern="₹#,##0.00#;₹#,##0.00#-">
+				<reportElement x="176" y="114" width="80" height="14" uuid="b1b34187-1443-4e98-acab-8ba317b345d4">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnTotal}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="175" y="31" width="85" height="14" forecolor="#FFFFFF" uuid="4db172aa-4186-4724-b184-bbe59c111639">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<printWhenExpression><![CDATA[$P{isFareHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="8" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{currency}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="285" y="30" width="269" height="41" uuid="0f8ba46d-9008-433d-9ec6-d5758c53179a">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="285" y="30" width="269" height="17" backcolor="#666666" uuid="20d5e0a4-c016-4162-aea7-d01e828c294e">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="379" y="32" width="108" height="14" forecolor="#FFFFFF" uuid="d2ff68c8-2e96-4013-b670-fcdfb1b5e2a2"/>
+				<textElement textAlignment="Center">
+					<font fontName="Montserrat" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Airline Contact Detail]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="410" y="50" width="144" height="18" uuid="cd9449ad-e940-4f0f-a1a5-0c30ffee6aa9"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{returnAirlineNo}.indexOf(",") > -1 ? $F{returnAirlineNo}.substring(0, $F{returnAirlineNo}.indexOf(",")-1).replace("[\"", ""): $F{returnAirlineNo}.replace("[\"", "").replace("\"]", "")]]></textFieldExpression>
+			</textField>
+			<image>
+				<reportElement x="341" y="50" width="18" height="18" uuid="3eb994cb-35b5-44d6-8b10-54902949d0a1">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<imageExpression><![CDATA[$P{baseUrl}+"/travlogy_ws/api/v1/agency/view-file?fileName="+($F{returnFlightName}.indexOf(",") > -1 ? $F{returnFlightName}.substring(0, $F{returnFlightName}.indexOf(",")-1).replace("[\"", ""): $F{returnFlightName}.replace("[\"", "").replace("\"]", ""))+".png&type=AIRLINE_IMAGES"]]></imageExpression>
+			</image>
+			<rectangle>
+				<reportElement x="285" y="80" width="269" height="20" backcolor="#F7B03A" uuid="32eb3851-d0ff-4ebe-a660-6ee52cab6363">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+					<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="285" y="100" width="269" height="40" uuid="7dd5f605-cf4f-4072-8f1f-c70b90709980">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="286" y="102" width="269" height="38" uuid="ff086da4-fc2e-42ef-ae32-a184bd5a6aeb">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{agentAddress} != null ? $F{agentAddress} : ""+
+$F{agentCity} != null ? " "+$F{agentCity} : "" +
+$F{agentState} != null ? ", "+$F{agentState} : ""+
+$F{agentCountry} != null ? ", "+$F{agentCountry} : ""+
+$F{agentPincode} != null ? ", "+$F{agentPincode} : ""]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="285" y="140" width="269" height="20" uuid="1e60b578-6cae-4780-b33f-bb4b580f6114">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<printWhenExpression><![CDATA[$P{isAddressHide}.equals(false)]]></printWhenExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="285" y="141" width="269" height="20" uuid="68cf6982-4b59-444e-a0b6-ead0e8f44eb9">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{agentMobileNumber}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="286" y="80" width="269" height="20" uuid="9d627f46-a2a5-4493-917d-fddc940ab303">
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<box>
+					<pen lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{agentLabel}+" Contact Details"]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="205">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle radius="10">
+				<reportElement x="160" y="17" width="240" height="19" backcolor="#000000" uuid="c8288e4e-0c5d-4d63-ac27-2a34242bdf4c"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="185" y="17" width="200" height="18" forecolor="#FFFFFF" uuid="37877b7e-09fa-49e1-a7da-1b3cb3c490f1"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Montserrat" size="6.5"/>
+				</textElement>
+				<text><![CDATA[* Please verify departure time with airline before your flight]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="225" y="45" width="130" height="16" uuid="62a9f6ae-340b-4746-9cf8-0ee0d038057c"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat" isUnderline="true"/>
+				</textElement>
+				<text><![CDATA[Terms and Conditions]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="68" width="546" height="15" uuid="7552786e-567d-4111-9d73-b3a7df4ab87b">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* All Travel timings are as per the local time in 24 hrs format]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="83" width="546" height="15" uuid="1ab07c65-17a4-48a4-95d6-b88d297ace60">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Check passenger name and Travel Itinerary details carefully]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="98" width="546" height="15" uuid="7316c904-3fe0-46b0-8978-a238cacd04d0">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Names provided should be with Valid Government Approved Photo ID/ Passport]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="113" width="546" height="15" uuid="7ab8de2e-c015-4105-aab6-b6e091420b24">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Automated Ticketing time limit provided as per airline]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="129" width="546" height="15" uuid="46081366-56cc-48aa-874e-c0f63db0325f">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Ensure Sufficient Funds are available for confirmation of services]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="144" width="546" height="15" uuid="b41670a0-ed26-42d4-bcd8-c20f05b20518">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Fares and Taxes are subject to availability at the time of issuance]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="159" width="546" height="15" uuid="c2ffeba4-a6d8-4b61-82f6-d11c8ba7bc51">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* We are not liable if any increase occurs due to ROE fluctuation and taxes]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="174" width="546" height="15" uuid="b4ea6629-1369-4082-8103-ffdb1febc834">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Montserrat" size="7.5"/>
+					<paragraph leftIndent="5"/>
+				</textElement>
+				<text><![CDATA[* Check all Visa requirement for Destination and Transit country with the respective airline and embassy]]></text>
+			</staticText>
+		</band>
+		<band height="26">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<rectangle>
+				<reportElement x="-8" y="3" width="569" height="20" forecolor="#FFFFFF" backcolor="#F7B03A" uuid="e30dbe00-be7a-4248-b78c-222a25e49bfc">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$P{primaryColor}]]></propertyExpression>
+				</reportElement>
+			</rectangle>
+			<textField>
+				<reportElement x="5" y="3" width="546" height="20" forecolor="#FFFFFF" uuid="50d37f26-760b-4b86-9b3c-fe145f679912">
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$P{primaryContrastText}]]></propertyExpression>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Montserrat"/>
+				</textElement>
+				<textFieldExpression><![CDATA["THANK YOU FOR CHOOSING "+$P{companyShortName}.toUpperCase( )]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="8">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<printWhenExpression><![CDATA[$F{journeyType}.equalsIgnoreCase("Return")]]></printWhenExpression>
+			<break>
+				<reportElement x="0" y="4" width="558" height="1" uuid="0eeb3434-3da5-4d9c-a814-7260ec4ac169">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+			</break>
+		</band>
+	</detail>
+</jasperReport>

@@ -1,0 +1,4 @@
+.slider_range{height:2px;background-color:#112A5C;}
+.slider_holder{width:160px;margin:5px 10px 5px 0;height:10px;}
+.ui-slider { position: relative; text-align: left; }
+.ui-slider .ui-slider-handle { position: absolute; z-index: 2;cursor: pointer; margin-top:-5px;}

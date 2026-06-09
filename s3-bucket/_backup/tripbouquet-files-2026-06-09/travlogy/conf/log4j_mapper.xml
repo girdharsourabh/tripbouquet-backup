@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
+
+<appender name="mappingProcess" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/MappingProcessV1.0.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+<appender name="temp" class="org.apache.log4j.ConsoleAppender">
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+<logger name="MappingProcess"  additivity="false">
+		<level value="debug"/>
+		<appender-ref ref="mappingProcess"/>
+</logger>
+<root>
+    <param name="Level" value="error"/>
+    <appender-ref ref="temp"/>
+</root>
+
+</log4j:configuration>

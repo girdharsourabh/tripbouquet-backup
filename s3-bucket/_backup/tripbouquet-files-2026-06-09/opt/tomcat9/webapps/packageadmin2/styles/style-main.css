@@ -1,0 +1,1240 @@
+@charset "utf-8";
+/* CSS Document */
+@font-face {
+	/*font-family:Helvetica;
+	src:url(Helvetica.ttf);
+	src:url(Helvetica.otf);*/
+}
+*{font-family:Helvetica,Arial,sans-serif;/*color:#000000;*/}
+
+a:link {color:inherit;}      /* unvisited link */
+a:visited {color:inherit;}  /* visited link */
+a:hover   {color:inherit;}  /* mouse over link */
+a:active {color:inherit;}  /* selected link */ 
+
+div{border:0px solid red;}
+body{font-size:14px;font-family:Helvetica,Arial,sans-serif;}
+
+.float_l{float:left;}
+.float_r{float:right;}
+.clear{clear:both;display:block;overflow:hidden;visibility:hidden;margin:0;padding:0;width:0;height:0;line-height:1px;}
+.clear_li{clear: both;display: block;overflow:hidden;visibility:hidden;margin:0;padding:0;height:0;width:0;line-height:0;font-size:0;}
+
+.padding-btm{padding-bottom:10px;}
+.padding-lft{padding-left:10px;}
+.padding-rgt{padding-right:10px;}
+.padding-top{padding-top:10px;}
+.padding{padding:10px;}
+
+.w-100 { width:100%; }
+
+.margin{margin:10px;}
+
+.border{border:1px solid red;}
+.border_g{border:1px solid green;}
+.color_orange{color:#ff5a00;}
+.color_white{color:#ffffff;}
+.color_gray{color:#777777;}
+.color_black{color:#000000;}
+.color_marun{color:#a80800;}
+.color_blue{color:#112a5c;}
+
+.font_10{font-size:10px;}
+.font_11{font-size:11px;}
+.font_12{font-size:12px;}
+.font_13{font-size:13px;}
+.font_14{font-size:14px;}
+.font_16{font-size:16px;}
+.font_20{font-size:20px;}
+.font_24{font-size:24px;}
+.font_28{font-size:28px;}
+
+.line_30{line-height:30px;}
+.line_15{line-height:15px;}
+.line_25{line-height:25px;}
+.line_20{line-height:20px;}
+
+.purple-shadow { box-shadow: 0 .5rem 1rem rgb(228, 210, 255) }
+.bg-purple { background-color: #563d7c; }
+.navbar { display: inherit !important; color: #fff;}
+.d-flex {
+    display: grid !important;
+}
+.display_none{display:none;}
+.display{}
+
+.align_c{text-align:center;}
+
+.cursor{cursor:pointer;}
+.all_bold{font-weight:bold;}
+.txt_indent{text-indent:5px;}
+
+.main_wrapper{width:1004px;padding:10px;margin:0 auto;-moz-box-shadow: 0 0 3px 3px #c8c8c8;-webkit-box-shadow: 0 0 3px 3px #c8c8c8;box-shadow: 0 0 3px 3px #c8c8c8;border:solid #c8c8c8;border-width:0 1px 1px 1px;}
+.an_wrapper{width:1004px;padding:10px;margin:0 auto;-moz-box-shadow: 0 0 3px 3px #c8c8c8;-webkit-box-shadow: 0 0 3px 3px #c8c8c8;box-shadow: 0 0 3px 3px #c8c8c8;border:solid #c8c8c8;border-width:0 1px 1px 1px;}
+#travlogy_wrapper{width:1004px;padding:10px;margin:0 auto;-moz-box-shadow: 0 0 3px 3px #c8c8c8;-webkit-box-shadow: 0 0 3px 3px #c8c8c8;box-shadow: 0 0 3px 3px #c8c8c8;border:solid #c8c8c8;border-width:0 1px 1px 1px;}
+
+.progress_wrapper{width:1004px;padding:10px;margin:0 auto;}
+
+/* Header */
+
+
+.menu_wrapper{clear:both;padding:0;}
+.menu_wrapper .selected{color:#000000;background-color:#f29e32;cursor:pointer;}
+.menu_wrapper .selected a{color:#000000;}
+.menu_wrapper ul{background-color:#112a5c; padding:0; margin:0; height:28px;}
+.menu_wrapper ul li{display:block;padding:0 7px;line-height:28px;width:93px;font-size:15px;color:#ffffff;text-align:center;border-left:1px solid #ffffff;}
+.menu_wrapper ul li a{text-decoration:none;color:#ffffff;display:block;}
+.menu_wrapper ul li em{color:#ffffff;}
+.menu_wrapper ul li:hover{color:#000000;background-color:#f29e32;cursor:pointer;}
+.submnu_wrapper{border:0px solid red;float:right;}
+.submnu_wrapper ul{position:absolute;margin-left:-247px;width:150px;padding:0px;line-height:20px; background-color:#dcdde0; text-indent:5px; z-index: 6;}
+.submnu_wrapper ul li a{ display:block; text-decoration:none; line-height:30px; border-bottom:1px solid #f1f1f1;}
+.submnu_wrapper ul li a:hover{background-color:#faddb7; color:#663500;}
+
+.submnu_wrapper_package{border:0px solid red;float:right;}
+.submnu_wrapper_package ul{position:absolute;margin-left:-571px;width:150px;padding:0px;line-height:20px; background-color:#dcdde0; text-indent:5px;}
+.submnu_wrapper_package ul li a{ display:block; text-decoration:none; line-height:30px; border-bottom:1px solid #f1f1f1;}
+.submnu_wrapper_package ul li a:hover{background-color:#faddb7; color:#663500;}
+
+
+
+.submnu_wrapper_imagica{border:0px solid red;float:right;}
+.submnu_wrapper_imagica ul{position:absolute;margin-left:-360px;width:200px;padding:0px;line-height:20px; background-color:#dcdde0; text-indent:5px;}
+.submnu_wrapper_imagica ul li a{ display:block; text-decoration:none; line-height:30px; border-bottom:1px solid #f1f1f1;}
+.submnu_wrapper_imagica ul li a:hover{background-color:#faddb7; color:#663500;}
+
+
+/* Header */
+
+/* Content */
+
+.content_wrapper{}
+.leftpart_wrapper{float:left;}
+.search_box_wrapper{border-top:1px solid #f29e32;width:496px;}
+.search_menu_wrapper{clear:both; border-right:1px solid #f29e32;border-left:1px solid #f29e32;}
+.search_menu_wrapper .selected{color:#000000;background-color:#ffffff;cursor:pointer;width:172px;}
+.search_menu_wrapper .width{width:87px;}
+.search_menu_wrapper ul{background-color:#112a5c;width:493px;height:28px;}
+.search_menu_wrapper ul li{display:block;padding:0 7px;line-height:28px;font-size:15px;color:#ffffff;text-align:center;border-left:1px solid #ffffff; cursor:pointer;}
+.search_menu_wrapper ul li em{color:#000000;}
+.search_menu_wrapper select{width:auto;border:none;font-size:inherit;margin-left:15px;}
+
+.trip_type{line-height:30px; border-right:1px solid #f29e32; border-left:1px solid #f29e32;}
+.trip_type .radio{margin:0 2px 3px 8px;padding:0;}
+.trip_type label{padding:0 10px 0 0;}
+
+.search_fields{ border:solid #f29e32;border-width:0 1px 1px 1px;padding:5px 8px;text-align:left; line-height:22px;}
+
+.moreopt_home em{font-size:10px; line-height:15px; color:#ff5a00; }
+.moreopt_home a{color:#112a5c;}
+
+.rightpart_wrapper{float:right;}
+
+.recent_serches{border:1px solid #f29e32;margin:10px 0 0 0;}
+
+.cattegory_box{border:1px solid #f29e32;line-height:15px;margin-top:10px;font-size:11px; width:495px;}
+.cattegory_box strong{font-size:12px;}
+.cattegory_box a{color:inherit;text-decoration:none;}
+.cattegory_box a:hover{color:#444444;text-decoration:underline;}
+.cattegory_box .heading{line-height:28px;text-indent:10px;font-size:14px;color:#000000;}
+.cattegory_box img{margin:10px 8px 0 10px;}
+.recent_serches #serch_tbl{ overflow:hidden; font-size:12px; width:405px;}
+.recent_serches #serch_tbl td{border-right:1px solid #f29e32;}
+.recent_serches #serch_tbl a{text-decoration:none; }
+.special_offer_box{margin:10px 0 0 0; text-align:left;}
+.special_offer table{font-size:11px;height:265px;border-top:1px solid #f29e32;}
+.special_offer table strong{font-size:12px}
+.special_offer_box .heading{background-color:#112a5c; color:#ffffff; line-height:28px; border-bottom:0px solid #f29e32; padding-left:3px;}
+
+.special_offer{float:left;width:300px;border:1px solid #f29e32;padding-bottom:10px;}
+.special_offer a{color:inherit;text-decoration:none;}
+.special_offer a:hover{color:#444444;text-decoration:underline;}
+.special_offer img{margin:10px 10px 0 10px;}
+.special_holiday{float:right;width:185px;border:1px solid #f29e32;}
+.special_holiday a{color:#ff5a00;text-decoration:none;}
+.special_holiday a:hover{color:#444444;text-decoration:underline;}
+.special_holiday table{font-size:12px;height:291px;}
+.special_holiday table td{ border-top:1px solid #f29e32;}
+.special_holiday table .tdclass:hover{color:#444444;text-decoration:underline;cursor:pointer;background-color:#FFEED7;}
+.date_field{background:url(../images/calendar.gif) 130px no-repeat; width:120px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.text_field{width:200px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.text_field_mid{width:150px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.text_field_hotel{width:359px; border-radius:5px; background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.select_field{width:232px;border-radius:5px; background-color:#FFFFFF;border:1px solid #f29e32;padding:3px;line-height:26px;height:30px;}
+.select_field_medium{width:152px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:3px;line-height:26px;height:30px;}
+.select_field_car{width:391px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:3px 3px;line-height:26px;height:30px;}
+.select_field_small{width:85px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:3px 3px;line-height:26px;height:30px;}
+
+#airfare_calendar #about_fare{cursor:pointer; line-height:30px; font-size:11px; color:#6e6e6e; text-decoration:underline;}
+#airfare_calendar .lowest_fare{ background-color:#ffeed7;}
+#airfare_calendar #heading select{width:auto; border:none; font-size:14px; margin-left:15px; }
+#airfare_calendar #heading span{display:inline;line-height:28px;font-size:14px;padding:0 10px;}
+#airfare_calendar td {padding:0 3px;}
+#airfare_calendar span{ font-size:12px; display:block; text-align:left;}
+#airfare_calendar a{ text-align:right; font-size:12px; display:block; text-decoration:none;width:62px;}
+#airfare_calendar .datatd:hover{text-decoration:none;color:#ff5a00;background-color:#f1f1f1;}
+#airfare_calendar em{font-style:normal;}
+#airfare_calendar .title{ height:32px;}
+
+.banner_under_search{ margin:10px 0 0 0;}
+
+/* Content */
+
+.hotel_search_list{font-size:14px;}
+.hotel_search_list table{margin-bottom:10px;}
+.hotel_search_list .td_head{font-weight:bold;color:#112a5c;line-height:35px;text-indent:5px;font-size:16px;}
+.hotel_search_list .td_list strong{color:#112a5c;}
+.hotel_search_list .td_list a{font-size:16px;color:#112a5c;text-decoration:none;display:block;line-height:22px;padding:5px;}
+.hotel_search_list .td_list a:hover{color:#a80800;text-decoration:none;background:#ffeed7 url(../images/arow_black_next.png) no-repeat 375px center;}
+.hotel_search_list .td_list a span{font-weight:normal;font-size:13px;color:#000000;}
+
+.hotel_room_tbl{padding:5px 0;}
+.hotel_room_tbl td{padding:5px 0;}
+.select_city_hotel{width:391px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:3px 3px;line-height:26px;height:30px;}
+
+/* Hotel Offres on Home */
+
+.hotel_offres{border:1px solid #f29e32;width:497px;}
+.hotel_offres_list{overflow:hidden;}
+.hotel_offres_list ul{}
+.hotel_offres_list li{border:solid #bebebe;border-width:1px 0;cursor:default;margin-top:2px;}
+.hotel_offres .list_more{font-size:12px;color:#ff5a00;display:block;text-align:right;padding-right:10px;line-height:25px;text-decoration:none;}
+.tabs_list{background-color:#ffffff;border-bottom:0px solid #bebebe;height:30px;}
+.tabs_list li{border:solid #bebebe;border-width:0 1px 0 0;line-height:30px;color:#000000;}
+.tabs_list .selected{background:#F29E32 url(../images/arow_black_btm.png) center bottom no-repeat;color:#000000;float:left;padding:0 5px;}
+.tabs_list .unselected{float:left;background-color:#e1e1e1;padding:0 5px;}
+.tabs_list .unselected:hover{cursor:pointer;background-color:#F29E32;}
+.hotel_offre_td{border-bottom:0px solid #bebebe;padding:0 5px;}
+.hotel_offres_list table td a{color:#a80800;padding:0 5px;font-weight:bold;}
+.hotel_offres_list table td a:hover{text-decoration:none;}
+
+/* Hotel Offres on Home */
+
+/* Flight City Name Options*/
+
+.city_name_option_div{max-height:318px;min-height:40px;overflow:auto;padding:5px 0;}
+
+/* Flight City Name Options*/
+
+/* Oneway Search */
+
+.modify_search_tab {line-height:26px;color:#ffffff; background:url(../images/arow_white_btm.png) 170px no-repeat;}
+.modify_search_tab_s{float:left; width:188px;line-height:28px; background:#112a5c url(../images/arow_white_top.png) 170px no-repeat;color:#ffffff;font-size:14px;text-align:center;cursor:pointer;}
+.modify_search_tab_open {line-height:26px;color:#ffffff; background:url(../images/arow_white_right.png) 170px no-repeat;}
+.search_result_head{width:802px;line-height:28px;float:right;}
+.search_result_head .oneway_search {float:left;}
+.search_result_head .oneway_date {float:right;padding-right:10px;}
+.search_result_head .oneway_search strong{font-size:16px;padding-left:10px;}
+.modify_search_tab{float:left; width:188px;line-height:28px;background-color:#112a5c;color:#ffffff;font-size:14px;text-align:center;cursor:pointer;}
+.search_result_wrapper{border:1px solid #f29e32;width:802px;float:right;margin-top:10px;}
+/*.search_result_wrapper .search_sorter{border-bottom:1px solid #f29e32;width:802px;}
+.search_result_wrapper .search_sorter li {display:block;line-height:26px;text-align:center;cursor:pointer;font-size:13px;background-color:#f1f1f1;}*/
+#search_table{font-size:13px;}
+.search_sorter{border-bottom:1px solid #f29e32;}
+
+.search_search{margin-bottom:5px;border:solid #bebebe;border-width:1px 0;}
+.search_search .bdr_retn{border-top:1px solid #e1e1e1;}
+.search_sorter_normal{background-color:#f1f1f1;text-decoration: normal;line-height:30px;color:#666666;}
+.search_sorter_normal_d{background-color:#f1f1f1;text-decoration: normal;cursor:pointer;line-height:30px;}
+.search_sorter_normal_s_b{background:#e1e1e1 url(../images/arow_black_btm.png) 89% 50% no-repeat;line-height:30px;cursor:pointer;font-weight: bold;}
+.search_sorter_normal_s_t{background:#e1e1e1 url(../images/arow_black_top.png) 89% 50% no-repeat;line-height:30px;cursor:pointer;font-weight: bold;}
+
+
+.special_fare{position:absolute;margin-top:-15px;background-color:#379D00;font-size:10px;border-right:1px solid #999;border-bottom:1px solid #999;padding:0 3px;color:#ffffff;line-height:12px;z-index:9;}
+.special_fare_return{position:absolute;margin-top:-8px;margin-left:-3px;background-color:#379D00;font-size:10px;border-right:1px solid #999;border-bottom:1px solid #999;padding:0 3px 0 3px;color:#ffffff;line-height:12px;z-index:8;}
+
+
+
+/*.search_search td{border-bottom:1px solid #e1e1e1;}*/
+.search_details_td{line-height:16px;font-size:12px;}
+.search_details_td table img{padding:4px 0 0 0;}
+.bdr_gray_left{border-left:1px solid #e1e1e1;}
+
+/* Oneway Search */
+
+/* Return Search */
+
+.return_wrapper{width:802px;position:absolute;background-color:#ffffff;padding-top:10px;margin-top:-10px;z-index:10;}
+.return_wrapper_height_fix{height:117px;}
+.return_wrapper_height_fix_old{height:17px;}
+.return_search_wrapper{width:802px;border-bottom:1px solid #e1e1e1;border-top:1px solid #F29E32;;padding:5px 0;margin-top:-1px;}
+.return_search_wrapper table{line-height:22px; font-size:12px;}
+.border_left{border-left: 1px solid #d4d4d4;}
+#return_search { table-layout:fixed;}
+#return_search td{height:22px; text-indent:5px; font-size:12px;}
+.return_search_data_wrapper{border:1px solid #d4d4d4;margin:3px 0px;}
+.return_search_data_wrapper_spl{border:1px solid #d4d4d4;margin:3px 0px;background:url(../images/spl_round_icon.png) no-repeat 3px center;}
+.border_gray{ border:1px solid #d4d4d4;}
+
+/* Return Search */
+
+/*My Account*/
+
+.myacc_mnu_box{width:189px;float:left;border:solid #bebebe;border-width:1px 0 1px 1px;}
+.myacc_mnu_box ul {background-color:#e1e1e1;}
+.myacc_mnu_box ul .limnu{line-height:37px;border:1px solid #f1f1f1;text-indent:10px;font-size:16px;margin-top:1px;background-color:#f1f1f1;}
+.myacc_mnu_box ul .limnu:hover{line-height:37px;border:1px solid #ffffff;text-indent:10px;font-size:16px;background:#bebebe url(../images/arow_black_right.png) no-repeat 170px;margin-top:1px;cursor:pointer;}
+.myacc_mnu_box ul .limnu_s{line-height:37px;border:1px solid #ffffff;text-indent:10px;font-size:16px;background:#bebebe url(../images/arow_black_right.png) no-repeat 170px;margin-top:1px;}
+.myacc_mnu_box ul .liimg{text-align:center;padding:10px;background-color:#f1f1f1;height:150px;width:170px;}/*background:url(../images/blankuser_male.gif)no-repeat center;*/
+.myacc_mnu_box ul .liimg img{width:120px;height:150px;}
+
+.myacc_content{width:812px;float:right;border:1px solid #bebebe;min-height:500px;}
+
+.myacc_content_box{border:1px solid #ffffff;}
+.myacc_content_box div table{text-align:left;}
+.myacc_content_box .deal{text-decoration:underline;color:#112a5c;}
+.myacc_content_box .deal:hover{color:#a80800;cursor:pointer;}
+.myacc_content_box ul{height:38px;font-size:16px;background-color:#bebebe;}
+.myacc_content_box ul .mnuli{float:left;border-right:1px solid #ffffff;line-height:38px;padding:0 15px;color:#444444;}
+.myacc_content_box ul .mnuli:hover{float:left;border-right:1px solid #ffffff;line-height:38px;padding:0 15px;background-color:#e1e1e1;cursor:pointer;color:#000000;}
+.myacc_content_box ul .mnuli_s{float:left;border-right:1px solid #ffffff;line-height:38px;padding:0 15px;background-color:#e1e1e1;}
+.myacc_content_box ul .lilast{float:right;line-height:37px;padding:0 10px;}
+.myacc_content_box .white_btm_bdr{border-bottom:1px solid #ffffff;}
+.myacc_content_box input{margin:0 0 3px 0;padding:0;}
+.myacc_content_box a{text-decoration:none;}
+.myacc_content_box a:hover{color:#ff5a00;text-decoration:none;}
+.myacc_content_box .details_tr_hide {display:none;}
+.myacc_content_box .details_tr_show {}
+.myacc_content_box .details_off{border-bottom:1px solid #e1e1e1;cursor:pointer;background:url(../images/arow_black_btm.png) center no-repeat;}
+.myacc_content_box .details_on{border-bottom:1px solid #e1e1e1;cursor:pointer;background:#e1e1e1 url(../images/arow_black_top.png) center no-repeat;}
+.myacc_content_box .details_tr a{color:#ff5a00;text-decoration:none;}
+.myacc_content_box label{font-size:14px;line-height:25px;}
+.myacc_content_box .input_medium{width:158px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32; padding:0px 22px 0px 8px;line-height:26px;height:26px;}
+.myacc_content_box .input_number{width:95px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32; padding:0px 22px 0px 8px;line-height:26px;height:26px;}
+.myacc_content_box .input_small{width:30px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32; padding:0px 12px 0px 8px;line-height:26px;height:26px;}
+.myacc_content_box .select_medium{width:190px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:4px;line-height:26px;height:30px;margin:0 0 3px 0;}
+.myacc_content_box .select_date{width:85px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:4px;line-height:26px;height:26px;}
+.myacc_content_box .textarea{width:376px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32;margin:0;padding:0 5px;font-size:12px;}
+
+.myacc_calender{table-layout:fixed;border-collapse:separate;margin:2px 0;}
+.myacc_calender .date{display:block;line-height:22px;color:#444444;font-size:16px;background-color:margin:3px 0;text-indent:3px;}
+.myacc_calender .bookings{background-color:#ffffff;display:block;line-height:22px;color:#000000;font-size:11px;border:solid #bebebe;border-width:1px 0px;margin:3px 0;text-align:center;}
+.myacc_calender .daytr{height:40px;background-color:#e1e1e1;font-size:14px;text-align:center;}
+.myacc_calender .datetr{height:102px;}
+.myacc_calender td{border:1px solid #bebebe;}
+.myacc_calender td.used_day{background-color:#f1f1f1;}
+.myacc_calender td.used_day:hover{background-color:#dae6fe;}
+.myacc_calender td table td {border:0px;width:24px;}
+.myacc_calender td table td span {cursor:pointer;}
+
+#why_addtravells_box p{width:316px;padding:0 10px;margin:0;border:solid #bebebe;background-color:#f1f1f1;border-width:0 1px;font-size:12px;}
+#why_addtravells_box .last{border-width:0 1px 1px 1px;height:10px;}
+.traveller_list{height:175px;width:400px;overflow:auto;}
+.preference_tbl_main{font-size:14px;}
+.preference_tbl_main .input_mid{width:128px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32; padding:0px 22px 0px 8px;line-height:26px;height:26px;font-size:inherit;}
+.preference_tbl_main .input_small{width:91px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32; padding:0px 5px 0px 5px;line-height:26px;height:26px;font-size:inherit;}
+.preference_tbl_main .select_mid{width:160px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:4px;line-height:26px;height:28px;margin:0 0 3px 0;font-size:inherit;}
+.preference_tbl_main .select_small{width:65px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:4px;line-height:26px;height:28px;margin:0 0 3px 0;font-size:inherit;}
+
+.preference_div_l{border:1px solid;border-color:#e1e1e1 #bebebe #e1e1e1 #e1e1e1;padding:0 10px 10px 10px;}
+.preference_div_r{border:1px solid;border-color:#e1e1e1 #e1e1e1 #e1e1e1 #f1f1f1;min-height:350px;background-color:#f1f1f1;margin-bottom:6px;padding:0 10px;}
+
+.history_rewards_box{}
+.history_rewards_box table tr{height:30px;}
+.history_rewards_box table tr td{border-top:1px solid #bebebe;text-indent:10px;}
+#history_tbl tr:hover{background:#f1f1f1;}
+#history_tbl .delete{background:url(../images/circlearow_black_remove_grey.png) no-repeat 15px;}
+#history_tbl .delete:hover{background:url(../images/circlearow_black_remove.png) no-repeat 15px;cursor:pointer;}
+
+.field_alternate_div{width:194px;}
+.field_alternate_div input{margin:3px 0;}
+	
+/*My Account*/
+
+/* Icons Sapn */
+
+.ic_span{background:url(../images/icon_all.gif) no-repeat;width:20px;height:20px;display:block;margin:0 2px;}
+
+/*Flights*/
+	#ic_flt_int{background-position:0px 0px;}
+	#ic_flt_int_n{background-position:0px -20px;}
+	#ic_flt_dom{background-position:-20px 0px;}
+	#ic_flt_dom_n{background-position:-20px -20px;}
+			
+/*One Way Round*/
+	#ic_oneway{background-position:-420px 0px;}
+	#ic_oneway_n{background-position:-420px -20px;}
+	#ic_round{background-position:-440px 0px;}
+	#ic_round_n{background-position:-440px -20px;}
+			
+/*Hotels*/
+	#ic_hot_int{background-position:-80px 0px;}
+	#ic_hot_int_n{background-position:-80px -20px;}
+	#ic_hot_dom{background-position:-100px 0px;}
+	#ic_hot_dom_n{background-position:-100px -20px;}
+			
+/*Hotel Amenities*/
+	#ic_resto{background-position:-160px 0px;}
+	#ic_resto_n{background-position:-160px -20px;}
+	#ic_bar{background-position:-180px 0px;}
+	#ic_bar_n{background-position:-180px -20px;}
+	#ic_cafe{background-position:-200px 0px;}
+	#ic_cafe_n{background-position:-200px -20px;}
+	#ic_bfst{background-position:-220px 0px;}
+	#ic_bfst_n{background-position:-220px -20px;}
+	#ic_rumsr{background-position:-240px 0px;}
+	#ic_rumsr_n{background-position:-240px -20px;}
+	#ic_inet{background-position:-260px 0px;}
+	#ic_inet_n{background-position:-260px -20px;}
+	#ic_long{background-position:-280px 0px;}
+	#ic_long_n{background-position:-280px -20px;}
+	#ic_swimp{background-position:-300px 0px;}
+	#ic_swimp_n{background-position:-300px -20px;}
+	#ic_gym{background-position:-320px 0px;}
+	#ic_gym_n{background-position:-320px 20px;}
+			
+/*Holidays*/
+	#ic_holi_int{background-position:-80px 0px;}
+	#ic_holi_int_n{background-position:-80px -20px;}
+	#ic_holi_dom{background-position:-60px 0px;}
+	#ic_holi_dom_n{background-position:-60px -20px;}
+			
+/*Cars*/
+	#ic_car{background-position:-120px 0px;}
+	#ic_car_n{background-position:-120px -20px;}
+			
+/*Boat & Ship*/
+	#ic_boat{background-position:-340px 0px;}
+	#ic_boat_n{background-position:-340px -20px;}
+			
+/*Buses*/
+	#ic_bus{background-position:-140px 0px;}
+	#ic_bus_n{background-position:-140px -20px;}
+			
+/*All*/
+	#ic_all{background-position:-500px 0px;}
+	#ic_all_n{background-position:-500px -20px;}
+			
+/*Wild-Life Safari*/
+	#ic_safri{background-position:-480px 0px;}
+	#ic_safri_n{background-position:-480px -20px;}
+			
+/*Siteseeing*/
+	#ic_sitsee{background-position:-460px 0px;}
+	#ic_sitsee_n{background-position:-460px -20px;}
+			
+/*Send Mail	*/
+	#ic_send{background-position:-400px 0px;}
+	#ic_send_n{background-position:-400px -20px;}
+			
+/*Edit*/
+	#ic_edit{background-position:-380px 0px;}
+	#ic_edit_n{background-position:-380px 0px;}
+			
+/*Up Down*/
+	#ic_up_arow{background-position:-640px 0px;}
+	#ic_down_arow{background-position:-620px 0px;}
+			
+/*Booking Status*/
+	#ic_bkng_cncld{background-position:-520px 0px;}
+	#ic_bkng_part_cncld{background-position:-540px 0px;}
+	#ic_bkng_alive{background-position:-560px 0px;}
+	#ic_bkng_nottkd{background-position:-560px -20px;}
+	#ic_bkng_availed{background-position:-580px 0px;}
+
+/* Icons Sapn */
+
+/*Trip Details*/
+
+.trip_details{width:248px;float:left;}
+.bdr_btm{border-bottom:1px solid #bebebe;}
+.bdr_top{border-top:1px solid #bebebe;}
+.bdr_rit{border-right:1px solid #bebebe;}
+.bdr_lft{border-left:1px solid #bebebe;}
+
+.margin_top{margin-top:10px;}
+
+
+.trip_content{width:744px;float:right;border:solid #bebebe;border-width:0 1px 1px 1px;margin-left:10px;}
+.trip_content h3{font-size:14px;font-weight:normal;background-color:#e1e1e1;line-height:28px;text-indent:5px;border:solid #bebebe;border-width:1px 0;}
+.trip_btns{padding:10px;border-top:1px solid #bebebe;}
+
+.fare_breakup{border:1px solid #bebebe;}
+
+.mailsms_ticket{margin-top:10px;border:1px solid #bebebe;}
+.mailsms_ticket input{width:160px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;line-height:26px;height:26px;padding-left:5px;}
+
+.sahretweet_trip{margin-top:10px;border:1px solid #bebebe;}
+
+/*Trip Details*/
+
+/* Filter Search */
+/*.filter_search{float:left;border:1px solid #f29e32;width:188px;margin-top:10px;}
+.filter_search .slider_tbl{font-size:11px;line-height:20px;}
+.filter_search .filter_data{border-bottom:1px solid #f29e32;padding:0 10px;}
+.filter_search .filter_data input{margin:5px 0;}
+.filter_title{line-height:30px;text-indent:10px;background-color:#f1f1f1;border-bottom:1px solid #f29e32;}
+.filter_opt_opened{line-height:30px;text-indent:10px;border-bottom:1px solid #e1e1e1;background:url(../images/arow_black_btm.png) 175px no-repeat;cursor:pointer;}
+.filter_opt_closed{line-height:30px;text-indent:10px;border-bottom:1px solid #e1e1e1;background:url(../images/arow_black_right.png) 175px no-repeat;cursor:pointer;}
+08-11-12 changes
+*/
+
+.searching_progress_txt{border:solid #F29E32;border-width:0 1px 1px 1px;height:28px;padding:1px;}
+#stopresp{cursor: pointer;}
+.searching_progress_txt table{color:#ff5a00;font-size:15px;font-weight:bold;line-height:28px;background:#FFEED7;}
+
+.filter_search{float:left;border:1px solid #f29e32;width:188px;margin-top:10px;}
+.filter_search_hotel{border:solid #f29e32;border-width:1px 1px 0 1px;float:left;width:295px;}
+.slider_tbl{font-size:11px;line-height:20px;}
+.filter_data{border-bottom:1px solid #f29e32;padding:0 10px;}
+.filter_data input{margin:5px 0;}
+.filter_data select{margin:5px 0;}
+.filter_title{line-height:30px;text-indent:10px;background-color:#e1e1e1;border-bottom:1px solid #f29e32;}
+.filter_opt_closed{line-height:30px;text-indent:10px;border-bottom:1px solid #e1e1e1;background:#f1f1f1 url(../images/arow_black_btm.png) 280px no-repeat;cursor:pointer;}
+.filter_opt_opened{line-height:30px;text-indent:10px;border:solid #bebebe;border-width:1px 0;background:#ffffff url(../images/arow_black_right.png) 280px no-repeat;cursor:pointer;}
+/*.filter_opt_opened{line-height:30px;text-indent:10px;border-bottom:1px solid #e1e1e1;background:#ffffff url(../images/arow_black_right.png) 280px no-repeat;cursor:pointer;}*/
+.filter_opt{line-height:30px;text-indent:10px;border-bottom:1px solid #e1e1e1;background:#ffffff;}
+
+/*added on 07-11-12*/
+
+.filter_amnits{border-bottom:1px solid #f29e32;padding:0 0 0 10px;height:300px;overflow:auto;}
+.filter_amnits label{line-height:25px;cursor:pointer;}
+.hotel_modify_serch{border:solid #F29E32;border-width:1px 1px 0 1px;margin:0 0 10px 0;}
+.hotel_modify_serch_tab_u{background:#112A5C url(../images/arow_white_btm.png) no-repeat 280px;float:left;width:285px;color:#ffffff;font-size:16px;padding:0 5px;height:30px;line-height:30px;border-bottom:1px solid #F29E32;cursor:pointer;}
+.hotel_modify_serch_tab_d{background:#112A5C url(../images/arow_white_right.png) no-repeat 280px;float:left;width:285px;color:#ffffff;font-size:16px;padding:0 5px;height:30px;line-height:30px;border-bottom:1px solid #F29E32;cursor:pointer;}
+.hotel_modify_serch_content{float:right;width:707px;height:30px;border-bottom:1px solid #F29E32;}
+.hotel_result_content{border:0px solid blue;float:right;width:695px;}
+.hotel_result_title{font-size:16px;color:#000000;line-height:30px;border-bottom:1px solid #F29E32;height:30px;padding:0 0 0 10px;background:#e1e1e1;}
+.hotel_deal{display:block;height:18px;line-height:17px;font-size:12px;color:#a80800;border:1px solid #bebebe;background:#FFEED7 url(../images/hotel_deals.gif) left no-repeat;margin:0 0 5px 10px;float:left;padding:0 10px 0 87px;}
+.hotel_details_more{border:0px solid red;display:block;text-align:right;color:#ff5a00;line-height:15px;font-size:11px;cursor:pointer;float:right;}
+.hotel_details{height:15px;overflow:hidden;line-height:15px;font-size:12px;text-align:justify;}
+.hotel_info_td{padding-top:10px;}
+.modify_hotels_search{border-bottom:1px solid #F29E32;display:none;}
+.city_info_content{border-bottom:1px solid #f29e32;padding:10px;text-align:justify;font-size:12px;}
+.city_info_content a{color:#ff5a00;text-decoration:underline;font-size:12px;padding:0 10px 0 0;line-height:20px;}
+.city_info_content a:hover{color:#a80800;}
+.hotel_sort{border-left:1px solid #bebebe;cursor:pointer;}
+.hotel_sort_sel{background:url(../images/arow_black_btm.png) no-repeat 90% center;border-left:1px solid #bebebe;cursor:pointer;color:#a80800;font-weight:bold;}
+.hotel_sort_sel_Up{background:url(../images/arow_black_top.png) no-repeat 90% center;border-left:1px solid #bebebe;cursor:pointer;color:#a80800;font-weight:bold;}
+.show_deals{float:right;border:1px solid #ec891d;width:225px;height:24px;margin:2px 2px 0 0;font-size:14px;line-height:24px;background-color:#FFEED7;}
+.show_all{float:right;border:1px solid #ec891d;width:225px;height:24px;margin:2px 2px 0 0;font-size:14px;line-height:24px;}
+.show_deals_img{background:url(../images/show_hotel_deals.gif) no-repeat right;cursor:pointer;}
+.show_all_img{background:url(../images/show_hotel_all.gif) no-repeat right;cursor:pointer;}
+
+/*added on 07-11-12*/
+
+.hotel_mane{padding-top:5px;}
+.hotel_mane a{color:#112a5c;font-size:14px;text-decoration:none;padding:0 10px 0 0;font-weight:bold;line-height:17px;}
+.hotel_mane a:hover{text-decoration:none;background:#FFEED7 url(../images/arow_black_right.png) no-repeat right;}
+
+/* Filter Search */
+
+/* Modify Search */
+
+.modify_search_data{border:1px solid #f29e32;}
+.modify_search_box_wrapper{ padding:5px; border-top:1px solid #f29e32; }
+.airline_search_box_border{ border:1px solid #f29e32; }
+.modify_search_fields{float:left;width:496px; text-align:left; line-height:22px;}
+
+.modify_trip_type{line-height:30px;margin-left:0px;}
+.modify_trip_type .radio{margin:0 0 3px 0;padding:0;}
+.modify_trip_type label{padding-right:15px;}
+
+#modify_airfare_calendar {float:left; margin-left:5px; width:491px;}
+#modify_airfare_calendar #about_fare{cursor:pointer; line-height:30px; font-size:11px; color:#6e6e6e; text-decoration:underline;}
+#modify_airfare_calendar .lowest_fare{ background-color:#ffeed7;}
+#modify_airfare_calendar #heading select{width:auto; border:none; font-size:14px; margin-left:15px; }
+#modify_airfare_calendar #heading span{display:inline;line-height:28px;font-size:14px;padding:0 10px;}
+#modify_airfare_calendar td {padding:4px 5px;}
+#modify_airfare_calendar span{ font-size:11px;display:block;text-align:left;}
+#modify_airfare_calendar a{ text-align:right;font-size:11px;display:block;text-decoration:none;width:59px;}
+#modify_airfare_calendar .title{ height:32px;}
+
+/* Modify Search */
+
+/* payment page */
+
+.booking_steps{width:802px;float:left;}
+.margin-btm{margin-bottom:10px;}
+.booking_steps input{font-size:12px;}
+.right_summery{border:solid #e1e1e1;border-width:1px 1px 0 1px;width:188px;float:right;}
+.right_summery .heading{background-color:#f1f1f1;border-bottom:5px solid #e1e1e1;height:35px;padding-top:5px;}
+.right_summery .summery_title{line-height:30px;background:url(../images/arow_black_btm.png) no-repeat 175px;text-indent:5px;border-bottom:1px solid #e1e1e1;}
+.right_summery .summery_title_s{line-height:30px;background:url(../images/arow_black_top.png) no-repeat 175px;text-indent:5px;border-bottom:1px solid #e1e1e1;}
+.right_summery .summery_title_l{line-height:30px;background:url(../images/arow_black_left.png) no-repeat 175px;text-indent:5px;border-bottom:1px solid #e1e1e1;}
+.right_summery .summery_data{padding:5px;border-bottom:1px solid #e1e1e1;font-size:12px;word-break:break-all;}
+.right_summery .seprator{border-bottom:1px solid #e1e1e1;background-color:#ffffff;height:5px;}
+.right_summery .summery_data td{vertical-align:middle;}
+.right_summery .summery_data td table tr td{padding:0 5px;}
+.border_btm{border-bottom:1px solid #e1e1e1;}
+.border_all{border:1px solid #e1e1e1;}
+#steps_menu td{width:200.5px;}
+#steps_menu strong{float:left;font-size:40px;line-height:40px;width:40px;text-align:right;padding-right:3px;color:inherit;}
+#steps_menu span{float:left;font-size:13px;height:35px;padding-top:5px;color:inherit;}
+.booking_steps .step_selected{border:1px solid;border-color:#bebebe #bebebe #e1e1e1 #bebebe;background-color:#e1e1e1;}
+.booking_steps .step_unselected{border:1px solid;border-color:#e1e1e1 #e1e1e1 #bebebe #e1e1e1;background-color:#f1f1f1;color:#777777;cursor:pointer;}
+.booking_steps .step_unselected:hover{border:1px solid;border-color:#bebebe #bebebe #e1e1e1 #bebebe;background-color:#e1e1e1;color:#000000;}
+.booking_data{border:solid #bebebe;border-width:0 1px 1px 1px;}
+.booking_step_box{border:5px solid #e1e1e1;padding:5px;font-size:12px;}
+.booking_step_box .email_filed{width:270px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .email_s{width:230px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .password_s{width:230px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .guest_login{width:300px;border-radius:5px;border:1px solid #bebebe;background-color:#e1e1e1;line-height:20px;padding:5px 0;}
+.booking_step_box .guest_login span a{color:#000000;text-decoration:none;font-size:12px;}
+.booking_step_box .guest_login span a:hover{color:#ff5a00;text-decoration:none;}
+.booking_step_box .guest_login .checkbox{margin:0 0 2px 0;padding:0;}
+.booking_step_box .member_login{margin:5px 10px 5px 10px;background-color:#ffffff;}
+.booking_step_box .member_login a{color:#444444;text-decoration:none;}
+.booking_step_box .member_login a:hover{color:#000000;text-decoration:underline;}
+.booking_step_box .pax_select{width:177px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 3px 3px ; line-height:26px; height:28px;}
+.booking_step_box .pax_title_select{width:87px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 3px 3px ; line-height:26px; height:28px;}
+.booking_step_box .pax_age_select{width:57px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 3px 3px ; line-height:26px; height:28px;}
+.booking_step_box .pax_input{width:145px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .pax_input_small{width:15px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .pax_input_medium{width:240px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .pax_input_large{width:425px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .pax_input_date{background:url(../images/calendar.gif) 105px no-repeat; width:95px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32; padding: 0px 22px 0px 8px; line-height:26px; height:26px;}
+.booking_step_box .pax_textarea{width:445px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32;margin:0;padding:0 5px;font-size:12px;}
+
+.payment_mnu .selected{height:40px;text-align:left;background:#e1e1e1 url(../images/arow_black_right.png) 130px no-repeat;padding-left:5px;}
+.payment_mnu .unselected{height:40px;text-align:left;background-color:#f1f1f1;cursor:pointer;padding-left:5px;padding-left:5px;}
+.payment_mnu .unselected:hover{height:40px;text-align:left;background:#e1e1e1 url(../images/arow_black_right.png) 130px no-repeat;}
+
+/*emi_tbl*/
+
+#booking_steps_page a{text-decoration:none;color:#000000;font-size:12px;}
+#booking_steps_page a:hover{text-decoration:none;color:#ff5a00;}
+
+#emi_tbl{padding:5px 0;}
+#emi_tbl .emi_td{background:url(../images/emi_bg.gif) no-repeat center;width:187px;height:103px;font-size:14px;}
+#emi_tbl .emi_td:hover{background:url(../images/emi_bg_hov.gif) no-repeat center;width:187px;height:103px;}
+
+/*emi_tbl*/
+
+.sinup_benifits{padding:20px 0 20px 5px;line-height:25px;background-color:#f5f5f5;font-size:12px;color:#444444;text-align:left;}
+.sinup_benifits ul li{margin:3px;border:1px solid #e1e1e1;border-radius:15px 0 0 15px;background-color:#ffffff;padding-right:10px;text-align:right;}
+./*sinup_benifits ul li:hover{background-color:#faddb7;}*/
+.sinup_benifits a{color:#000000;text-decoration:none;font-weight:bold;}
+.sinup_benifits a:hover{color:#ff5a00;text-decoration:none;}
+
+/* payment page */
+
+/* search go Btn */
+
+ .search_go{background:url(../images/btn_go.png) no-repeat;height:67px;width:88px;display:block;margin-right:6px;}
+ .search_go:hover{background:url(../images/btn_go_hover.png) no-repeat;height:67px;width:88px;display:block;cursor:pointer;}
+
+ .modify_search_go{background:url(../images/btn_go.png) no-repeat;height:67px;width:88px;display:block;margin-left:7px;}
+ .modify_search_go:hover{background:url(../images/btn_go_hover.png) no-repeat;height:67px;width:88px;display:block;cursor:pointer;}
+
+/* search go Btn */
+
+/* seo text box */
+
+.seo_text{border:1px solid #F29E32;margin-top:10px;font-size:12px;}
+.seo_text h1{display:block;background-color:#e1e1e1;color:#000000;line-height:28px;text-indent:10px;font-weight:normal;font-size:14px;}
+.seo_text h2{display:block;background-color:#e1e1e1;color:#000000;line-height:28px;text-indent:10px;font-weight:normal;font-size:14px;}
+.seo_text p{padding:10px;text-align:justify;line-height:15px;}
+.seo_text .seo_content{overflow:hidden;height:100px;}
+.seo_text em{display:block;text-align:right;cursor:pointer;padding-right:10px;line-height:18px;color:#FF5A00;font-style:normal;}
+.seo_text em:hover{color:#444444;text-decoration:underline;}
+
+/* seo text box */
+
+/* seo_statewise */
+
+.seo_statewise_h1{line-height:35px;background:#e1e1e1;border:1px solid #bebebe;margin-bottom:10px;font-weight:normal;font-size:16px;padding:0 5px;font-weight:bold;}
+.seo_statewise_content p{padding:5px 10px 10px 10px;text-align:justify;font-size:14px;}
+.seo_statewise_packages .box{background-color:#f9f9f9;border:1px solid #e1e1e1;padding:10px 10px 10px 10px;font-size:14px;line-height:20px;margin-bottom:10px;height:90px;}
+.seo_statewise_packages img{margin:0px 10px 0 0;}
+.seo_statewise_packages a{color:#a80800;text-decoration:none;}
+.seo_statewise_packages a:hover{color:#a80800;text-decoration:underline;}
+
+/* seo_statewise */
+
+
+/* Popup Box */
+
+.border_top{border-top:1px solid #e1e1e1;}
+.popup_bdr{border:1px solid #bebebe;}
+.popup_bdr_top{border-top:1px solid #bebebe;}
+.popup_bdr_btm{border-bottom:1px solid #bebebe;}
+
+/* Popup Box */
+
+/*callus*/
+
+.callus{text-align:right;color:#ff5a00;font-size:19px;font-weight:bold;line-height:30px;}
+
+/*callus*/
+
+/* Fare Change Div */
+
+.line_17{line-height:17px;}
+.fare_change_div img{margin:5px 0;}
+
+/* Fare Change Div */
+
+
+
+/*Weekend holiday CSS */
+
+
+.holiday_search{background:#e9e9e9;border-bottom:1px solid #BEBEBE;}
+.holiday_search input{width:185px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 10px 0px 10px;line-height:26px;height:28px;margin:10px 0;}
+.holiday_search img{cursor:pointer;border:0;margin:0 5px;}
+
+.holidays_maintbl .txt_indent{text-indent:10px;}
+.holidays_maintbl .title{line-height:38px;font-size:16px;font-weight:bold;text-indent:10px;}
+.holidays_maintbl ul{}
+.holidays_maintbl ul li{line-height:38px;text-indent:10px;}
+.holidays_maintbl ul .list{font-size:14px;border-bottom:1px solid #bebebe;}
+.holidays_maintbl ul .list_s{background:#fff3e4 url(../images/arow_black_right.png) 280px no-repeat;border-bottom:1px solid #bebebe;}
+.holidays_maintbl ul .list:hover{cursor:pointer;background:#fff3e4 url(../images/arow_black_right.png) 280px no-repeat;}
+
+.holiday_search{background:#e9e9e9;border-bottom:1px solid #BEBEBE;}
+.holiday_search input{width:185px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 10px 0px 10px;line-height:26px;height:28px;margin:10px 0;}
+.holiday_search img{cursor:pointer;border:0;margin:0 5px;}
+	
+.holiday_right table .pkg_validity_price td{border:solid #bebebe;border-width:1px 1px 1px 0;line-height:35px;text-align:center;}
+.holiday_right table td.details{background:#f1f1f1 url(../images/arow_black_right.png) 70px no-repeat;border-right:0px;color:#a80800;}
+.holiday_right table .details:hover{background:#ffffff url(../images/arow_black_right.png) 70px no-repeat;cursor:pointer;}
+.holiday_right table h1{padding:10px 0 10px 10px;margin:0;}
+.holiday_right table p{font-size:14px;line-height:20px;padding:0 10px;text-indent:0;text-align:justify;vertical-align:top;}
+.holiday_right table p img{margin:0 10px 10px 10px;width:165px;height:120px;cursor:pointer;}
+
+/* Holidays Landing Page*/
+
+/* Holidays Landing Page Sattic Content*/
+
+.holidays_weekend_table{line-height:30px;font-size:14px;font-weight:bold;text-align:center;table-layout:fixed;border-top:1px solid #bebebe;background-color:#f1f1f1;border-right:1px solid #bebebe;}
+.weekend_tab td{border-left:1px solid #bebebe;cursor:pointer;}
+.weekend_s{background:#ffffff url(../images/arow_black_btm.png) 200px 13px no-repeat;border-left:1px solid #bebebe;}
+
+/* Holidays Landing Page Sattic Content*/
+
+
+/* Holidays Landing Page*/
+
+.holidays_maintbl .txt_indent{text-indent:10px;}
+.holidays_maintbl .title{line-height:38px;font-size:16px;font-weight:bold;text-indent:10px;}
+.holidays_maintbl ul{}
+.holidays_maintbl ul li{line-height:38px;text-indent:10px;}
+.holidays_maintbl ul .list{font-size:14px;border-bottom:1px solid #bebebe;}
+.holidays_maintbl ul .list_s{background:#fff3e4 url(../images/arow_black_right.png) 280px no-repeat;border-bottom:1px solid #bebebe;}
+.holidays_maintbl ul .list:hover{cursor:pointer;background:#fff3e4 url(../images/arow_black_right.png) 280px no-repeat;}
+
+.holiday_right table .pkg_validity_price td{border:solid #bebebe;border-width:1px 1px 1px 0;line-height:35px;text-align:center;}
+.holiday_right table td.details{background:#f1f1f1 url(../images/arow_black_right.png) 70px no-repeat;border-right:0px;}
+.holiday_right table .details:hover{background:#f1f1f1 url(../images/arow_black_right.png) 70px no-repeat;cursor:pointer;}
+.holiday_right table h1{padding:10px 0 10px 10px;margin:0;}
+.holiday_right table p{font-size:14px;line-height:20px;padding:0 10px;text-indent:0;text-align:justify;vertical-align:top;}
+.holiday_right table p img{margin:0 10px 10px 10px;width:165px;height:120px;cursor:pointer;}
+
+/* Holidays Landing Page*/
+
+/* Holidays Details Page*/
+
+.holidays_maintbl .main_img img{border:1px solid #b3b3b3;margin-bottom:10px;width:273px;height:198px;}
+.holidays_maintbl .left_tbl{text-indent:10px;line-height:30px;font-weight:bold;}
+.holiday_mnu{width:706px;background-color:#e1e1e1;border-bottom:1px solid #bebebe;height:40px;text-align:center;font-size:14px;font-weight:bold;}
+.holiday_mnu .mnu_li{float:left;display:block;line-height:40px;border-right:1px solid #bebebe;text-indent:0;padding:0 20px;}
+.holiday_mnu .mnu_li:hover{background-color:#f1f1f1;cursor:pointer;}
+.holiday_mnu .mnu_li_s{float:left;display:block;line-height:40px;border-right:1px solid #bebebe;background-color:#f1f1f1;text-indent:0;padding:0 20px;border-bottom:1px solid #f1f1f1;}
+
+/*.holiday_info h1{line-height:35px;padding:0 10px;font-size:14px;text-align:center;border-bottom:1px solid #e1e1e1;}*/
+.holiday_info p{line-height:20px;padding:10px;text-align:justify;font-size:14px;}
+.holiday_info_ul{padding:10px;border-bottom:1px solid #e1e1e1;text-align:left;}
+.holiday_info_ul ul{margin:10px 0 0 0;font-size:14px;}
+.holiday_info_ul ul li{line-height:22px;list-style:circle;list-style-position:outside;margin-left:15px;text-indent:0;}
+.holiday_textarea{width:566px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32;margin:0;padding:0 5px;font-size:12px;}
+
+/* Holidays Details Page*/
+
+/* Hotel Search */
+
+.filter_modify_hotels{}
+.filter_modify_mnu{line-height:30px;border:solid #bebebe;border-width:1px 1px 1px 1px;height:30px;}
+.filter_modify_mnu li{padding:0 10px;}
+.filter_modify_mnu .mnu_li{float:left;text-align:center;background-color:#e1e1e1;border:solid #bebebe;border-width:0 1px 0 0;width:160px;}
+.filter_modify_mnu .mnu_li:hover{float:left;text-align:center;background-color:#f1f1f1;border:solid #bebebe;border-width:0 1px 0 0;width:160px;cursor:pointer;}
+.filter_modify_mnu .mnu_li_city{float:left;text-align:center;background-color:#e1e1e1;border:solid #bebebe;border-width:0 1px 0 0;width:229px;cursor:pointer;}/*New for Static Page*/
+.filter_modify_mnu .mnu_li_heading{float:left;text-align:center;font-size:16px;text-indent:10px;height:30px;}
+.filter_modify_mnu .mnu_li_s{float:left;text-align:center;background-color:#f1f1f1;border:solid #bebebe;border-width:0 1px 0 0;width:160px;}
+.filter_modify_mnu .hotel_no{float:left;text-align:left;width:500px;font-size:16px;text-indent:10px;}
+.filter_modify_mnu .hotel_no img{position:absolute;margin:-6px 0 5px 25px; z-index: 5;}
+.filter_modify_mnu .close_tab{float:right;font-size:11px;color:#444444;cursor:pointer;}
+.filter_modify_hotels_box{border:solid #bebebe;border-width:0 1px 1px 1px;padding:10px;}
+.filter_modify_hotels_box .label{line-height:25px;}
+
+#az_amenities_start{text-indent:3px;line-height:20px;}
+.az_amenities_start_box{height:157px;overflow:auto;}
+.az_amenity_td{padding-left:6px;}
+
+.hotel_result_box{margin-top:5px;}
+.hotel_result_box .name_h1{font-size:14px;padding-left:10px;line-height:20px;font-weight:normal;}
+.hotel_star{display:block;background:url(../images/hotel_star.png) center no-repeat;font-size:17px;font-weight:bold;text-align:center;width:50px;height:45px;line-height:47px;margin:2px 0;}
+.hotel_result_box .hotel_promo_img{position:absolute;margin:40px 0 0 -10px;}
+.hotel_result_box .hotel_img{display:block;width:217px;height:172px;background:url(../images/img-not-found.gif) no-repeat center;}
+.hotel_result_box .hotel_img img{width:215px;height:170px;margin-top:1px;}
+
+.hotel_search_mnu{background-color:#f1f1f1;height:35px;}
+.hotel_search_mnu .mnu_li{float:left;width:105px;border:solid #bebebe;border-width:0 1px 1px 0;line-height:35px;text-align:center;}
+.hotel_search_mnu .mnu_li:hover{background-color:#e1e1e1;cursor:pointer;}
+.hotel_search_mnu .mnu_li_s{float:left;width:105px;border:solid #bebebe;border-width:0 1px 0 0;line-height:35px;text-align:center;background-color:#ffffff;}
+.hotel_search_mnu .btn_li{float:right;padding:5px 20px 0 0;border:solid #bebebe;border-width:0 0 1px 0;height:30px;width:201px;text-align:right;background-color:#ffffff;}
+.hotel_search_tbl{margin-bottom:10px;}
+
+.starting_price{background-color:#f1f1f1;width:135px;text-align:center;margin:10px 10px 0 0;border:1px solid #bebebe;line-height:22px;}
+
+.hotel_name_h2{font-size:14px;line-height:20px;padding:0 10px;font-weight:normal;text-align:left;}
+.hotel_deal_tbl{margin:7px 0;margin-right:5px;}
+.hotel_info_p{padding:0 10px;text-align:justify;}
+
+.room_description_s{background:url(../images/room_description_s.gif) no-repeat center;cursor:pointer;}
+.room_description_h{background:url(../images/room_description_h.gif) no-repeat center;cursor:pointer;}
+
+#amenities ul{float:left;width:170px;text-align:left;}
+#amenities ul li{list-style:circle;list-style-position:outside;margin-left:15px;}
+.hotel_thumb_box{height:310px;width:171px;padding:5px 0 5px 5px;overflow:auto;}
+.hotel_thumb_box img{height:100px;width:150px;margin-bottom:5px;}
+.hotel_big img{max-height:322px;max-width:523px;border:0;}
+.map_box{width:740px;}
+.hotel_detail_tbl table{margin-bottom:10px;}
+.hotel_detail_tbl h2{font-size:14px;line-height:30px;padding:0 10px;}
+.hotel_detail_tbl h1{font-size:14px;line-height:30px;padding:0 10px;margin:0 7px;text-align:center;border:1px solid #bebebe;background-color:#f1f1f1;}
+
+.hotel_note{padding:5px;font-size:12px;color:#777777;line-height:17px;background-color:#f9f9f9;padding-bottom:15px;}
+.hotel_note ul{margin:5px 0;}
+.hotel_note ul li{list-style:circle;list-style-position:outside;margin-left:20px;line-height:17px;}
+
+.hotel_detail_sort_opts{margin-top:10px;}
+.hotel_detail_sort_opts table{border:1px solid #bebebe;line-height:30px;margin-bottom:5px;}
+.hotel_detail_sort_opts table td{padding:0 0 0 5px;color:#444444;}
+.strong_sorted_toggle{background:#f1f1f1 url(../images/arow_black_top.png) 165px no-repeat;color:#000000;}
+.hotel_detail_sort_opts table strong{cursor:pointer;display:block;border-right:1px solid #bebebe;}
+.hotel_detail_sort_opts table .strong_sorted{background:#f1f1f1 url(../images/arow_black_btm.png) 165px no-repeat;color:#000000;}
+.hotel_detail_sort_opts table .strong_sorted_toggle{background:#f1f1f1 url(../images/arow_black_top.png) 165px no-repeat;color:#000000;}
+
+.deal_info_box{border:solid #bebebe;border-width:1px 0;line-height:15px;font-size:12px;padding:0 5px;background-color:#f1f1f1;}
+.deal_info_box_inner{margin:5px 0 0 0;}
+
+/* Hotel Search */
+
+/*Promo Page*/
+
+.offerlist_promo_page{padding:5px;background-color:#e1e1e1;margin:0 6px;}
+.offerlist_promo_page strong{line-height:30px;color:#000000;font-size:14px;}
+.offerlist_promo_page a{font-size:11px;color:#000000;text-decoration:none;line-height:18px;display:block;padding:5px;border-bottom:1px solid #bebebe;text-align:left;background-color:#ffffff;}
+.offerlist_promo_page a:hover{color:#ff5a00;text-decoration:underline;}
+
+.promo_page_str{background-image:url(../images/promo_list_str_bg.gif);background-repeat:no-repeat;width:77px;padding:0;margin:0;height:5px;line-height:2px;}
+
+#promo_page_str-0{background-position:-77px center;}
+#promo_page_str-1{background-position:-65px center;}
+#promo_page_str-2{background-position:-55px center;}
+#promo_page_str-3{background-position:-45px center;}
+#promo_page_str-4{background-position:-35px center;}
+#promo_page_str-5{background-position:-23px center;}
+#promo_page_str-6{background-position:-13px center;}
+#promo_page_str-7{background-position:center center;}
+#promo_page_str-0-5{background-position:-71px center;}
+#promo_page_str-1-5{background-position:-6px center;}
+#promo_page_str-2-5{background-position:-49px center;}
+#promo_page_str-3-5{background-position:-38px center;}
+#promo_page_str-4-5{background-position:-27px center;}
+#promo_page_str-5-5{background-position:-16px center;}
+#promo_page_str-6-5{background-position:-5px center;}
+
+.promo_page_search_box{padding:5px 0;}
+
+/*Promo Page*/
+
+/* city specific hotel */
+.city_specific_result_box{float:left;border:0px solid red;width:648px;}
+.city_specific_info_box{float:right;border:1px solid #bebebe;width:344px;margin-left:6px;}
+.city_specific_hotel_search_box{line-height:20px;}
+.city_specific_info_box .city_map{width:325px;height:250px;padding:10px;}
+.city_specific_info_box .city_info{text-align:justify;line-height:17px;font-size:12px;}
+.city_specific_info_box .city_info p{padding:5px 10px;}
+.city_specific_info_box .city_info em{display:block;text-align:left;line-height:30px;font-size:16px;background-color:#f1f1f1;text-indent:10px;font-style:normal;}
+.city_specific_info_box .city_weather{line-height:20px;padding:5px;border-top:1px solid #bebebe;font-size:14px;}
+.city_specific_info_box .city_weather h2{font-weight:normal;line-height:25px;font-size:16px;}
+.city_specific_hotel_pages{height:30px;background-color:#f1f1f1;border-top:1px solid #bebebe;}
+.city_specific_info_box .other_cities{padding:5px;border-bottom:1px solid #bebebe;}
+.city_specific_info_box .other_cities h1{line-height:30px;background-color:#f1f1f1;padding:0 5px;font-weight:normal;height:30px;}
+.city_specific_info_box .other_cities a{line-height:18px;display:inline;padding:0 3px;font-size:12px;color:#ff5a00;}
+.city_specific_info_box .other_cities a:hover{color:#a80800;}
+/* city specific hotel */
+
+/*Flight Plus Hotel*/
+
+.plus_hotel_mainbox{border:1px solid #F29E32;margin:0 0 10px 0;}
+.plus_hotel_title{font-size:16px;color:#000000;line-height:38px;border-bottom:1px solid #bebebe;height:39px;padding:0 0 0 10px;background:#f1f1f1;}
+.remove_btn{display:block;padding-right:5px;background:url(../images/circlearow_gray_remove.png) center right no-repeat;font-size:12px;color:#777777;width:60px;cursor:pointer;text-align:left;margin-right:10px;}
+.plus_hotel_list{border-top:0px solid #bebebe;margin:0px;padding:0px;line-height:20px;color:#000000;}
+.plus_hotel_list table{margin:8px 0;border:solid #bebebe;border-width:1px 0 1px 0;}
+
+/* New Added For Mega Offer 14-mar-13*/
+
+.plus_hotel_list table table{margin:5px 0;border-width:0;}
+.mega_offer{border:solid #c9c9c9;border-width:1px 0;background-color:#99e5f5;font-family:Arial, Helvetica, sans-serif;color:#505050;line-height:20px;}
+
+/* New Added For Mega Offer*/
+
+.plus_hotel_thumb{display:block;width:100px;height:95px;background:url(../images/img-not-found-small.gif) no-repeat center;}
+.plus_hotel_thumb img{margin:8px 10px 5px 10px;}
+.plus_hotel_detail{}
+.plus_hotel_detail table{border:1px solid #bebebe;line-height:40px;}
+.plus_hotel_detail table td{text-indent:10px;color:#444444;}
+.plus_hotel_detail table strong{background:#e1e1e1 url(../images/arow_gray_right.png) 135px center no-repeat;display:block;cursor:pointer;display:block;border-right:1px solid #bebebe;}
+.plus_hotel_detail table strong:hover{background:#d1d1d1 url(../images/arow_gray_right.png) 135px center no-repeat;display:block;cursor:pointer;display:block;border-right:1px solid #bebebe;}
+
+.plus_hotel_pop_box{width:1004px;padding:5px 10px 0 10px;margin:370px 440px;background-color:#ffffff;z-index:2;position:absolute;}
+.plus_hotel_mask{background:#000000;width:1920px;height:750px;padding-top:300px;opacity:0.6;position:absolute;z-index:1;}
+
+/*Flight Plus Hotel*/
+
+/*SEO Pages*/
+
+.seo_page_left{margin-top:10px;}
+.seo_page_right{width:498px;}
+.seo_page_h1{font-size:14px;background:#e1e1e1;font-weight:normal;padding:0 5px;line-height:28px;border:1px solid #bebebe;}
+.seo_page_content{font-size:12px;padding:5px 0 10px 0;}
+.seo_page_content a{color:#ff5a00;text-decoration:none;}
+.seo_page_content a:hover{color:#777777;text-decoration:underline;}
+.seo_page_content td{border-bottom:1px solid #bebebe;padding:0 5px;}
+.seo_content img{margin-bottom:10px;}
+.seo_fb_recmbox{font-size:12px;margin-bottom:10px;}
+.seo_page_banner_box{margin-bottom:10px;}
+.seo_search_box_h1{line-height:28px;background:#e1e1e1;border:1px solid #bebebe;margin-bottom:5px;font-weight:normal;font-size:14px;padding:0 5px;}
+.seo_left_links{line-height:20px;}
+.seo_left_links h1{line-height:28px;background:#e1e1e1;border:1px solid #bebebe;margin:10px 0 0 0;font-weight:normal;font-size:14px;padding:0 5px;}
+.seo_left_links a{padding:0 5px;font-size:12px;color:#000000;}
+.seo_left_links a:hover{color:#777777;}
+
+/*SEO Pages*/
+
+/* Site Map*/
+
+.site_map{border:1px solid #bebebe;color:#000000;padding-top:5px;}
+.site_map hr{padding:0 0 5px 0;margin:0;border-top:1px solid #bebebe;line-height:1px;height:1px;color:#000000;}
+.site_map span{font-size:14px;line-height:30px;padding:0 10px;margin:0 5px 5px 5px;color:inherit;}
+.site_map a{text-decoration:none;font-size:14px;line-height:30px;padding:0 10px;margin:0 5px 5px 5px;color:#000000;}
+.site_map a:hover{color:#ff5a00;text-decoration:underline;}
+.site_map .heading{display:block;border:1px solid #e1e1e1;background:#f1f1f1;font-size:16px;font-weight:bold;color:#000000;}
+
+/* Site Map */
+
+/*contact us*/
+
+.contact_us_wrapper h3{height:33px;line-height:33px;border:1px solid #bebebe;background-color:#f1f1f1;padding:0 10px;font-size:14px;}
+
+
+.contact_us_l{float:left;width:680px;border-bottom:1px solid #bebebe;}
+.contact_map{padding:10px 5px;}
+.contact_us_l pre{margin:0;padding:10px;line-height:18px;}
+.contact_us_r{float:right;width:311px;border-bottom:1px solid #bebebe;}
+.contact_us_r .scroll_div{border:solid #bebebe;border-width:0 1px;padding:0 10px;height:396px;overflow:auto;}
+.contact_us_r pre{margin:0;padding:10px 0;line-height:16px;font-size:12px;}
+.contact_us_r pre strong{background-color:#f1f1f1;display:block;line-height:30px;}
+.contact_us_r p{line-height:18px;font-size:14px;padding:5px 10px;border:solid #bebebe;border-width:0 1px;}
+.contact_us_r p a{color:#a80800;text-decoration:none;}
+.contact_us_r p a:hover{color:#a80800;text-decoration:underline;}
+.contact_us_spacer{display:block;height:10px;line-height:10px;border-top:1px solid #bebebe;}
+.contact_us_line{display:block;height:4px;background-color:#bebebe;}
+
+/*contact us*/
+
+/*about us*/
+.about_us_l{float:left;width:741px;}
+.about_us_r{float:right;width:250px;}
+.about_us_r div{padding:5px 10px;margin:0 0 10px 0;background-color:#f1f1f1;border:1px solid #bebebe;text-align:center;}
+.about_us_r div p{text-align:justify;line-height:15px;font-size:12px;}
+.about_us_r div em{font-weight:bold;font-style:normal;display:block;line-height:25px;font-size:12px;color:#112a5c;}
+.about_us_r div h1{line-height:30px;color:#112a5c;font-size:14px;}
+
+/*.about_us_tbl td{text-align:justify;font-size:14px;padding:0 0 0 5px;}*/
+.about_us_tbl td h1{margin-top: 10px;}
+.about_us_tbl td{text-align:justify;font-size:14px;}
+.about_us_tbl ul{margin:10px 0;background-color:#f1f1f1;padding:5px;}
+.about_us_tbl ul li{list-style-position:outside;list-style-type:disc;margin-left:10px;line-height:21px;font-size:15px;}
+
+/*about us*/
+
+/* press room & testmonials */
+
+.proom_testmoni_l{border:1px solid #bebebe;width:250px;float:left;}
+.proom_testmoni_mnu li.img{text-align:center;border:0px;}
+.proom_testmoni_mnu li.img:hover{text-align:center;border:0px;background:#ffffff url() center;cursor:default;}
+.proom_testmoni_mnu li.img img{vertical-align:middle;cursor:pointer;}
+.proom_testmoni_mnu li img{margin:2px 5px 3px 0;vertical-align:middle;}
+.proom_testmoni_mnu li{font-size:16px;list-style:none;border:1px solid #bebebe;padding:5px;margin:5px;}
+.proom_testmoni_mnu li:hover{background:#f1f1f1 url(../images/arow_black_next.png) 225px center no-repeat;cursor:pointer;}
+.proom_testmoni_mnu .li_sle{font-size:16px;list-style:none;border:1px solid #bebebe;padding:5px;margin:5px;background:#e1e1e1 url(../images/arow_black_next.png) 225px center no-repeat;}
+.proom_testmoni_mnu .li_sle:hover{font-size:16px;list-style:none;border:1px solid #bebebe;padding:5px;margin:5px;background:#e1e1e1 url(../images/arow_black_next.png) 225px center no-repeat;cursor:default;}
+.proom_testmoni_r{border:1px solid #bebebe;width:740px;float:right;padding-bottom:5px;}
+.proom_testmoni_title{font-size:14px;line-height:17px;padding:0 10px 5px 10px;}
+.proom_testmoni_title strong{display:block;line-height:30px;font-size:14px;}
+.proom_testmoni_content{font-size:14px;line-height:17px;padding:0 5px;}
+.testmoni_form{padding:10px;font-size:12px;line-height:17px;border-top:1px solid #bebebe;margin-top:5px;}
+.testmoni_form label{line-height:23px;font-weight:bold;}
+.testmoni_form .textarea{width:230px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32;margin:0;padding:5px;font-size:12px;}
+.testmoni_form .input_m{width:210px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.testmoni_form .input_s{width:147px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+.testmoni_box .content_title{line-height:30px;font-size:14px;border:solid #bebebe;border-width:1px;margin:5px 0 0 0;padding:0 10px;background-color:#f1f1f1;}
+.testmoni_box p{padding:5px 10px 10px 10px;font-size:12px;line-height:17px;text-align:justify;border:solid #bebebe;border-width:0 1px 1px 1px;min-height:95px;}
+.testmoni_box p img{margin:5px 0 5px 10px;height:90px;}
+
+.tv_ad_box{border:1px solid #bebebe;margin-top:5px;}
+.tvad_video{width:493px;height:363px;padding:5px;}
+.tvad_thm_box{width:235px;height:360px;overflow:auto;}
+.tvad_thm_box table img{margin:3px 0;}
+.online_coverage a:hover{color:#a80800;}
+
+.press_releases_ul{padding:5px 0 0 18px;}
+.press_releases_ul .pr_li{float:left;margin:0 18px 18px 0;border:1px solid #bebebe;line-height:18px;height:128px;width:158px;}
+.press_releases_ul .pr_li img{margin:4px;border:1px solid #bebebe;width:148px;height:90px;}
+.press_releases_ul .pr_li a{display:block;background:#f1f1f1 url(../images/arow_gray_right.png) 145px center no-repeat;border:solid #bebebe;border-width:1px 0;font-size:14px;line-height:20px;;height:20px;text-align:right;padding:0 20px 0 0;text-decoration:none;color:#000000;}
+.press_releases_ul .pr_li a:hover{background:#e1e1e1 url(../images/arow_gray_right.png) 145px center no-repeat;color:#a80800;}
+
+
+.proom_testmoni_r h1{background-color:#112A5C;color:#ffffff;padding:0 10px;line-height:30px;}
+.proom_testmoni_r img{border:0px;}
+.proom_testmoni_r div ol{padding:10px;margin:0;font-size:14px;line-height:22px;border-bottom:1px solid #bebebe;}
+.proom_testmoni_r div ol li{margin:0 0 0 25px;}
+
+/* press room & testmonials */
+
+/* Mice Grouptravel */
+
+.mice_grouptravel_popup_box{width:535px;background-color:#ffffff;border:2px solid #F29E32;padding:10px 0;}
+.mice_grouptravel_popup_box label{line-height:25px;}
+.call_box{border:1px solid #bebebe;background-color:#f1f1f1;margin:5px 30px;padding:5px;}
+.mice_grouptravel_box{line-height:20px;}
+.customer_quote{display:block;font-style:italic;color:#666666;margin:5px 25px;border:1px solid #bebebe;padding:10px;}
+.customer_details{display:block;text-align:right;padding-right:15px;}
+.mice_grouptravel_box ul{margin:10px 10px 0 10px;color:#112a5c;}
+.mice_grouptravel_box ul li{list-style:disc;list-style-position:outside;margin-left:15px;line-height:20px;}
+.mice_grouptravel_box h1{background-color:#112a5c;font-size:19px;line-height:40px;padding:0 10px;text-align:center;color:#ffffff;}
+.mice_grouptravel_box p{padding:10px;text-align:justify;font-size:14px;}
+.ul_head{padding:0 10px;color:#112a5c;}
+
+/* Mice Grouptravel */
+
+/* tnc_box */
+
+.tnc_box{text-align:justify;}
+.tnc_box a{text-decoration:none;color:#000000;}
+.tnc_box a:hover{text-decoration:underline;color:#ff5a00;}
+.tnc_box h2{line-height:30px;background-color:#e1e1e1;font-size:16px;text-indent:10px;margin-bottom:5px;}
+.tnc_box h3{line-height:25px;background-color:#f1f1f1;font-size:14px;text-indent:10px;margin-bottom:5px;}
+.tnc_box p{line-height:16px;font-size:12px;padding:0 10px;}
+.tnc_box ul{margin:0 10px;}
+.tnc_box ul li{list-style:disc;list-style-position:outside;padding:0 0 5px 5px;margin:0 0 0 15px;font-size:12px;line-height:18px;}
+.tnc_box ol{margin:10px;}
+.tnc_box ol li{list-style:decimal;list-style-position:outside;padding:0 0 5px 5px;margin:3px 0 3px 15px;font-size:13px;line-height:18px;}
+.tnc_box ol li strong{color:#112a5c;}
+.tnc_box #backto_top a{text-decoration:none;font-size:12px;}
+
+/* tnc_box */
+
+/* Footer */
+
+/*chrome_message*/
+
+.chrome_message{border:1px solid #e0af6c;line-height:25px;background:#ffeed7;width:984px;margin:-10px 0 5px 0;text-align:center;font-size:13px;}
+.close_appmsg{background:url(../images/circlearow_black_remove.png) 7px 5px no-repeat;cursor:pointer;float:right;width:30px;}
+.chrome_message a{color:#000000;font-weight:bold;}
+.chrome_message a:hover{color:#a80800;}
+
+/*chrome_message*/
+
+/* common hover popup */
+
+.az_comn_hovr_box
+{
+	background:url(../new_img/az_comn_hovr_arrow.png) no-repeat top right;
+}
+
+.az_comn_hovr_cont
+{
+	margin-left:19px;
+	background-color:#f1f1f1;
+	color:#174ca1;
+}
+
+.az_comn_hovr_cont strong
+{
+	display:block;
+	line-height:23px;
+	border:solid #bebebe;
+	border-width:1px 0 1px 1px;
+	padding-left:5px;
+	color:#000000;
+	font-family:Helvetica,Arial,sans-serif;
+	font-size:12px;
+}
+
+.az_comn_hovr_bdr
+{
+	border:solid #bebebe;
+	border-width:0 1px 1px 1px;
+	line-height:18px;
+	padding:5px;
+}
+
+.az_comn_hovr_bdr_top
+{
+	border-top:1px solid #bebebe;
+}
+
+.az_comn_hovr_cont table td
+{
+	padding:0 5px;
+	text-align:left;
+}
+
+/* common hover popup */
+
+.placeholder{color:#aaa;}
+
+
+.progress_hotel_box{font-size:12px;}
+.progress_hotel_box a{font-weight:bold;color:#a80800;text-decoration:none;}
+.progress_hotel_box a:hover{font-weight:bold;color:#a80800;text-decoration:underline;}
+
+
+#search_pro{border:solid #004aad;border-width:1px 3px 3px 1px;}
+#search_pro .heading{font-size:14px;font-weight:bold;color:#112a5c;background-color:#cfd4de;line-height:22px;}
+#search_pro	.hotel{background-color:#fff2da;font-weight:bold;border:solid #004aad;border-width:2px 0px 0px 0px;line-height:22px;}
+#search_pro td{border:solid #bfbfbf; border-width:0px 0px 1px 0px;}
+
+.seo_index_page{width:497px;}
+.seo_index_page h1{border:1px solid #bebebe;line-height:20px;background:#e1e1e1;font-size:16px;padding:4px 10px;font-weight:normal;}
+.seo_index{padding:5px 0;border-bottom:0px solid #bebebe;}
+.seo_index .index_char{display:block;width:25px;height:25px;line-height:25px;font-size:16px;text-align:center;float:left;margin:5px;border:1px solid #bebebe;}
+.seo_index .index_char:hover{background:#e1e1e1;cursor:pointer;border:1px solid #933;}
+.seo_index .sel{background:#F29E32;border:1px solid #933;}
+
+.seo_rout_list{padding:5px 10px 5px 10px;}
+.seo_rout_list a{display:block;font-size:14px;text-decoration:none;line-height:20px;margin:2px 0;border:1px solid #ffffff;color:#000000;}
+.seo_rout_list a:hover{line-height:20px;background:#f1f1f1;border:1px solid #e1e1e1;color:#a80800;}
+
+
+/*myaccount loading image class*/
+.popup_contact_padding {padding-top: 155px;}
+/*myaccount loading image class*/
+
+
+/*support form*/
+
+.support_form{}
+.support_form label{line-height:25px;padding-left:3px;font-weight:bold;}
+.support_form .select_field_support{width:391px;border-radius:5px; background-color:#FFFFFF;border:1px solid #f29e32;padding:3px;line-height:26px;height:30px;}
+.textarea_common{width:376px; border-radius:5px; background-color:#FFFFFF; border:1px solid #f29e32;margin:0;padding:0 5px;font-size:12px;}
+
+/*support form*/
+
+/* jQuery css */
+
+.pr_mask{position:absolute;left:0;top:0;z-index:9000;background-color:#000;display:none;}
+#imgdiv{border:1px solid #000000;padding:10px;line-height:8px;position:absolute;z-index:9999;display:none;color:#000000;background-color:#f1f1f1;}
+#imgdiv .pr_close{display:block;line-height:30px;text-align:right;text-decoration:none;font-weight:bold;font-style:italic;color:#000000;}
+
+#mice_pop{padding:10px;position:absolute;z-index:9999;display:none;}
+#mice_pop .close_x{display:block;text-align:right;margin-right:-15px;margin-bottom:-15px;}
+
+#mask{position:absolute;left:0;top:0;z-index:9000;background-color:#000;display:none;}
+#sign_in_up_pop .window{position:absolute;display:none;z-index:9999;}
+#sign_in_up_pop .window .close{margin:-15px -15px 0 0;cursor:pointer;}
+#sign_in_up_pop label{line-height:20px;}
+#sign_in_up_pop .input_l{width:302px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+#sign_in_up_pop .input_m{width:210px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0px 22px 0px 8px;line-height:26px;height:28px;}
+#sign_in_up_pop .input_s{width:70px;border-radius:5px;background-color:#FFFFFF;border:1px solid #f29e32;padding:0 0 0 8px;line-height:26px;height:28px;}
+#signup_box{border:2px solid #f29e32;width:750px;height:320px;background-color:#ffffff;}
+#login_box{border:2px solid #f29e32;width:600px;height:250px;background-color:#ffffff;}
+#hotelPopup{border:2px solid #f29e32;width:350px;height:260px;background-color:#ffffff;}
+#sign_in_up_pop a{text-decoration:none;color:#777777;font-size:12px;}
+#sign_in_up_pop a:hover{text-decoration:none;color:#ff5a00;font-size:12px;}
+.login_title{display:block;line-height:40px;background-color:#e1e1e1;padding:0 10px;font-size:12px;border-bottom:1px solid #bebebe;}
+.hotel_popup_title{display:block;line-height:40px;background-color:#e1e1e1;padding:0 10px;font-size:15px;border-bottom:1px solid #bebebe;color:#a80800;}
+/* jQuery css */
+
+.number_of_bus{background-color:#112A5C;color:#ffffff;display:inline-block;font-size:16px;line-height:25px;margin-bottom:3px;padding:0 5px;border-radius:15px;}
+.search_result_wrapper_bus{border:1px solid #f29e32;width:787px;float:right;margin-top:10px;}
+.filter_search_bus{float:left;border:1px solid #f29e32;width:203px;margin-top:10px;}
+.bus_search{border-bottom:1px solid #bebebe;}
+.bus_search td{line-height:20px;padding:0 5px;}
+.bus_search td a{text-decoration:none;font-size:12px;color:#666666;}
+.select_field_bus{width:183px;border-radius:5px; background-color:#FFFFFF;border:1px solid #f29e32;padding:3px;line-height:26px;height:30px;}
+.select_field_bus_l{width:400px;border-radius:5px; background-color:#FFFFFF;border:1px solid #f29e32;padding:3px;line-height:26px;height:30px;}
+.bus_bdr{border:1px solid #bebebe;}
+
+
+/* imagica_home START */
+.imagica_content{border:0px solid #F29E32;padding:0px;}
+.all_info_imagica{border:0px solid #F29E32;padding:0px;}
+
+#imagica_home{margin-top:10px;}
+#imagica_home .page_title{background-color:#112a5c;color:#ffffff;height:31px;line-height:30px;padding:0;font-size:14px;}
+#imagica_home .page_title .tab_sel{border:0px solid red;display:inline-block;line-height:31px;background-color:#F29E32;padding:0 15px;color:#000000;font-weight:bold;min-width:175px;text-align:center;text-decoration:none;}
+#imagica_home .page_title .tab_dsel{border:0px solid red;display:inline-block;line-height:29px;border-right:0px solid #ffffff;padding:0 15px;text-align:center;text-decoration:none;}
+#imagica_home .page_title span select{margin-top:2px;padding:3px;line-height:25px;border:1px solid #516ca3;border-radius:5px;background-color:#284681;color:#ffffff;}
+#imagica_home .info_line{border-top:1px solid #e1e1e1;line-height:18px;padding:5px 0;margin-top:5px;display:block;bottom:0;}
+#imagica_home .iamgica_packages_form select, input[type=text],img{margin-bottom:5px;vertical-align: middle;cursor: pointer;}
+
+#iamgica_packages table{border:2px solid #bebebe;margin-bottom:5px;}
+#iamgica_packages table .img{width:175px;height:auto;}
+#iamgica_packages table table{border:0px solid #bebebe;}
+
+.side_menu #nav{width:250px;border:solid #bebebe;border-width:0 0px;}
+.side_menu #nav li{margin-bottom:0px;}
+.side_menu #nav li a{display:block;padding:0 5px;line-height:32px;background:#f60005;text-decoration:none;color:#ffffff;border-bottom:1px solid #E40005;border-top:1px solid #FF585B;font-weight:bold;cursor:pointer;}
+.side_menu #nav li a:hover, #nav li a.active{background:#e70005;color:#fff;}
+.side_menu #nav li ul li{margin-bottom:0;}
+.side_menu #nav li ul li a{padding:0 5px;line-height:28px;background:#e70005;border:solid #fa3b3e;border-width:0 0 1px 0;font-weight:normal;font-weight:bold;color:#ffffff;}
+.side_menu #nav li ul li a:hover{background:#f60005;color:#ffffff;}
+.side_menu #nav li ul li a.active_sub{background:#f60005 url(../images/arow_white_next.png) no-repeat 95% center;color:#ffffff;font-weight:bold;}
+
+.side_menu_aqua #nav{width:250px;border:solid #bebebe;border-width:0 0px;}
+.side_menu_aqua #nav li{margin-bottom:0px;}
+.side_menu_aqua #nav li a{display:block;padding:0 5px;line-height:32px;background:#F7D100;text-decoration:none;color:#003BA3;border-bottom:1px solid #dcba00;border-top:1px solid #fffbb8;font-weight:bold;cursor:pointer;}
+.side_menu_aqua #nav li a:hover{background:#FFE348;color:#003BA3;}
+.side_menu_aqua #nav li a.active{background:#FFE348;color:#003BA3;}
+.side_menu_aqua #nav li ul li{margin-bottom:0;}
+.side_menu_aqua #nav li ul li a{padding:0 5px;line-height:28px;background:#FFEA75;border:solid #fffbb8;border-width:0 0 1px 0;font-weight:normal;font-weight:bold;color:#003BA3;}
+.side_menu_aqua #nav li ul li a:hover{background:#FFEA75;color:#003BA3;}
+.side_menu_aqua #nav li ul li a.active_sub{background:#ffea73 url(../images/arow_black_next.png) no-repeat 95% center;color:#003BA3;font-weight:bold;}
+
+.all_info_imagica .side_content{float:right;width:741px;border:1px solid #bebebe;font-size:12px;}
+.all_info_imagica .side_content h2{background:#112A5C;line-height:32px;color:#ffffff;font-weight:normal;font-size:14px;}
+.all_info_imagica .side_content h3{background:#F29E32;line-height:30px;text-indent:10px;font-weight:bold;font-size:14px;}
+.all_info_imagica .side_content h4{background:#e1e1e1;line-height:30px;text-indent:10px;font-weight:bold;font-size:12px;margin:0 10px;}
+.all_info_imagica .side_content h5{line-height:25px;text-indent:10px;font-weight:bold;font-size:12px;margin:0 10px;border-bottom:1px solid #e1e1e1;}
+.all_info_imagica .side_content p{padding:10px;line-height:18px;}
+.all_info_imagica .side_menu{float:left;font-size:12px;line-height:30px;width:175px;}
+.all_info_imagica .side_menu_aqua{float:left;font-size:12px;line-height:30px;width:175px;}
+
+.all_info_imagica .side_content ol{padding:5px 0 0 10px;margin:0 0 5px 0;}
+.all_info_imagica .side_content ol li{padding:2px 10px;margin-left:20px;list-style-position:outside;list-style:decimal;line-height:20px;}
+
+.all_info_imagica .side_content img{height:350px;width:auto;border:1px solid #c7c7c7;}
+
+.all_info_imagica .side_content #entertainment img{width:720px;height:auto;}
+.all_info_imagica .side_content #visitor_info img{width:720px;height:425px;}
+
+.imagica_data_list{padding:0 10px;}
+.imagica_data_list dt{font-weight:bold;color:#112a5c;line-height:20px;margin-top:5px;}
+.imagica_data_list dd{line-height:20px;margin-bottom:10px;border-bottom:1px solid #e1e1e1;}
+
+
+/* imagica_home END */
+
+.login-card {
+	background-color: #fff;
+	border-radius: 8px;
+	margin-top: 20px;
+	margin-bottom: 77px;
+	padding: 20px;
+	-webkit-box-shadow: 0px 0px 3px 0px rgba(163,163,163,1);
+	-moz-box-shadow: 0px 0px 3px 0px rgba(163,163,163,1);
+	box-shadow: 0px 0px 3px 0px rgba(163,163,163,1);
+}
+
+
+/***Rupee Font Start**/
+@font-face{font-family: 'WebRupee';src: url('WebRupee.V2.0.eot');src: local('WebRupee'), url('WebRupee.V2.0.ttf') format('truetype'),  url('WebRupee.V2.0.woff') format('woff'), url('WebRupee.V2.0.svg') format('svg'); font-weight:normal; font-style:normal;}
+.WebRupee {font-family:'WebRupee';}
+
+/***Rupee Font End**/

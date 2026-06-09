@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Travlogy Galilio International Web Service</comment>
+
+
+<entry key="port">9991</entry>
+
+<entry key="domavailurl">/DomFlightAvalability</entry>
+
+<entry key="domavailshorturl">/FlightShortAvalability</entry>
+<entry key="dompriceshorturl">/FlightShortPricing</entry>
+<entry key="fareruleshorturl">/FlightShortFareRule</entry>
+<entry key="dombookingshorturl">/FlightShortBooking</entry>
+
+<entry key="flightTravelerDOBurl">/FlightTravelerDOB</entry>
+
+
+
+<entry key="getavailpriceshorturl">/GetFlightAvailPriceResponse</entry>
+
+
+
+<entry key="dompriceurl">/DomFlightPricing</entry>
+<entry key="fareruleurl">/DomFlightFareRuleProcess</entry>
+
+<entry key="additionalserviceurl">/GetAdditionalServices</entry>
+
+<entry key="domavailajaxurl">/DomFlightAjaxAvalability</entry>
+<entry key="domavailajaxrespurl">/DomFlightAjaxAvalabilityResponse</entry>
+
+
+<entry key="pnrstatusurl">/PnrStatus</entry>
+
+
+<!--  International -->
+<entry key="availurl">/Avalability</entry>
+<entry key="multiavailurl">/MultiCityAvalability</entry>
+<entry key="reprice">/RePrice</entry>
+<entry key="intfareruleurl">/IntFlightFareRuleProcess</entry>
+
+<!--  International -->
+
+
+<!-- BUS -->
+<entry key="getBusCityList">/GetBusCityList</entry>
+
+<entry key="busCityList">/busCityList</entry>
+
+<entry key="busSearch">/busSearch</entry>
+<entry key="busSeatLayout">/busSeatLayout</entry>
+<entry key="busBoardingDetails">/busBoardingDetails</entry>
+<entry key="busBlock">/busBlock</entry>
+<entry key="busBook">/busBook</entry>
+<entry key="busBookingDetails">/busBookingDetails</entry>
+<entry key="busCancel">/busCancel</entry>
+
+
+
+
+
+<!-- BUS -->
+
+<!-- Insurance -->
+<entry key="searchInsurance">/searchInsurance</entry>
+<entry key="saveSearchInsurance">/saveSearchInsurance</entry>
+
+<entry key="createInsuranceTxn">/createInsuranceTxn</entry>
+<entry key="getPolicyDetails">/insurancePolicyDetails</entry>
+<entry key="policyCancellation">/insuranceCancellation</entry>
+
+
+<!-- Insurance -->
+
+
+
+<!--  Hotel -->
+<entry key="searchHotel">/hotelAvalability</entry>
+<entry key="roomDetails">/hotelRoomDetails</entry>
+<entry key="hotelInfo">/hotelInfo</entry>
+<entry key="hotelCountryList">/hotelCountryList</entry>
+<entry key="hotelCityList">/hotelCityList</entry>
+<entry key="hotelBlock">/hotelBlock</entry>
+<entry key="hotelBook">/hotelBook</entry>
+<entry key="hotelGenVoucher">/hotelGenVoucher</entry>
+<entry key="hotelBookingDetails">/hotelBookingDetails</entry>
+
+<entry key="hotelCancellation">/hotelCancellation</entry>
+<entry key="hotelCancellationStatus">/hotelCancellationStatus</entry>
+
+
+
+
+<!--  Hotel -->
+
+
+<entry key="lcccarriers">G8,SG,6E,IX,G9,AK,FZ,TR,TZ</entry>
+
+<entry key="webservice">galileo</entry>
+<entry key="webservice_psa">galileo</entry>
+<entry key="webservice_wl">galileo</entry>
+
+<entry key="serviceTax">0</entry>
+
+
+<entry key="fetchavailability">select * from `air_avail_cache` where origin=? and destination=? and travel_date = ?  and currency_code=? and webservices =?  and sessionid =? and return_date=?</entry>
+<entry key="insertavailability">insert into availrequest_web (session_id,req_obj,webservices,query_date) values (?,?,?,now())</entry>
+<entry key="availrequest_webconnecthit">insert into `availrequest_webconnect` (Origin,Destination,depart_date,return_date,trip,query_date,requested_ipaddress,client_id,client_password,client_type,REQ_OBJ,error_desc) values (?,?,?,?,?,now(),?,?,?,?,?,?)</entry>
+
+
+<entry key="Globals.BalanceRequestURL">http://localhost:8080/psa_web_payment/GetPsaBalance</entry>
+<entry key="Globals.ChargePSA.Negative.Balance.Actual_value">0</entry>
+<entry key="Globals.ChargePSA.Negative.Balance.Percentage_value">0</entry>
+
+
+<entry key="OtherRuleText">All bookings done are subject to the cancellation penalty levied by the respective airline.In addition to the airline's cancellation penalty,  we charge a service fee of Rs. 350 per passenger for every cancellation.|Date Change Penalty: In addition to the airline's date change penalty, we charge a service fee of Rs. 400 per passenger for any date changes.|</entry>
+<entry key="OtherRulePSAText">Cancellation Penalty: All bookings done are subject to the cancellation penalty levied by the respective airline.In addition to the airline's cancellation penalty, we charge a service fee of Rs. 200 per passenger for all cancellations.|Date Change Penalty: In addition to the airline's date change penalty, we charge a service fee of Rs. 250 per passenger for any date changes.|</entry>
+<entry key="OtherRuleTextDOM">Cancellation Penalty: All bookings done are subject to cancellation penalty levied by the airlines.|In addition to the airlines cancellation penalty, we charge a service fee of Rs. 500 per passenger for all cancellations.|Date Change Penalty: In addition to the airlines date change penalty, we charge a service fee of Rs. 250 per passenger.|</entry>
+<entry key="OtherRulePSATextDOM">Cancellation Penalty: All bookings done are subject to cancellation penalty levied by the airlines.|In addition to the airlines cancellation penalty, we charge a service fee of Rs. 250 per passenger for all cancellations.|Date Change Penalty: In addition to the airlines date change penalty, we charge a service fee of Rs. 250 per passenger.|</entry>
+
+
+<entry key="octaxTax">5871:1.5:P,81164:1:P</entry>
+
+
+</properties>
+

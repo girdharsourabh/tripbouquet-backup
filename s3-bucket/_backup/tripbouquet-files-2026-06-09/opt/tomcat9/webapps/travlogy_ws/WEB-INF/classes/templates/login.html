@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="utf-8">
+		<title>Gostree</title>
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+		<style type="text/css">
+			body {
+				padding-top: 40px;
+				padding-bottom: 40px;
+				background-color: #fff;
+			}
+			
+			.form-signin {
+				max-width: 380px;
+				padding: 15px;
+				margin: 0 auto;
+			}
+			
+			.form-signin .form-signin-heading, .form-signin .checkbox {
+				margin-bottom: 10px;
+			}
+			
+			.form-signin .checkbox {
+				font-weight: normal;
+			}
+			
+			.form-signin .form-control {
+				position: relative;
+				height: auto;
+				-webkit-box-sizing: border-box;
+				-moz-box-sizing: border-box;
+				box-sizing: border-box;
+				padding: 10px;
+				font-size: 16px;
+			}
+			
+			.form-signin .form-control:focus {
+				z-index: 2;
+			}
+			
+			.form-signin input {
+				margin-top: 10px;
+				border-bottom-right-radius: 0;
+				border-bottom-left-radius: 0;
+			}
+			
+			.form-signin button {
+				margin-top: 10px;
+			}
+			
+			.has-error {
+				color: red
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="container" style="display: flex; flex-direction: column;">
+			<div class="row">
+				<div class="col-md-12" style="text-align: center;">
+					<img width="200" alt="" src="https://www.gostree.com/images/landingPage/Logo.jpg">
+				</div>
+			</div>
+			
+			
+			<div class="row" style="display:flex; justify-content:center">
+				<div class="col-md-6" style="border: 1px solid #08acc1; border-radius: 20px; padding: 50px; margin: 50px; text-align: center;">
+					<form class="form-signin" method="POST" th:action="@{/login-submit}" id="myform">
+						<h2 class="form-heading" style="color: #54595d; font-weight: 500; margin-bottom: 50px; text-decoration: underline;">IRCTC Payment</h2>
+	
+	
+						 <div class="form-group">
+							<span th:text="${message}"></span>
+							<input name="username" id="username" type="text" class="form-control" placeholder="Username" autofocus="true" />
+							<input name="password" id="password" type="password" class="form-control" placeholder="Password" />
+							
+							<input name="paxmobile" type="text" class="form-control" placeholder="Traveler Mobile Number" maxlength="10"/>
+							<input name="travelremark" type="text" class="form-control" placeholder="Travel Remarks" maxlength="50"/>
+							
+							<span class="has-error" th:text="${error}"></span>
+							<input type="hidden" th:field="*{userForm.encdata}" />
+							<input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}" />
+							
+							<button class="btn btn-lg btn-primary btn-block" type="submit" id="mySubmitButton" style="background: #03afc3">Pay Now</button>
+							
+							
+							<br/><br/>
+							
+							<div class="row" id="agent-balance" style="display:none;">
+								<div class="col-md-12" style="text-align: center;">
+									<h5 id="wallet-balance">Wallet Balance : </h5>
+								</div>
+							</div>
+							
+							<button class="btn btn-lg btn-primary btn-block" type="button"  onclick="showAgentBalance();" id="balanceButton" style="background: #03afc3">Get Balance</button>
+						</div>
+
+					</form>
+				</div>
+			</div>
+		</div>
+		<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+		<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+		<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+		
+		<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+		<script>	
+			$("#myform").submit(function( event ) {
+				$("#mySubmitButton").prop("disabled", true).addClass("disabled");
+			});
+			
+			function showAgentBalance(){
+			
+				var userName =$("#username").val();
+				var password =$("#password").val();
+			
+				var url = "/travlogy_ws/login-check-balance?userName="+userName+"&password="+password;
+				$.ajax({
+					url : url,
+					type: 'GET',
+					contentType: 'application/json',
+					success: function(result){
+						console.log(result);
+						if(result!="")
+						{
+							$("#wallet-balance").html(" Wallet Balance :" +result);
+							$("#agent-balance").show();
+						}else{
+							alert(" Invalid Credentials Entered !!! ");
+						}
+					},
+					error : function(jqxhr) {
+						console.log("error")
+					}
+				});
+			}
+			</script>
+
+	</body>
+</html>

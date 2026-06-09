@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration PUBLIC
+  "-//APACHE//DTD LOG4J 1.2//EN" "http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/xml/doc-files/log4j.dtd">
+
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
+<appender name="TBOAvailabilityProcess" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/tbo_avail_zil.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>	
+
+
+
+<appender name="TBOHotelProcess" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/tbo_hotel_bookings.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>	
+
+
+<appender name="TBOBusProcess" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/tbo_bus_bookings.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>	
+
+
+<appender name="TBOBookingProcess" class="org.apache.log4j.DailyRollingFileAppender">
+  <param name="File" value="/travlogy/logs/tbo_book_zil.log"/>
+  <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>	
+
+
+
+<appender name="temp" class="org.apache.log4j.ConsoleAppender">
+  <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d{DATE} [%-5p] %c {%F:%L} - %m%n"/>
+  </layout>
+</appender>
+
+
+  <logger name="TBOAvail" additivity="false">
+    <level value="info" />
+    <appender-ref ref="TBOAvailabilityProcess" />
+  </logger>
+
+  <logger name="TBOHotelProcessLogs" additivity="false">
+    <level value="info" />
+    <appender-ref ref="TBOHotelProcess" />
+  </logger>
+
+     
+   <logger name="TBOBusProcessLogs" additivity="false">
+    <level value="info" />
+    <appender-ref ref="TBOBusProcess" />
+  </logger>
+  
+	
+  <logger name="TBOBookPNR" additivity="false">
+    <level value="info" />
+    <appender-ref ref="TBOBookingProcess" />
+  </logger>
+
+
+<root>
+    <param name="Level" value="info"/>
+    <appender-ref ref="temp"/>
+</root>
+
+
+
+
+</log4j:configuration>
